@@ -1,0 +1,58 @@
+# year|English title|título em Portugal|título en España
+1939|Gone with the Wind|E Tudo o Vento Levou|Lo que el viento se llevó
+1942|Casablanca|Casablanca|Casablanca
+1960|Psycho|Psico|Psicosis
+1965|The Sound of Music|Música no Coração|Sonrisas y lágrimas
+1968|2001: A Space Odyssey|2001: Odisseia no Espaço|2001: Una odisea del espacio
+1972|The Godfather|O Padrinho|El padrino
+1975|Jaws|Tubarão|Tiburón
+1976|Rocky|Rocky|Rocky
+1977|Star Wars|A Guerra das Estrelas|La guerra de las galaxias
+1978|Grease|Grease|Grease
+1979|Alien|Alien: O 8.º Passageiro|Alien, el octavo pasajero
+1980|The Shining|Shining|El resplandor
+1981|Raiders of the Lost Ark|Os Salteadores da Arca Perdida|En busca del arca perdida
+1982|E.T. the Extra-Terrestrial|E.T. - O Extraterrestre|E.T., el extraterrestre
+1984|Ghostbusters|Os Caça-Fantasmas|Los cazafantasmas
+1984|The Terminator|O Exterminador Implacável|Terminator
+1985|Back to the Future|Regresso ao Futuro|Regreso al futuro
+1986|Top Gun|Top Gun - Ases Indomáveis|Top Gun
+1987|Dirty Dancing|Dirty Dancing|Dirty Dancing
+1988|Die Hard|Assalto ao Arranha-Céus|Jungla de cristal
+1990|Home Alone|Sozinho em Casa|Solo en casa
+1990|Pretty Woman|Pretty Woman - Um Sonho de Mulher|Pretty Woman
+1991|The Silence of the Lambs|O Silêncio dos Inocentes|El silencio de los corderos
+1993|Jurassic Park|Parque Jurássico|Parque Jurásico
+1993|Schindler's List|A Lista de Schindler|La lista de Schindler
+1994|The Lion King|O Rei Leão|El rey león
+1994|Forrest Gump|Forrest Gump|Forrest Gump
+1994|Pulp Fiction|Pulp Fiction|Pulp Fiction
+1995|Toy Story|Toy Story - Os Rivais|Toy Story
+1997|Titanic|Titanic|Titanic
+1997|Men in Black|MIB - Homens de Negro|Men in Black
+1999|The Matrix|Matrix|Matrix
+1999|The Sixth Sense|O Sexto Sentido|El sexto sentido
+2000|Gladiator|Gladiador|Gladiator
+2001|Shrek|Shrek|Shrek
+2001|Harry Potter and the Philosopher's Stone|Harry Potter e a Pedra Filosofal|Harry Potter y la piedra filosofal
+2001|The Lord of the Rings: The Fellowship of the Ring|O Senhor dos Anéis: A Irmandade do Anel|El Señor de los Anillos: La Comunidad del Anillo
+2002|Spider-Man|Homem-Aranha|Spider-Man
+2003|Finding Nemo|À Procura de Nemo|Buscando a Nemo
+2003|Pirates of the Caribbean: The Curse of the Black Pearl|Piratas das Caraíbas: A Maldição do Pérola Negra|Piratas del Caribe: La maldición de la Perla Negra
+2006|The Devil Wears Prada|O Diabo Veste Prada|El diablo viste de Prada
+2008|The Dark Knight|O Cavaleiro das Trevas|El caballero oscuro
+2008|Mamma Mia!|Mamma Mia!|Mamma Mia!
+2009|Avatar|Avatar|Avatar
+2009|Up|Up - Altamente|Up
+2010|Inception|A Origem|Origen
+2012|The Avengers|Os Vingadores|Los Vengadores
+2013|Frozen|Frozen - O Reino do Gelo|Frozen: El reino del hielo
+2014|Interstellar|Interstellar|Interstellar
+2016|La La Land|La La Land: Melodia de Amor|La ciudad de las estrellas (La La Land)
+2017|Coco|Coco|Coco
+2018|Bohemian Rhapsody|Bohemian Rhapsody|Bohemian Rhapsody
+2019|Joker|Joker|Joker
+2019|Parasite|Parasitas|Parásitos
+2022|Top Gun: Maverick|Top Gun: Maverick|Top Gun: Maverick
+2023|Barbie|Barbie|Barbie
+2023|Oppenheimer|Oppenheimer|Oppenheimer

@@ -1,0 +1,223 @@
+en: In which geological period did Tyrannosaurus rex live? | Cretaceous | Jurassic | Triassic | Permian
+pt: Em que período geológico viveu o Tyrannosaurus rex? | Cretácico | Jurássico | Triásico | Pérmico
+es: ¿En qué período geológico vivió el Tyrannosaurus rex? | Cretácico | Jurásico | Triásico | Pérmico
+
+en: Which of these birds cannot fly? | Penguin | Seagull | Pelican | Swan
+pt: Qual destas aves não consegue voar? | Pinguim | Gaivota | Pelicano | Cisne
+es: ¿Cuál de estas aves no puede volar? | Pingüino | Gaviota | Pelícano | Cisne
+
+en: Which type of cloud produces thunderstorms? | Cumulonimbus | Cirrus | Stratus | Altocumulus
+pt: Que tipo de nuvem produz as trovoadas? | Cumulonimbo | Cirro | Estrato | Altocúmulo
+es: ¿Qué tipo de nube produce las tormentas eléctricas? | Cumulonimbo | Cirro | Estrato | Altocúmulo
+
+en: Which is the tallest animal in the world? | Giraffe | Elephant | Polar bear | Moose
+pt: Qual é o animal mais alto do mundo? | Girafa | Elefante | Urso-polar | Alce
+es: ¿Cuál es el animal más alto del mundo? | Jirafa | Elefante | Oso polar | Alce
+
+en: How many hearts does an octopus have? | 3 | 1 | 2 | 8
+pt: Quantos corações tem um polvo? | 3 | 1 | 2 | 8
+es: ¿Cuántos corazones tiene un pulpo? | 3 | 1 | 2 | 8
+
+en: Which is the fastest land animal? | Cheetah | Lion | Gazelle | Horse
+pt: Qual é o animal terrestre mais rápido? | Chita | Leão | Gazela | Cavalo
+es: ¿Cuál es el animal terrestre más rápido? | Guepardo | León | Gacela | Caballo
+
+en: What is a baby frog called? | Tadpole | Fry | Caterpillar | Nymph
+pt: Como se chama a cria de uma rã? | Girino | Alevim | Lagarta | Ninfa
+es: ¿Cómo se llama la cría de una rana? | Renacuajo | Alevín | Oruga | Ninfa
+
+en: What kind of animal is the Komodo dragon? | Lizard | Snake | Crocodile | Salamander
+pt: Que tipo de animal é o dragão-de-komodo? | Lagarto | Cobra | Crocodilo | Salamandra
+es: ¿Qué tipo de animal es el dragón de Komodo? | Lagarto | Serpiente | Cocodrilo | Salamandra
+
+en: Which is the largest living bird? | Ostrich | Emu | Albatross | Condor
+pt: Qual é a maior ave do mundo? | Avestruz | Emu | Albatroz | Condor
+es: ¿Cuál es el ave más grande del mundo? | Avestruz | Emú | Albatros | Cóndor
+
+en: Which of these mammals can truly fly? | Bat | Flying squirrel | Lemur | Koala
+pt: Qual destes mamíferos consegue realmente voar? | Morcego | Esquilo-voador | Lémure | Coala
+es: ¿Cuál de estos mamíferos puede volar de verdad? | Murciélago | Ardilla voladora | Lémur | Koala
+
+en: Which Spanish national park, in Andalusia, is a famous wetland for migratory birds? | Doñana | Teide | Ordesa | Picos de Europa
+pt: Que parque nacional espanhol, na Andaluzia, é uma célebre zona húmida para aves migratórias? | Doñana | Teide | Ordesa | Picos de Europa
+es: ¿Qué parque nacional español, en Andalucía, es un célebre humedal para las aves migratorias? | Doñana | Teide | Ordesa | Picos de Europa
+
+en: Which tree produces acorns? | Oak | Beech | Chestnut | Pine
+pt: Que árvore dá bolotas? | Carvalho | Faia | Castanheiro | Pinheiro
+es: ¿Qué árbol da bellotas? | Roble | Haya | Castaño | Pino
+
+en: Which is the largest living reptile? | Saltwater crocodile | Komodo dragon | Green anaconda | Leatherback turtle
+pt: Qual é o maior réptil vivo? | Crocodilo-marinho | Dragão-de-komodo | Anaconda-verde | Tartaruga-de-couro
+es: ¿Cuál es el reptil vivo más grande? | Cocodrilo marino | Dragón de Komodo | Anaconda verde | Tortuga laúd
+
+en: Which of these mammals lays eggs? | Platypus | Kangaroo | Armadillo | Pangolin
+pt: Qual destes mamíferos põe ovos? | Ornitorrinco | Canguru | Tatu | Pangolim
+es: ¿Cuál de estos mamíferos pone huevos? | Ornitorrinco | Canguro | Armadillo | Pangolín
+
+en: Which animal is known as the "ship of the desert"? | Camel | Donkey | Llama | Goat
+pt: Que animal é conhecido como o "navio do deserto"? | Camelo | Burro | Lama | Cabra
+es: ¿Qué animal es conocido como el "barco del desierto"? | Camello | Burro | Llama | Cabra
+
+en: Which dinosaur's name means "three-horned face"? | Triceratops | Stegosaurus | Velociraptor | Diplodocus
+pt: O nome de que dinossauro significa "cara com três chifres"? | Triceratops | Estegossauro | Velociraptor | Diplodocus
+es: ¿El nombre de qué dinosaurio significa "cara con tres cuernos"? | Triceratops | Estegosaurio | Velociraptor | Diplodocus
+
+en: Which land mammal has the longest pregnancy, about 22 months? | Elephant | Giraffe | Rhinoceros | Hippopotamus
+pt: Que mamífero terrestre tem a gestação mais longa, cerca de 22 meses? | Elefante | Girafa | Rinoceronte | Hipopótamo
+es: ¿Qué mamífero terrestre tiene la gestación más larga, unos 22 meses? | Elefante | Jirafa | Rinoceronte | Hipopótamo
+
+en: What do bees collect from flowers to make honey? | Nectar | Resin | Sap | Dew
+pt: O que recolhem as abelhas das flores para fazer mel? | Néctar | Resina | Seiva | Orvalho
+es: ¿Qué recogen las abejas de las flores para hacer miel? | Néctar | Resina | Savia | Rocío
+
+en: Which is the largest fish in the sea? | Whale shark | Great white shark | Manta ray | Sunfish
+pt: Qual é o maior peixe do mar? | Tubarão-baleia | Tubarão-branco | Jamanta | Peixe-lua
+es: ¿Cuál es el pez más grande del mar? | Tiburón ballena | Tiburón blanco | Mantarraya | Pez luna
+
+en: How many legs does a spider have? | 8 | 6 | 10 | 12
+pt: Quantas patas tem uma aranha? | 8 | 6 | 10 | 12
+es: ¿Cuántas patas tiene una araña? | 8 | 6 | 10 | 12
+
+en: What is the main prey of the Iberian lynx? | Rabbit | Partridge | Mouse | Roe deer
+pt: Qual é a principal presa do lince-ibérico? | Coelho | Perdiz | Rato | Corço
+es: ¿Cuál es la presa principal del lince ibérico? | Conejo | Perdiz | Ratón | Corzo
+
+en: What is the largest animal on Earth? | Blue whale | African elephant | Sperm whale | Giant squid
+pt: Qual é o maior animal da Terra? | Baleia-azul | Elefante-africano | Cachalote | Lula-gigante
+es: ¿Cuál es el animal más grande de la Tierra? | Ballena azul | Elefante africano | Cachalote | Calamar gigante
+
+en: What is a group of wolves called? | Pack | Shoal | Flock | Swarm
+pt: Como se chama um grupo de lobos? | Alcateia | Cardume | Bando | Enxame
+es: ¿Cómo se llama un grupo de lobos? | Manada | Banco | Bandada | Enjambre
+
+en: Which scale measures the force of the wind? | Beaufort | Richter | Mercalli | Kelvin
+pt: Que escala mede a força do vento? | Beaufort | Richter | Mercalli | Kelvin
+es: ¿Qué escala mide la fuerza del viento? | Beaufort | Richter | Mercalli | Kelvin
+
+en: What is magma called once it reaches the Earth's surface? | Lava | Basalt | Pumice | Obsidian
+pt: Como se chama o magma quando chega à superfície da Terra? | Lava | Basalto | Pedra-pomes | Obsidiana
+es: ¿Cómo se llama el magma cuando llega a la superficie de la Tierra? | Lava | Basalto | Piedra pómez | Obsidiana
+
+en: Cork is harvested from the bark of which tree? | Cork oak | Holm oak | Olive tree | Maritime pine
+pt: A cortiça é extraída da casca de que árvore? | Sobreiro | Azinheira | Oliveira | Pinheiro-bravo
+es: ¿De la corteza de qué árbol se extrae el corcho? | Alcornoque | Encina | Olivo | Pino marítimo
+
+en: What colour is the skin under a polar bear's fur? | Black | White | Pink | Yellow
+pt: De que cor é a pele por baixo do pelo do urso-polar? | Preta | Branca | Rosada | Amarela
+es: ¿De qué color es la piel bajo el pelaje del oso polar? | Negra | Blanca | Rosada | Amarilla
+
+en: What is the largest rodent in the world? | Capybara | Beaver | Porcupine | Marmot
+pt: Qual é o maior roedor do mundo? | Capivara | Castor | Porco-espinho | Marmota
+es: ¿Cuál es el roedor más grande del mundo? | Capibara | Castor | Puercoespín | Marmota
+
+en: How many humps does a dromedary have? | 1 | 2 | 3 | 4
+pt: Quantas bossas tem um dromedário? | 1 | 2 | 3 | 4
+es: ¿Cuántas jorobas tiene un dromedario? | 1 | 2 | 3 | 4
+
+en: What is the scientific study of fungi called? | Mycology | Entomology | Ichthyology | Ornithology
+pt: Como se chama o estudo científico dos fungos? | Micologia | Entomologia | Ictiologia | Ornitologia
+es: ¿Cómo se llama el estudio científico de los hongos? | Micología | Entomología | Ictiología | Ornitología
+
+en: Which of these animals lives in Antarctica? | Emperor penguin | Polar bear | Walrus | Arctic fox
+pt: Qual destes animais vive na Antártida? | Pinguim-imperador | Urso-polar | Morsa | Raposa-do-ártico
+es: ¿Cuál de estos animales vive en la Antártida? | Pingüino emperador | Oso polar | Morsa | Zorro ártico
+
+en: In which of these animals does the male carry the eggs and give birth? | Seahorse | Penguin | Clownfish | Octopus
+pt: Em qual destes animais é o macho que transporta os ovos e dá à luz? | Cavalo-marinho | Pinguim | Peixe-palhaço | Polvo
+es: ¿En cuál de estos animales es el macho quien lleva los huevos y da a luz? | Caballito de mar | Pingüino | Pez payaso | Pulpo
+
+en: Which bird is the fastest animal on Earth when diving? | Peregrine falcon | Golden eagle | Swift | Albatross
+pt: Que ave é o animal mais rápido da Terra quando mergulha? | Falcão-peregrino | Águia-real | Andorinhão | Albatroz
+es: ¿Qué ave es el animal más rápido de la Tierra en picado? | Halcón peregrino | Águila real | Vencejo | Albatros
+
+en: What does a koala mostly eat? | Eucalyptus leaves | Bamboo | Acacia leaves | Ferns
+pt: De que se alimenta sobretudo o coala? | Folhas de eucalipto | Bambu | Folhas de acácia | Fetos
+es: ¿De qué se alimenta sobre todo el koala? | Hojas de eucalipto | Bambú | Hojas de acacia | Helechos
+
+en: How many compartments does a cow's stomach have? | 4 | 2 | 3 | 6
+pt: Quantos compartimentos tem o estômago de uma vaca? | 4 | 2 | 3 | 6
+es: ¿Cuántos compartimentos tiene el estómago de una vaca? | 4 | 2 | 3 | 6
+
+en: The long tusk of a narwhal is actually a what? | Tooth | Horn | Jaw bone | Fin
+pt: O longo chifre do narval é na verdade o quê? | Dente | Corno | Osso da mandíbula | Barbatana
+es: El largo colmillo del narval es en realidad ¿qué? | Diente | Cuerno | Hueso de la mandíbula | Aleta
+
+en: Which animal builds dams across rivers? | Beaver | Otter | Badger | Mole
+pt: Que animal constrói barragens nos rios? | Castor | Lontra | Texugo | Toupeira
+es: ¿Qué animal construye presas en los ríos? | Castor | Nutria | Tejón | Topo
+
+en: What is the change from caterpillar to butterfly called? | Metamorphosis | Photosynthesis | Hibernation | Migration
+pt: Como se chama a transformação de lagarta em borboleta? | Metamorfose | Fotossíntese | Hibernação | Migração
+es: ¿Cómo se llama el cambio de oruga a mariposa? | Metamorfosis | Fotosíntesis | Hibernación | Migración
+
+en: Which small wild horse breed roams free in Portugal's Peneda-Gerês park? | Garrano | Lusitano | Sorraia | Pottok
+pt: Que raça de cavalo selvagem vive em liberdade no Parque da Peneda-Gerês? | Garrano | Lusitano | Sorraia | Pottok
+es: ¿Qué raza de caballo salvaje vive en libertad en el parque de Peneda-Gerês? | Garrano | Lusitano | Sorraia | Pottok
+
+en: Which reptile can change colour and move each eye separately? | Chameleon | Gecko | Iguana | Monitor lizard
+pt: Que réptil muda de cor e mexe cada olho de forma independente? | Camaleão | Osga | Iguana | Varano
+es: ¿Qué reptil cambia de color y mueve cada ojo por separado? | Camaleón | Salamanquesa | Iguana | Varano
+
+en: The tallest living trees on Earth belong to which species? | Coast redwood | Giant sequoia | Eucalyptus | Douglas fir
+pt: As árvores vivas mais altas da Terra são de que espécie? | Sequoia-vermelha | Sequoia-gigante | Eucalipto | Abeto-de-douglas
+es: ¿De qué especie son los árboles vivos más altos de la Tierra? | Secuoya roja | Secuoya gigante | Eucalipto | Abeto de Douglas
+
+en: Which bird lays its eggs in other birds' nests? | Cuckoo | Magpie | Woodpecker | Hoopoe
+pt: Que ave põe os ovos nos ninhos de outras aves? | Cuco | Pega | Pica-pau | Poupa
+es: ¿Qué ave pone sus huevos en los nidos de otras aves? | Cuco | Urraca | Pájaro carpintero | Abubilla
+
+en: How many eyes does a honeybee have? | 5 | 2 | 4 | 6
+pt: Quantos olhos tem uma abelha? | 5 | 2 | 4 | 6
+es: ¿Cuántos ojos tiene una abeja? | 5 | 2 | 4 | 6
+
+en: Which great ape lives only on the islands of Borneo and Sumatra? | Orangutan | Gorilla | Chimpanzee | Bonobo
+pt: Que grande primata vive apenas nas ilhas de Bornéu e Samatra? | Orangotango | Gorila | Chimpanzé | Bonobo
+es: ¿Qué gran simio vive solo en las islas de Borneo y Sumatra? | Orangután | Gorila | Chimpancé | Bonobo
+
+en: Which of these animals hibernates through the winter? | Hedgehog | Fox | Rabbit | Deer
+pt: Qual destes animais hiberna durante o inverno? | Ouriço-cacheiro | Raposa | Coelho | Veado
+es: ¿Cuál de estos animales hiberna durante el invierno? | Erizo | Zorro | Conejo | Ciervo
+
+en: What do dolphins use to breathe? | Lungs | Gills | Skin | Swim bladder
+pt: O que usam os golfinhos para respirar? | Pulmões | Guelras | Pele | Bexiga natatória
+es: ¿Qué usan los delfines para respirar? | Pulmones | Branquias | Piel | Vejiga natatoria
+
+en: Clownfish shelter among the tentacles of which animals? | Sea anemones | Jellyfish | Octopuses | Sea urchins
+pt: O peixe-palhaço abriga-se entre os tentáculos de que animais? | Anémonas-do-mar | Medusas | Polvos | Ouriços-do-mar
+es: ¿Entre los tentáculos de qué animales se refugia el pez payaso? | Anémonas de mar | Medusas | Pulpos | Erizos de mar
+
+en: How many arms does a typical starfish have? | 5 | 4 | 6 | 8
+pt: Quantos braços tem uma estrela-do-mar típica? | 5 | 4 | 6 | 8
+es: ¿Cuántos brazos tiene una estrella de mar típica? | 5 | 4 | 6 | 8
+
+en: What is the rhinoceros horn made of? | Keratin | Bone | Ivory | Cartilage
+pt: De que é feito o corno do rinoceronte? | Queratina | Osso | Marfim | Cartilagem
+es: ¿De qué está hecho el cuerno del rinoceronte? | Queratina | Hueso | Marfil | Cartílago
+
+en: Which large bird often builds its nest on church towers in Portugal and Spain? | White stork | Grey heron | Flamingo | Common crane
+pt: Que ave grande faz muitas vezes o ninho nas torres das igrejas em Portugal e Espanha? | Cegonha-branca | Garça-real | Flamingo | Grou
+es: ¿Qué ave grande suele anidar en los campanarios de España y Portugal? | Cigüeña blanca | Garza real | Flamenco | Grulla
+
+en: Which instrument records earthquakes? | Seismograph | Barometer | Anemometer | Hygrometer
+pt: Que instrumento regista os sismos? | Sismógrafo | Barómetro | Anemómetro | Higrómetro
+es: ¿Qué instrumento registra los terremotos? | Sismógrafo | Barómetro | Anemómetro | Higrómetro
+
+en: Botanically, bamboo is a type of what? | Grass | Tree | Fern | Palm
+pt: Do ponto de vista botânico, o bambu é que tipo de planta? | Gramínea | Árvore | Feto | Palmeira
+es: Desde el punto de vista botánico, ¿qué tipo de planta es el bambú? | Gramínea | Árbol | Helecho | Palmera
+
+en: Which bird is able to fly backwards? | Hummingbird | Swallow | Sparrow | Robin
+pt: Que ave consegue voar para trás? | Beija-flor | Andorinha | Pardal | Pisco-de-peito-ruivo
+es: ¿Qué ave es capaz de volar hacia atrás? | Colibrí | Golondrina | Gorrión | Petirrojo
+
+en: The orca, or killer whale, is the largest member of which family? | Dolphins | Sharks | Baleen whales | Seals
+pt: A orca é o maior membro de que família? | Golfinhos | Tubarões | Baleias-de-barbas | Focas
+es: La orca es el miembro más grande de ¿qué familia? | Delfines | Tiburones | Ballenas barbadas | Focas
+
+en: Which green pigment lets plants capture sunlight? | Chlorophyll | Carotene | Melanin | Haemoglobin
+pt: Que pigmento verde permite às plantas captar a luz do sol? | Clorofila | Caroteno | Melanina | Hemoglobina
+es: ¿Qué pigmento verde permite a las plantas captar la luz del sol? | Clorofila | Caroteno | Melanina | Hemoglobina
+
+en: Which vertebrate can live the longest, possibly over 250 years? | Greenland shark | Bowhead whale | Giant tortoise | Koi carp
+pt: Que vertebrado vive mais tempo, possivelmente mais de 250 anos? | Tubarão-da-gronelândia | Baleia-da-gronelândia | Tartaruga-gigante | Carpa koi
+es: ¿Qué vertebrado vive más tiempo, posiblemente más de 250 años? | Tiburón de Groenlandia | Ballena de Groenlandia | Tortuga gigante | Carpa koi

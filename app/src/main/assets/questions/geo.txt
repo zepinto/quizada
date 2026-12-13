@@ -1,0 +1,255 @@
+en: Which is the longest river in South America? | Amazon | Orinoco | Paraná | Magdalena
+pt: Qual é o rio mais comprido da América do Sul? | Amazonas | Orinoco | Paraná | Magdalena
+es: ¿Cuál es el río más largo de América del Sur? | Amazonas | Orinoco | Paraná | Magdalena
+
+en: Which river flows through Porto into the Atlantic Ocean? | Douro | Tagus | Minho | Guadiana
+pt: Que rio passa pelo Porto e desagua no oceano Atlântico? | Douro | Tejo | Minho | Guadiana
+es: ¿Qué río pasa por Oporto y desemboca en el océano Atlántico? | Duero | Tajo | Miño | Guadiana
+
+en: Which river tumbles over the Victoria Falls? | Zambezi | Congo | Niger | Limpopo
+pt: Que rio se precipita nas Cataratas de Vitória? | Zambeze | Congo | Níger | Limpopo
+es: ¿Qué río cae por las cataratas Victoria? | Zambeze | Congo | Níger | Limpopo
+
+en: What is the highest mountain on Earth above sea level? | Everest | K2 | Kilimanjaro | Mont Blanc
+pt: Qual é a montanha mais alta da Terra acima do nível do mar? | Evereste | K2 | Kilimanjaro | Monte Branco
+es: ¿Cuál es la montaña más alta de la Tierra sobre el nivel del mar? | Everest | K2 | Kilimanjaro | Mont Blanc
+
+en: Which strait separates Spain from Morocco? | Strait of Gibraltar | Bosphorus Strait | Strait of Messina | Strait of Hormuz
+pt: Que estreito separa Espanha de Marrocos? | Estreito de Gibraltar | Estreito do Bósforo | Estreito de Messina | Estreito de Ormuz
+es: ¿Qué estrecho separa España de Marruecos? | Estrecho de Gibraltar | Estrecho del Bósforo | Estrecho de Mesina | Estrecho de Ormuz
+
+en: In which country is the ancient rock-cut city of Petra? | Jordan | Egypt | Turkey | Iran
+pt: Em que país fica Petra, a cidade antiga escavada na rocha? | Jordânia | Egito | Turquia | Irão
+es: ¿En qué país está Petra, la antigua ciudad excavada en la roca? | Jordania | Egipto | Turquía | Irán
+
+en: What is the highest mountain in Spain? | Teide | Mulhacén | Aneto | Moncayo
+pt: Qual é a montanha mais alta de Espanha? | Teide | Mulhacén | Aneto | Moncayo
+es: ¿Cuál es la montaña más alta de España? | Teide | Mulhacén | Aneto | Moncayo
+
+en: Which is the largest ocean on Earth? | Pacific | Atlantic | Indian | Arctic
+pt: Qual é o maior oceano da Terra? | Pacífico | Atlântico | Índico | Ártico
+es: ¿Cuál es el océano más grande de la Tierra? | Pacífico | Atlántico | Índico | Ártico
+
+en: In which country is Mount Kilimanjaro? | Tanzania | Kenya | Ethiopia | Uganda
+pt: Em que país fica o monte Kilimanjaro? | Tanzânia | Quénia | Etiópia | Uganda
+es: ¿En qué país está el monte Kilimanjaro? | Tanzania | Kenia | Etiopía | Uganda
+
+en: Which country is famously shaped like a boot? | Italy | Greece | Portugal | Croatia
+pt: Que país é conhecido por ter a forma de uma bota? | Itália | Grécia | Portugal | Croácia
+es: ¿Qué país es conocido por tener forma de bota? | Italia | Grecia | Portugal | Croacia
+
+en: Which river flows through Paris? | Seine | Loire | Rhône | Garonne
+pt: Que rio atravessa Paris? | Sena | Loire | Ródano | Garona
+es: ¿Qué río atraviesa París? | Sena | Loira | Ródano | Garona
+
+en: Which is the largest inland body of water in the world? | Caspian Sea | Black Sea | Dead Sea | Aral Sea
+pt: Qual é a maior massa de água interior do mundo? | Mar Cáspio | Mar Negro | Mar Morto | Mar de Aral
+es: ¿Cuál es la mayor masa de agua interior del mundo? | Mar Caspio | Mar Negro | Mar Muerto | Mar de Aral
+
+en: Which is the largest hot desert in the world? | Sahara | Gobi | Kalahari | Atacama
+pt: Qual é o maior deserto quente do mundo? | Sara | Gobi | Calaári | Atacama
+es: ¿Cuál es el desierto cálido más grande del mundo? | Sáhara | Gobi | Kalahari | Atacama
+
+en: Which mountain range separates Spain from France? | Pyrenees | Alps | Apennines | Carpathians
+pt: Que cordilheira separa Espanha de França? | Pirenéus | Alpes | Apeninos | Cárpatos
+es: ¿Qué cordillera separa España de Francia? | Pirineos | Alpes | Apeninos | Cárpatos
+
+en: Which African country is completely surrounded by South Africa? | Lesotho | Eswatini | Botswana | Malawi
+pt: Que país africano está completamente rodeado pela África do Sul? | Lesoto | Essuatíni | Botsuana | Maláui
+es: ¿Qué país africano está completamente rodeado por Sudáfrica? | Lesoto | Esuatini | Botsuana | Malaui
+
+en: Off the coast of which country is the Great Barrier Reef? | Australia | Indonesia | Philippines | Mexico
+pt: Ao largo de que país fica a Grande Barreira de Coral? | Austrália | Indonésia | Filipinas | México
+es: ¿Frente a la costa de qué país está la Gran Barrera de Coral? | Australia | Indonesia | Filipinas | México
+
+en: Which is the smallest country in the world by area? | Vatican City | Monaco | San Marino | Liechtenstein
+pt: Qual é o país mais pequeno do mundo em área? | Vaticano | Mónaco | São Marino | Listenstaine
+es: ¿Cuál es el país más pequeño del mundo por superficie? | Ciudad del Vaticano | Mónaco | San Marino | Liechtenstein
+
+en: Which city does the Greenwich prime meridian pass through? | London | Paris | Dublin | Amsterdam
+pt: Por que cidade passa o meridiano de Greenwich? | Londres | Paris | Dublin | Amesterdão
+es: ¿Por qué ciudad pasa el meridiano de Greenwich? | Londres | París | Dublín | Ámsterdam
+
+en: Which country shares the island of Hispaniola with Haiti? | Dominican Republic | Cuba | Jamaica | Bahamas
+pt: Que país partilha a ilha de Hispaniola com o Haiti? | República Dominicana | Cuba | Jamaica | Bahamas
+es: ¿Qué país comparte la isla de La Española con Haití? | República Dominicana | Cuba | Jamaica | Bahamas
+
+en: Which canal links the Mediterranean Sea to the Red Sea? | Suez Canal | Panama Canal | Corinth Canal | Kiel Canal
+pt: Que canal liga o mar Mediterrâneo ao mar Vermelho? | Canal do Suez | Canal do Panamá | Canal de Corinto | Canal de Kiel
+es: ¿Qué canal une el mar Mediterráneo con el mar Rojo? | Canal de Suez | Canal de Panamá | Canal de Corinto | Canal de Kiel
+
+en: Which is the longest river in the Iberian Peninsula? | Tagus | Ebro | Douro | Guadalquivir
+pt: Qual é o rio mais comprido da Península Ibérica? | Tejo | Ebro | Douro | Guadalquivir
+es: ¿Cuál es el río más largo de la península ibérica? | Tajo | Ebro | Duero | Guadalquivir
+
+en: In which city is the Colosseum? | Rome | Athens | Istanbul | Naples
+pt: Em que cidade fica o Coliseu? | Roma | Atenas | Istambul | Nápoles
+es: ¿En qué ciudad está el Coliseo? | Roma | Atenas | Estambul | Nápoles
+
+en: What is the deepest ocean trench on Earth? | Mariana Trench | Puerto Rico Trench | Java Trench | Tonga Trench
+pt: Qual é a fossa oceânica mais profunda da Terra? | Fossa das Marianas | Fossa de Porto Rico | Fossa de Java | Fossa de Tonga
+es: ¿Cuál es la fosa oceánica más profunda de la Tierra? | Fosa de las Marianas | Fosa de Puerto Rico | Fosa de Java | Fosa de Tonga
+
+en: In which Spanish city is the Sagrada Família basilica? | Barcelona | Madrid | Valencia | Seville
+pt: Em que cidade espanhola fica a basílica da Sagrada Família? | Barcelona | Madrid | Valência | Sevilha
+es: ¿En qué ciudad española está la basílica de la Sagrada Familia? | Barcelona | Madrid | Valencia | Sevilla
+
+en: Which line divides the Earth into the Northern and Southern Hemispheres? | Equator | Tropic of Cancer | Arctic Circle | Tropic of Capricorn
+pt: Que linha divide a Terra em hemisfério norte e hemisfério sul? | Equador | Trópico de Câncer | Círculo Polar Ártico | Trópico de Capricórnio
+es: ¿Qué línea divide la Tierra en hemisferio norte y hemisferio sur? | Ecuador | Trópico de Cáncer | Círculo polar ártico | Trópico de Capricornio
+
+en: Which country is famous for fjords such as the Geirangerfjord? | Norway | Sweden | Finland | Iceland
+pt: Que país é famoso por fiordes como o Geirangerfjord? | Noruega | Suécia | Finlândia | Islândia
+es: ¿Qué país es famoso por fiordos como el Geirangerfjord? | Noruega | Suecia | Finlandia | Islandia
+
+en: The Matterhorn stands on the border between Switzerland and which country? | Italy | France | Austria | Germany
+pt: O Matterhorn fica na fronteira entre a Suíça e que país? | Itália | França | Áustria | Alemanha
+es: El Cervino está en la frontera entre Suiza y ¿qué país? | Italia | Francia | Austria | Alemania
+
+en: In which Spanish region is Santiago de Compostela, where the Way of St James ends? | Galicia | Asturias | Castile and León | Navarre
+pt: Em que região de Espanha fica Santiago de Compostela, onde termina o Caminho de Santiago? | Galiza | Astúrias | Castela e Leão | Navarra
+es: ¿En qué comunidad está Santiago de Compostela, donde termina el Camino de Santiago? | Galicia | Asturias | Castilla y León | Navarra
+
+en: In which country is most of the Atacama, the driest hot desert on Earth? | Chile | Peru | Argentina | Mexico
+pt: Em que país fica a maior parte do Atacama, o deserto quente mais seco da Terra? | Chile | Peru | Argentina | México
+es: ¿En qué país está la mayor parte del Atacama, el desierto cálido más seco? | Chile | Perú | Argentina | México
+
+en: Which is the largest of the Balearic Islands? | Majorca | Ibiza | Minorca | Formentera
+pt: Qual é a maior das Ilhas Baleares? | Maiorca | Ibiza | Menorca | Formentera
+es: ¿Cuál es la mayor de las islas Baleares? | Mallorca | Ibiza | Menorca | Formentera
+
+en: To which country do the Galápagos Islands belong? | Ecuador | Chile | Peru | Colombia
+pt: A que país pertencem as Ilhas Galápagos? | Equador | Chile | Peru | Colômbia
+es: ¿A qué país pertenecen las islas Galápagos? | Ecuador | Chile | Perú | Colombia
+
+en: Which cape is the westernmost point of mainland Europe? | Cabo da Roca | Cabo de São Vicente | Cape Finisterre | Cabo Espichel
+pt: Que cabo é o ponto mais ocidental da Europa continental? | Cabo da Roca | Cabo de São Vicente | Cabo Finisterra | Cabo Espichel
+es: ¿Qué cabo es el punto más occidental de la Europa continental? | Cabo da Roca | Cabo de San Vicente | Cabo Finisterre | Cabo Espichel
+
+en: Into which sea does the Rhine flow? | North Sea | Baltic Sea | Black Sea | Mediterranean Sea
+pt: Em que mar desagua o Reno? | Mar do Norte | Mar Báltico | Mar Negro | Mar Mediterrâneo
+es: ¿En qué mar desemboca el Rin? | Mar del Norte | Mar Báltico | Mar Negro | Mar Mediterráneo
+
+en: The Panama Canal links the Atlantic Ocean to which ocean? | Pacific | Indian | Arctic | Southern
+pt: O Canal do Panamá liga o oceano Atlântico a que oceano? | Pacífico | Índico | Ártico | Antártico
+es: El canal de Panamá une el océano Atlántico con ¿qué océano? | Pacífico | Índico | Ártico | Antártico
+
+en: Which river flows through Seville? | Guadalquivir | Ebro | Tagus | Guadiana
+pt: Que rio atravessa Sevilha? | Guadalquivir | Ebro | Tejo | Guadiana
+es: ¿Qué río pasa por Sevilla? | Guadalquivir | Ebro | Tajo | Guadiana
+
+en: In which country is the Angel Falls, the highest waterfall in the world? | Venezuela | Brazil | Colombia | Guyana
+pt: Em que país fica o Salto Ángel, a queda de água mais alta do mundo? | Venezuela | Brasil | Colômbia | Guiana
+es: ¿En qué país está el Salto Ángel, la cascada más alta del mundo? | Venezuela | Brasil | Colombia | Guyana
+
+en: To which country does Easter Island, with its giant moai statues, belong? | Chile | Peru | New Zealand | France
+pt: A que país pertence a Ilha de Páscoa, com as suas enormes estátuas moai? | Chile | Peru | Nova Zelândia | França
+es: ¿A qué país pertenece la isla de Pascua, con sus enormes moáis? | Chile | Perú | Nueva Zelanda | Francia
+
+en: In which mountain range is Torre, the highest point of mainland Portugal? | Serra da Estrela | Serra do Gerês | Serra da Lousã | Serra do Marão
+pt: Em que serra fica a Torre, o ponto mais alto de Portugal continental? | Serra da Estrela | Serra do Gerês | Serra da Lousã | Serra do Marão
+es: ¿En qué sierra está la Torre, el punto más alto del Portugal continental? | Serra da Estrela | Serra do Gerês | Serra da Lousã | Serra do Marão
+
+en: Which sea lies between Italy and Croatia? | Adriatic Sea | Aegean Sea | Tyrrhenian Sea | Baltic Sea
+pt: Que mar fica entre a Itália e a Croácia? | Mar Adriático | Mar Egeu | Mar Tirreno | Mar Báltico
+es: ¿Qué mar está entre Italia y Croacia? | Mar Adriático | Mar Egeo | Mar Tirreno | Mar Báltico
+
+en: In which country is Uluru, the giant red rock also called Ayers Rock? | Australia | South Africa | USA | Namibia
+pt: Em que país fica Uluru, a enorme rocha vermelha também chamada Ayers Rock? | Austrália | África do Sul | EUA | Namíbia
+es: ¿En qué país está Uluru, la enorme roca roja también llamada Ayers Rock? | Australia | Sudáfrica | EE. UU. | Namibia
+
+en: Into which sea does the Ebro flow? | Mediterranean Sea | Cantabrian Sea | Atlantic Ocean | Alboran Sea
+pt: Em que mar desagua o rio Ebro? | Mar Mediterrâneo | Mar Cantábrico | Oceano Atlântico | Mar de Alborão
+es: ¿Dónde desemboca el río Ebro? | Mar Mediterráneo | Mar Cantábrico | Océano Atlántico | Mar de Alborán
+
+en: What is the highest mountain in the Americas? | Aconcagua | Denali | Chimborazo | Huascarán
+pt: Qual é a montanha mais alta das Américas? | Aconcágua | Denali | Chimborazo | Huascarán
+es: ¿Cuál es la montaña más alta de América? | Aconcagua | Denali | Chimborazo | Huascarán
+
+en: On which Canary Island is the volcanic Timanfaya National Park? | Lanzarote | Tenerife | Gran Canaria | La Palma
+pt: Em que ilha das Canárias fica o Parque Nacional vulcânico de Timanfaya? | Lanzarote | Tenerife | Grã-Canária | La Palma
+es: ¿En qué isla canaria está el Parque Nacional volcánico de Timanfaya? | Lanzarote | Tenerife | Gran Canaria | La Palma
+
+en: Which river carved the Grand Canyon? | Colorado | Mississippi | Rio Grande | Missouri
+pt: Que rio escavou o Grand Canyon? | Colorado | Mississípi | Rio Grande | Missouri
+es: ¿Qué río excavó el Gran Cañón? | Colorado | Misisipi | Río Bravo | Misuri
+
+en: Which small country lies in the Pyrenees between Spain and France? | Andorra | Monaco | San Marino | Liechtenstein
+pt: Que pequeno país fica nos Pirenéus, entre Espanha e França? | Andorra | Mónaco | São Marino | Liechtenstein
+es: ¿Qué pequeño país está en los Pirineos, entre España y Francia? | Andorra | Mónaco | San Marino | Liechtenstein
+
+en: Which mountain range in Russia is the traditional border between Europe and Asia? | Urals | Altai | Carpathians | Alps
+pt: Que cordilheira da Rússia é a fronteira tradicional entre a Europa e a Ásia? | Montes Urais | Altai | Cárpatos | Alpes
+es: ¿Qué cordillera de Rusia es la frontera tradicional entre Europa y Asia? | Montes Urales | Altái | Cárpatos | Alpes
+
+en: Which river flows through Vienna, Budapest and Belgrade? | Danube | Rhine | Elbe | Vistula
+pt: Que rio atravessa Viena, Budapeste e Belgrado? | Danúbio | Reno | Elba | Vístula
+es: ¿Qué río atraviesa Viena, Budapest y Belgrado? | Danubio | Rin | Elba | Vístula
+
+en: Which of these South American countries has no coastline? | Bolivia | Peru | Chile | Ecuador
+pt: Qual destes países da América do Sul não tem costa? | Bolívia | Peru | Chile | Equador
+es: ¿Cuál de estos países de Sudamérica no tiene costa? | Bolivia | Perú | Chile | Ecuador
+
+en: Which is the deepest lake in the world? | Lake Baikal | Lake Tanganyika | Lake Superior | Lake Victoria
+pt: Qual é o lago mais profundo do mundo? | Lago Baikal | Lago Tanganica | Lago Superior | Lago Vitória
+es: ¿Cuál es el lago más profundo del mundo? | Lago Baikal | Lago Tanganica | Lago Superior | Lago Victoria
+
+en: Which is the largest lake in Africa? | Lake Victoria | Lake Tanganyika | Lake Malawi | Lake Chad
+pt: Qual é o maior lago de África? | Lago Vitória | Lago Tanganica | Lago Malawi | Lago Chade
+es: ¿Cuál es el lago más grande de África? | Lago Victoria | Lago Tanganica | Lago Malaui | Lago Chad
+
+en: In which country is the Okavango Delta, an inland delta full of wildlife? | Botswana | Kenya | Egypt | Nigeria
+pt: Em que país fica o Delta do Okavango, um delta interior cheio de vida selvagem? | Botsuana | Quénia | Egito | Nigéria
+es: ¿En qué país está el delta del Okavango, un delta interior lleno de fauna? | Botsuana | Kenia | Egipto | Nigeria
+
+en: Which is the largest of the Great Lakes of North America? | Lake Superior | Lake Michigan | Lake Huron | Lake Ontario
+pt: Qual é o maior dos Grandes Lagos da América do Norte? | Lago Superior | Lago Michigan | Lago Huron | Lago Ontário
+es: ¿Cuál es el mayor de los Grandes Lagos de Norteamérica? | Lago Superior | Lago Míchigan | Lago Hurón | Lago Ontario
+
+en: The huge Alqueva reservoir, in the Alentejo, was built on which river? | Guadiana | Tagus | Douro | Sado
+pt: A enorme albufeira do Alqueva, no Alentejo, foi construída em que rio? | Guadiana | Tejo | Douro | Sado
+es: El enorme embalse de Alqueva, en el Alentejo, se construyó en ¿qué río? | Guadiana | Tajo | Duero | Sado
+
+en: Which is the longest river in Asia? | Yangtze | Ganges | Mekong | Indus
+pt: Qual é o rio mais longo da Ásia? | Yangtzé | Ganges | Mekong | Indo
+es: ¿Cuál es el río más largo de Asia? | Yangtsé | Ganges | Mekong | Indo
+
+en: Which Spanish city lies on the coast of North Africa? | Ceuta | Cádiz | Almería | Málaga
+pt: Que cidade espanhola fica na costa do Norte de África? | Ceuta | Cádis | Almería | Málaga
+es: ¿Qué ciudad española está en la costa del norte de África? | Ceuta | Cádiz | Almería | Málaga
+
+en: The Iguazu Falls lie on the border between Brazil and which country? | Argentina | Uruguay | Bolivia | Peru
+pt: As Cataratas do Iguaçu ficam na fronteira entre o Brasil e que país? | Argentina | Uruguai | Bolívia | Peru
+es: Las cataratas del Iguazú están en la frontera entre Brasil y ¿qué país? | Argentina | Uruguay | Bolivia | Perú
+
+en: Which island is divided between Indonesia, Malaysia and Brunei? | Borneo | Sumatra | Java | New Guinea
+pt: Que ilha está dividida entre a Indonésia, a Malásia e o Brunei? | Bornéu | Samatra | Java | Nova Guiné
+es: ¿Qué isla está dividida entre Indonesia, Malasia y Brunéi? | Borneo | Sumatra | Java | Nueva Guinea
+
+en: Which is the largest island in the Mediterranean Sea? | Sicily | Sardinia | Cyprus | Crete
+pt: Qual é a maior ilha do mar Mediterrâneo? | Sicília | Sardenha | Chipre | Creta
+es: ¿Cuál es la isla más grande del mar Mediterráneo? | Sicilia | Cerdeña | Chipre | Creta
+
+en: Which river forms part of Portugal's northern border with Spain? | Minho | Lima | Cávado | Mondego
+pt: Que rio faz parte da fronteira norte de Portugal com Espanha? | Minho | Lima | Cávado | Mondego
+es: ¿Qué río forma parte de la frontera norte de Portugal con España? | Miño | Limia | Cávado | Mondego
+
+en: In which country is the Inca citadel of Machu Picchu? | Peru | Bolivia | Ecuador | Mexico
+pt: Em que país fica a cidadela inca de Machu Picchu? | Peru | Bolívia | Equador | México
+es: ¿En qué país está la ciudadela inca de Machu Picchu? | Perú | Bolivia | Ecuador | México
+
+en: Lake Titicaca is shared by Peru and which other country? | Bolivia | Chile | Ecuador | Colombia
+pt: O Lago Titicaca é partilhado pelo Peru e por que outro país? | Bolívia | Chile | Equador | Colômbia
+es: El lago Titicaca lo comparten Perú y ¿qué otro país? | Bolivia | Chile | Ecuador | Colombia
+
+en: The Faroe Islands are part of which kingdom? | Denmark | Norway | Sweden | United Kingdom
+pt: As Ilhas Faroé fazem parte de que reino? | Dinamarca | Noruega | Suécia | Reino Unido
+es: ¿De qué reino forman parte las islas Feroe? | Dinamarca | Noruega | Suecia | Reino Unido
+
+en: In which country is the temple complex of Angkor Wat? | Cambodia | Thailand | Vietnam | Laos
+pt: Em que país fica o complexo de templos de Angkor Wat? | Camboja | Tailândia | Vietname | Laos
+es: ¿En qué país está el complejo de templos de Angkor Wat? | Camboya | Tailandia | Vietnam | Laos
+
+en: Which city stands on both sides of the Bosphorus, in Europe and in Asia? | Istanbul | Athens | Cairo | Beirut
+pt: Que cidade fica dos dois lados do Bósforo, na Europa e na Ásia? | Istambul | Atenas | Cairo | Beirute
+es: ¿Qué ciudad está a ambos lados del Bósforo, en Europa y en Asia? | Estambul | Atenas | El Cairo | Beirut

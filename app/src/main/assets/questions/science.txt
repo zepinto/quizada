@@ -1,0 +1,251 @@
+en: Which Spanish scientist won a Nobel Prize in 1906 for his studies of the nervous system? | Santiago Ramón y Cajal | Severo Ochoa | Miguel Servet | Gregorio Marañón
+pt: Que cientista espanhol ganhou o Nobel em 1906 pelos seus estudos do sistema nervoso? | Santiago Ramón y Cajal | Severo Ochoa | Miguel Servet | Gregorio Marañón
+es: ¿Qué científico español ganó el Nobel en 1906 por sus estudios del sistema nervioso? | Santiago Ramón y Cajal | Severo Ochoa | Miguel Servet | Gregorio Marañón
+
+en: What is the chemical symbol for gold? | Au | Ag | Go | Gd
+pt: Qual é o símbolo químico do ouro? | Au | Ag | Go | Gd
+es: ¿Cuál es el símbolo químico del oro? | Au | Ag | Go | Gd
+
+en: What is the value of pi rounded to two decimal places? | 3.14 | 3.41 | 3.16 | 3.12
+pt: Qual é o valor de pi arredondado a duas casas decimais? | 3,14 | 3,41 | 3,16 | 3,12
+es: ¿Cuál es el valor de pi redondeado a dos decimales? | 3,14 | 3,41 | 3,16 | 3,12
+
+en: Which Portuguese neurologist won the Nobel Prize in Medicine in 1949? | Egas Moniz | Garcia de Orta | Pedro Nunes | Abel Salazar
+pt: Que neurologista português ganhou o Prémio Nobel da Medicina em 1949? | Egas Moniz | Garcia de Orta | Pedro Nunes | Abel Salazar
+es: ¿Qué neurólogo portugués ganó el Premio Nobel de Medicina en 1949? | Egas Moniz | Garcia de Orta | Pedro Nunes | Abel Salazar
+
+en: Who discovered penicillin in 1928? | Alexander Fleming | Louis Pasteur | Marie Curie | Robert Koch
+pt: Quem descobriu a penicilina em 1928? | Alexander Fleming | Louis Pasteur | Marie Curie | Robert Koch
+es: ¿Quién descubrió la penicilina en 1928? | Alexander Fleming | Louis Pasteur | Marie Curie | Robert Koch
+
+en: Which astronomer formulated the three laws of planetary motion? | Johannes Kepler | Nicolaus Copernicus | Tycho Brahe | Galileo Galilei
+pt: Que astrónomo formulou as três leis do movimento dos planetas? | Johannes Kepler | Nicolau Copérnico | Tycho Brahe | Galileu Galilei
+es: ¿Qué astrónomo formuló las tres leyes del movimiento de los planetas? | Johannes Kepler | Nicolás Copérnico | Tycho Brahe | Galileo Galilei
+
+en: What shape is the DNA molecule? | Double helix | Single ring | Triple spiral | Flat sheet
+pt: Que forma tem a molécula de ADN? | Dupla hélice | Anel simples | Espiral tripla | Folha plana
+es: ¿Qué forma tiene la molécula de ADN? | Doble hélice | Anillo simple | Espiral triple | Lámina plana
+
+en: Roughly how long does sunlight take to reach the Earth? | 8 minutes | 8 seconds | 8 hours | 8 days
+pt: Quanto tempo demora, aproximadamente, a luz do Sol a chegar à Terra? | 8 minutos | 8 segundos | 8 horas | 8 dias
+es: ¿Cuánto tarda, aproximadamente, la luz del Sol en llegar a la Tierra? | 8 minutos | 8 segundos | 8 horas | 8 días
+
+en: Which is the most abundant gas in the Earth's atmosphere? | Nitrogen | Oxygen | Carbon dioxide | Argon
+pt: Qual é o gás mais abundante na atmosfera da Terra? | Azoto | Oxigénio | Dióxido de carbono | Árgon
+es: ¿Cuál es el gas más abundante en la atmósfera de la Tierra? | Nitrógeno | Oxígeno | Dióxido de carbono | Argón
+
+en: How many sides does a hexagon have? | 6 | 5 | 7 | 8
+pt: Quantos lados tem um hexágono? | 6 | 5 | 7 | 8
+es: ¿Cuántos lados tiene un hexágono? | 6 | 5 | 7 | 8
+
+en: Roughly what is the speed of light in a vacuum? | 300,000 km/s | 150,000 km/s | 30,000 km/s | 3,000,000 km/s
+pt: Qual é, aproximadamente, a velocidade da luz no vácuo? | 300 000 km/s | 150 000 km/s | 30 000 km/s | 3 000 000 km/s
+es: ¿Cuál es, aproximadamente, la velocidad de la luz en el vacío? | 300 000 km/s | 150 000 km/s | 30 000 km/s | 3 000 000 km/s
+
+en: Which organ pumps blood around the human body? | Heart | Lungs | Liver | Kidneys
+pt: Que órgão bombeia o sangue pelo corpo humano? | Coração | Pulmões | Fígado | Rins
+es: ¿Qué órgano bombea la sangre por el cuerpo humano? | Corazón | Pulmones | Hígado | Riñones
+
+en: Which gas do plants absorb from the air for photosynthesis? | Carbon dioxide | Oxygen | Nitrogen | Hydrogen
+pt: Que gás absorvem as plantas do ar para fazer a fotossíntese? | Dióxido de carbono | Oxigénio | Azoto | Hidrogénio
+es: ¿Qué gas absorben las plantas del aire para hacer la fotosíntesis? | Dióxido de carbono | Oxígeno | Nitrógeno | Hidrógeno
+
+en: Who formulated the theory of general relativity? | Albert Einstein | Isaac Newton | Niels Bohr | Stephen Hawking
+pt: Quem formulou a teoria da relatividade geral? | Albert Einstein | Isaac Newton | Niels Bohr | Stephen Hawking
+es: ¿Quién formuló la teoría de la relatividad general? | Albert Einstein | Isaac Newton | Niels Bohr | Stephen Hawking
+
+en: What is the chemical symbol for sodium? | Na | So | S | Sd
+pt: Qual é o símbolo químico do sódio? | Na | So | S | Sd
+es: ¿Cuál es el símbolo químico del sodio? | Na | So | S | Sd
+
+en: What is the smallest prime number? | 2 | 1 | 0 | 3
+pt: Qual é o menor número primo? | 2 | 1 | 0 | 3
+es: ¿Cuál es el número primo más pequeño? | 2 | 1 | 0 | 3
+
+en: How many bones does an adult human have? | 206 | 186 | 226 | 256
+pt: Quantos ossos tem um ser humano adulto? | 206 | 186 | 226 | 256
+es: ¿Cuántos huesos tiene un ser humano adulto? | 206 | 186 | 226 | 256
+
+en: Which is the hardest natural mineral? | Diamond | Quartz | Topaz | Emerald
+pt: Qual é o mineral natural mais duro? | Diamante | Quartzo | Topázio | Esmeralda
+es: ¿Cuál es el mineral natural más duro? | Diamante | Cuarzo | Topacio | Esmeralda
+
+en: Which is the largest planet in the Solar System? | Jupiter | Saturn | Neptune | Uranus
+pt: Qual é o maior planeta do Sistema Solar? | Júpiter | Saturno | Neptuno | Úrano
+es: ¿Cuál es el planeta más grande del Sistema Solar? | Júpiter | Saturno | Neptuno | Urano
+
+en: Which part of the cell is known as its "powerhouse"? | Mitochondria | Nucleus | Ribosome | Cell membrane
+pt: Que parte da célula é conhecida como a sua "central energética"? | Mitocôndria | Núcleo | Ribossoma | Membrana celular
+es: ¿Qué parte de la célula se conoce como su "central energética"? | Mitocondria | Núcleo | Ribosoma | Membrana celular
+
+en: Which blood type is known as the universal donor? | O negative | AB positive | A positive | B negative
+pt: Que grupo sanguíneo é conhecido como dador universal? | O negativo | AB positivo | A positivo | B negativo
+es: ¿Qué grupo sanguíneo se conoce como donante universal? | O negativo | AB positivo | A positivo | B negativo
+
+en: What is the atomic number of carbon? | 6 | 8 | 12 | 14
+pt: Qual é o número atómico do carbono? | 6 | 8 | 12 | 14
+es: ¿Cuál es el número atómico del carbono? | 6 | 8 | 12 | 14
+
+en: Which metal is liquid at room temperature? | Mercury | Lead | Tin | Zinc
+pt: Que metal é líquido à temperatura ambiente? | Mercúrio | Chumbo | Estanho | Zinco
+es: ¿Qué metal es líquido a temperatura ambiente? | Mercurio | Plomo | Estaño | Zinc
+
+en: At sea level, at what temperature does water boil? | 100 °C | 90 °C | 110 °C | 120 °C
+pt: Ao nível do mar, a que temperatura ferve a água? | 100 °C | 90 °C | 110 °C | 120 °C
+es: Al nivel del mar, ¿a qué temperatura hierve el agua? | 100 °C | 90 °C | 110 °C | 120 °C
+
+en: What is the chemical formula of water? | H2O | CO2 | H2O2 | HO2
+pt: Qual é a fórmula química da água? | H2O | CO2 | H2O2 | HO2
+es: ¿Cuál es la fórmula química del agua? | H2O | CO2 | H2O2 | HO2
+
+en: Which planet rotates "on its side", with its axis tilted about 98 degrees? | Uranus | Neptune | Saturn | Venus
+pt: Que planeta roda "deitado", com o eixo inclinado cerca de 98 graus? | Úrano | Neptuno | Saturno | Vénus
+es: ¿Qué planeta gira "tumbado", con el eje inclinado unos 98 grados? | Urano | Neptuno | Saturno | Venus
+
+en: Which Portuguese mathematician invented the nonius, a forerunner of the vernier scale? | Pedro Nunes | Garcia de Orta | Gago Coutinho | Bartolomeu de Gusmão
+pt: Que matemático português inventou o nónio, antecessor da escala vernier? | Pedro Nunes | Garcia de Orta | Gago Coutinho | Bartolomeu de Gusmão
+es: ¿Qué matemático portugués inventó el nonio, precursor de la escala vernier? | Pedro Nunes | Garcia de Orta | Gago Coutinho | Bartolomeu de Gusmão
+
+en: In which unit is electrical resistance measured? | Ohm | Volt | Ampere | Watt
+pt: Em que unidade se mede a resistência elétrica? | Ohm | Volt | Ampere | Watt
+es: ¿En qué unidad se mide la resistencia eléctrica? | Ohmio | Voltio | Amperio | Vatio
+
+en: Which is the largest organ of the human body? | Skin | Liver | Brain | Lungs
+pt: Qual é o maior órgão do corpo humano? | Pele | Fígado | Cérebro | Pulmões
+es: ¿Cuál es el órgano más grande del cuerpo humano? | Piel | Hígado | Cerebro | Pulmones
+
+en: Which Spanish engineer invented the autogyro in the 1920s? | Juan de la Cierva | Isaac Peral | Leonardo Torres Quevedo | Narciso Monturiol
+pt: Que engenheiro espanhol inventou o autogiro, nos anos 1920? | Juan de la Cierva | Isaac Peral | Leonardo Torres Quevedo | Narciso Monturiol
+es: ¿Qué ingeniero español inventó el autogiro en los años veinte? | Juan de la Cierva | Isaac Peral | Leonardo Torres Quevedo | Narciso Monturiol
+
+en: Who wrote "On the Origin of Species" (1859), on evolution by natural selection? | Charles Darwin | Gregor Mendel | Jean-Baptiste Lamarck | Thomas Huxley
+pt: Quem escreveu "A Origem das Espécies" (1859), sobre a evolução por seleção natural? | Charles Darwin | Gregor Mendel | Jean-Baptiste Lamarck | Thomas Huxley
+es: ¿Quién escribió "El origen de las especies" (1859), sobre la evolución por selección natural? | Charles Darwin | Gregor Mendel | Jean-Baptiste Lamarck | Thomas Huxley
+
+en: Which particle has a negative electric charge? | Electron | Proton | Neutron | Photon
+pt: Que partícula tem carga elétrica negativa? | Eletrão | Protão | Neutrão | Fotão
+es: ¿Qué partícula tiene carga eléctrica negativa? | Electrón | Protón | Neutrón | Fotón
+
+en: How many chambers does the human heart have? | 4 | 2 | 3 | 6
+pt: Quantas cavidades tem o coração humano? | 4 | 2 | 3 | 6
+es: ¿Cuántas cavidades tiene el corazón humano? | 4 | 2 | 3 | 6
+
+en: Which supercontinent joined almost all of the Earth's land about 250 million years ago? | Pangaea | Gondwana | Laurasia | Rodinia
+pt: Que supercontinente reunia quase toda a terra firme há cerca de 250 milhões de anos? | Pangeia | Gondwana | Laurásia | Rodínia
+es: ¿Qué supercontinente reunía casi toda la tierra firme hace unos 250 millones de años? | Pangea | Gondwana | Laurasia | Rodinia
+
+en: Which element has the chemical symbol Fe? | Iron | Fluorine | Lead | Francium
+pt: Que elemento químico tem o símbolo Fe? | Ferro | Flúor | Chumbo | Frâncio
+es: ¿Qué elemento químico tiene el símbolo Fe? | Hierro | Flúor | Plomo | Francio
+
+en: Who discovered X-rays in 1895? | Wilhelm Röntgen | Henri Becquerel | Marie Curie | Ernest Rutherford
+pt: Quem descobriu os raios X, em 1895? | Wilhelm Röntgen | Henri Becquerel | Marie Curie | Ernest Rutherford
+es: ¿Quién descubrió los rayos X en 1895? | Wilhelm Röntgen | Henri Becquerel | Marie Curie | Ernest Rutherford
+
+en: Which force keeps the planets in orbit around the Sun? | Gravity | Magnetism | Friction | Inertia
+pt: Que força mantém os planetas em órbita à volta do Sol? | Gravidade | Magnetismo | Atrito | Inércia
+es: ¿Qué fuerza mantiene a los planetas en órbita alrededor del Sol? | Gravedad | Magnetismo | Rozamiento | Inercia
+
+en: Which gas is the main component of natural gas? | Methane | Propane | Butane | Ethane
+pt: Qual é o principal componente do gás natural? | Metano | Propano | Butano | Etano
+es: ¿Cuál es el principal componente del gas natural? | Metano | Propano | Butano | Etano
+
+en: What is the pH of pure water at 25 °C? | 7 | 0 | 1 | 14
+pt: Qual é o pH da água pura a 25 °C? | 7 | 0 | 1 | 14
+es: ¿Cuál es el pH del agua pura a 25 °C? | 7 | 0 | 1 | 14
+
+en: Which is the closest planet to the Sun? | Mercury | Venus | Mars | Earth
+pt: Qual é o planeta mais próximo do Sol? | Mercúrio | Vénus | Marte | Terra
+es: ¿Cuál es el planeta más cercano al Sol? | Mercurio | Venus | Marte | Tierra
+
+en: Who developed the first effective polio vaccine, announced in 1955? | Jonas Salk | Edward Jenner | Louis Pasteur | Robert Koch
+pt: Quem criou a primeira vacina eficaz contra a poliomielite, anunciada em 1955? | Jonas Salk | Edward Jenner | Louis Pasteur | Robert Koch
+es: ¿Quién creó la primera vacuna eficaz contra la polio, anunciada en 1955? | Jonas Salk | Edward Jenner | Louis Pasteur | Robert Koch
+
+en: Which noble gas gives classic advertising signs their red-orange glow? | Neon | Argon | Helium | Xenon
+pt: Que gás nobre dá a luz vermelho-alaranjada aos letreiros luminosos clássicos? | Néon | Árgon | Hélio | Xénon
+es: ¿Qué gas noble da la luz rojo anaranjada a los letreros luminosos clásicos? | Neón | Argón | Helio | Xenón
+
+en: How many planets are there in the Solar System? | 8 | 9 | 7 | 10
+pt: Quantos planetas tem o Sistema Solar? | 8 | 9 | 7 | 10
+es: ¿Cuántos planetas tiene el sistema solar? | 8 | 9 | 7 | 10
+
+en: Who proposed the theory of continental drift in 1912? | Alfred Wegener | Charles Lyell | James Hutton | Arthur Holmes
+pt: Quem propôs a teoria da deriva dos continentes, em 1912? | Alfred Wegener | Charles Lyell | James Hutton | Arthur Holmes
+es: ¿Quién propuso la teoría de la deriva continental en 1912? | Alfred Wegener | Charles Lyell | James Hutton | Arthur Holmes
+
+en: At what temperature does water freeze on the Fahrenheit scale? | 32 °F | 0 °F | 100 °F | 212 °F
+pt: A que temperatura congela a água na escala Fahrenheit? | 32 °F | 0 °F | 100 °F | 212 °F
+es: ¿A qué temperatura se congela el agua en la escala Fahrenheit? | 32 °F | 0 °F | 100 °F | 212 °F
+
+en: Edward Jenner developed the first vaccine against which disease? | Smallpox | Measles | Polio | Rabies
+pt: Edward Jenner criou a primeira vacina contra que doença? | Varíola | Sarampo | Poliomielite | Raiva
+es: ¿Contra qué enfermedad creó Edward Jenner la primera vacuna? | Viruela | Sarampión | Poliomielitis | Rabia
+
+en: Which is the longest bone in the human body? | Femur | Tibia | Humerus | Fibula
+pt: Qual é o osso mais comprido do corpo humano? | Fémur | Tíbia | Úmero | Perónio
+es: ¿Cuál es el hueso más largo del cuerpo humano? | Fémur | Tibia | Húmero | Peroné
+
+en: Which star system is the closest to our Solar System? | Alpha Centauri | Sirius | Betelgeuse | Vega
+pt: Qual é o sistema estelar mais próximo do Sistema Solar? | Alfa Centauri | Sírius | Betelgeuse | Vega
+es: ¿Cuál es el sistema estelar más cercano al sistema solar? | Alfa Centauri | Sirio | Betelgeuse | Vega
+
+en: How many chromosomes does a typical human body cell have? | 46 | 23 | 44 | 48
+pt: Quantos cromossomas tem uma célula normal do corpo humano? | 46 | 23 | 44 | 48
+es: ¿Cuántos cromosomas tiene una célula normal del cuerpo humano? | 46 | 23 | 44 | 48
+
+en: Which type of rock forms when magma or lava cools and hardens? | Igneous | Sedimentary | Metamorphic | Evaporite
+pt: Que tipo de rocha se forma quando o magma ou a lava arrefecem e solidificam? | Ígnea | Sedimentar | Metamórfica | Evaporito
+es: ¿Qué tipo de roca se forma cuando el magma o la lava se enfrían y solidifican? | Ígnea | Sedimentaria | Metamórfica | Evaporita
+
+en: Which vitamin does the skin produce when exposed to sunlight? | Vitamin D | Vitamin C | Vitamin A | Vitamin B12
+pt: Que vitamina produz a pele quando exposta à luz do sol? | Vitamina D | Vitamina C | Vitamina A | Vitamina B12
+es: ¿Qué vitamina produce la piel al exponerse a la luz del sol? | Vitamina D | Vitamina C | Vitamina A | Vitamina B12
+
+en: Marie Curie won Nobel Prizes in physics and in which other science? | Chemistry | Medicine | Mathematics | Astronomy
+pt: Além do Nobel da Física, Marie Curie ganhou o Nobel de que outra ciência? | Química | Medicina | Matemática | Astronomia
+es: Además del Nobel de Física, ¿en qué otra ciencia ganó Marie Curie el Nobel? | Química | Medicina | Matemáticas | Astronomía
+
+en: What is the scientific study of earthquakes called? | Seismology | Volcanology | Meteorology | Geodesy
+pt: Como se chama a ciência que estuda os sismos? | Sismologia | Vulcanologia | Meteorologia | Geodesia
+es: ¿Cómo se llama la ciencia que estudia los terremotos? | Sismología | Vulcanología | Meteorología | Geodesia
+
+en: Which is the most abundant chemical element in the universe? | Hydrogen | Helium | Oxygen | Carbon
+pt: Qual é o elemento químico mais abundante no Universo? | Hidrogénio | Hélio | Oxigénio | Carbono
+es: ¿Cuál es el elemento químico más abundante del universo? | Hidrógeno | Helio | Oxígeno | Carbono
+
+en: Which part of the eye controls how much light gets in? | Iris | Retina | Cornea | Lens
+pt: Que parte do olho controla a quantidade de luz que entra? | Íris | Retina | Córnea | Cristalino
+es: ¿Qué parte del ojo controla la cantidad de luz que entra? | Iris | Retina | Córnea | Cristalino
+
+en: In 1610, Galileo discovered four moons orbiting which planet? | Jupiter | Saturn | Mars | Uranus
+pt: Em 1610, Galileu descobriu quatro luas à volta de que planeta? | Júpiter | Saturno | Marte | Úrano
+es: ¿Alrededor de qué planeta descubrió Galileo cuatro lunas en 1610? | Júpiter | Saturno | Marte | Urano
+
+en: How many degrees do the interior angles of a triangle add up to? | 180° | 90° | 360° | 270°
+pt: Quanto somam os ângulos internos de um triângulo? | 180° | 90° | 360° | 270°
+es: ¿Cuánto suman los ángulos interiores de un triángulo? | 180° | 90° | 360° | 270°
+
+en: Who published the first periodic table of the elements, in 1869? | Dmitri Mendeleev | Antoine Lavoisier | John Dalton | Amedeo Avogadro
+pt: Quem publicou a primeira tabela periódica dos elementos, em 1869? | Dmitri Mendeleev | Antoine Lavoisier | John Dalton | Amedeo Avogadro
+es: ¿Quién publicó la primera tabla periódica de los elementos, en 1869? | Dmitri Mendeléiev | Antoine Lavoisier | John Dalton | Amedeo Avogadro
+
+en: Roughly what temperature is absolute zero? | -273 °C | -100 °C | -459 °C | -173 °C
+pt: A que temperatura corresponde, aproximadamente, o zero absoluto? | -273 °C | -100 °C | -459 °C | -173 °C
+es: ¿A qué temperatura corresponde, aproximadamente, el cero absoluto? | -273 °C | -100 °C | -459 °C | -173 °C
+
+en: Bronze is an alloy of copper and which other metal? | Tin | Zinc | Iron | Lead
+pt: O bronze é uma liga de cobre e de que outro metal? | Estanho | Zinco | Ferro | Chumbo
+es: El bronce es una aleación de cobre y ¿qué otro metal? | Estaño | Cinc | Hierro | Plomo
+
+en: In which unit is frequency measured? | Hertz | Joule | Newton | Pascal
+pt: Em que unidade se mede a frequência? | Hertz | Joule | Newton | Pascal
+es: ¿En qué unidad se mide la frecuencia? | Hercio | Julio | Newton | Pascal
+
+en: According to the legend, whose falling apple inspired the law of universal gravitation? | Isaac Newton | Galileo Galilei | Robert Hooke | Christiaan Huygens
+pt: Segundo a lenda, a queda de uma maçã inspirou a quem a lei da gravitação universal? | Isaac Newton | Galileu Galilei | Robert Hooke | Christiaan Huygens
+es: Según la leyenda, ¿a quién inspiró la caída de una manzana la ley de la gravitación universal? | Isaac Newton | Galileo Galilei | Robert Hooke | Christiaan Huygens
+
+en: What is the name of the galaxy we live in? | Milky Way | Andromeda | Triangulum | Sombrero
+pt: Como se chama a galáxia onde vivemos? | Via Láctea | Andrómeda | Triângulo | Sombrero
+es: ¿Cómo se llama la galaxia en la que vivimos? | Vía Láctea | Andrómeda | Triángulo | Sombrero

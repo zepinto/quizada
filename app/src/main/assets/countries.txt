@@ -1,0 +1,61 @@
+# flag|English|Português|Español|capital (en)|capital (pt)|capital (es)
+🇵🇹|Portugal|Portugal|Portugal|Lisbon|Lisboa|Lisboa
+🇪🇸|Spain|Espanha|España|Madrid|Madrid|Madrid
+🇫🇷|France|França|Francia|Paris|Paris|París
+🇮🇹|Italy|Itália|Italia|Rome|Roma|Roma
+🇩🇪|Germany|Alemanha|Alemania|Berlin|Berlim|Berlín
+🇬🇧|United Kingdom|Reino Unido|Reino Unido|London|Londres|Londres
+🇮🇪|Ireland|Irlanda|Irlanda|Dublin|Dublin|Dublín
+🇳🇱|Netherlands|Países Baixos|Países Bajos|Amsterdam|Amesterdão|Ámsterdam
+🇧🇪|Belgium|Bélgica|Bélgica|Brussels|Bruxelas|Bruselas
+🇨🇭|Switzerland|Suíça|Suiza|Bern|Berna|Berna
+🇦🇹|Austria|Áustria|Austria|Vienna|Viena|Viena
+🇬🇷|Greece|Grécia|Grecia|Athens|Atenas|Atenas
+🇸🇪|Sweden|Suécia|Suecia|Stockholm|Estocolmo|Estocolmo
+🇳🇴|Norway|Noruega|Noruega|Oslo|Oslo|Oslo
+🇩🇰|Denmark|Dinamarca|Dinamarca|Copenhagen|Copenhaga|Copenhague
+🇫🇮|Finland|Finlândia|Finlandia|Helsinki|Helsínquia|Helsinki
+🇮🇸|Iceland|Islândia|Islandia|Reykjavik|Reiquiavique|Reikiavik
+🇵🇱|Poland|Polónia|Polonia|Warsaw|Varsóvia|Varsovia
+🇨🇿|Czechia|Chéquia|Chequia|Prague|Praga|Praga
+🇭🇺|Hungary|Hungria|Hungría|Budapest|Budapeste|Budapest
+🇷🇴|Romania|Roménia|Rumanía|Bucharest|Bucareste|Bucarest
+🇭🇷|Croatia|Croácia|Croacia|Zagreb|Zagreb|Zagreb
+🇺🇦|Ukraine|Ucrânia|Ucrania|Kyiv|Kiev|Kiev
+🇹🇷|Turkey|Turquia|Turquía|Ankara|Ancara|Ankara
+🇪🇬|Egypt|Egito|Egipto|Cairo|Cairo|El Cairo
+🇲🇦|Morocco|Marrocos|Marruecos|Rabat|Rabat|Rabat
+🇿🇦|South Africa|África do Sul|Sudáfrica|Pretoria|Pretória|Pretoria
+🇰🇪|Kenya|Quénia|Kenia|Nairobi|Nairobi|Nairobi
+🇳🇬|Nigeria|Nigéria|Nigeria|Abuja|Abuja|Abuya
+🇦🇴|Angola|Angola|Angola|Luanda|Luanda|Luanda
+🇲🇿|Mozambique|Moçambique|Mozambique|Maputo|Maputo|Maputo
+🇨🇻|Cape Verde|Cabo Verde|Cabo Verde|Praia|Praia|Praia
+🇺🇸|United States|Estados Unidos|Estados Unidos|Washington|Washington|Washington
+🇨🇦|Canada|Canadá|Canadá|Ottawa|Otava|Ottawa
+🇲🇽|Mexico|México|México|Mexico City|Cidade do México|Ciudad de México
+🇨🇺|Cuba|Cuba|Cuba|Havana|Havana|La Habana
+🇧🇷|Brazil|Brasil|Brasil|Brasília|Brasília|Brasilia
+🇦🇷|Argentina|Argentina|Argentina|Buenos Aires|Buenos Aires|Buenos Aires
+🇨🇱|Chile|Chile|Chile|Santiago|Santiago|Santiago
+🇵🇪|Peru|Peru|Perú|Lima|Lima|Lima
+🇨🇴|Colombia|Colômbia|Colombia|Bogotá|Bogotá|Bogotá
+🇺🇾|Uruguay|Uruguai|Uruguay|Montevideo|Montevideu|Montevideo
+🇯🇵|Japan|Japão|Japón|Tokyo|Tóquio|Tokio
+🇨🇳|China|China|China|Beijing|Pequim|Pekín
+🇰🇷|South Korea|Coreia do Sul|Corea del Sur|Seoul|Seul|Seúl
+🇮🇳|India|Índia|India|New Delhi|Nova Deli|Nueva Delhi
+🇹🇭|Thailand|Tailândia|Tailandia|Bangkok|Banguecoque|Bangkok
+🇻🇳|Vietnam|Vietname|Vietnam|Hanoi|Hanói|Hanói
+🇮🇩|Indonesia|Indonésia|Indonesia|Jakarta|Jacarta|Yakarta
+🇵🇭|Philippines|Filipinas|Filipinas|Manila|Manila|Manila
+🇸🇦|Saudi Arabia|Arábia Saudita|Arabia Saudí|Riyadh|Riade|Riad
+🇮🇱|Israel|Israel|Israel|Jerusalem|Jerusalém|Jerusalén
+🇦🇺|Australia|Austrália|Australia|Canberra|Camberra|Canberra
+🇳🇿|New Zealand|Nova Zelândia|Nueva Zelanda|Wellington|Wellington|Wellington
+🇷🇺|Russia|Rússia|Rusia|Moscow|Moscovo|Moscú
+🇯🇲|Jamaica|Jamaica|Jamaica|Kingston|Kingston|Kingston
+🇳🇵|Nepal|Nepal|Nepal|Kathmandu|Catmandu|Katmandú
+🇱🇺|Luxembourg|Luxemburgo|Luxemburgo|Luxembourg|Luxemburgo|Luxemburgo
+🇧🇬|Bulgaria|Bulgária|Bulgaria|Sofia|Sófia|Sofía
+🇷🇸|Serbia|Sérvia|Serbia|Belgrade|Belgrado|Belgrado

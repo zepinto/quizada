@@ -1,0 +1,239 @@
+en: In which year did Christopher Columbus first reach the Americas? | 1492 | 1415 | 1522 | 1588
+pt: Em que ano chegou Cristóvão Colombo pela primeira vez à América? | 1492 | 1415 | 1522 | 1588
+es: ¿En qué año llegó Cristóbal Colón por primera vez a América? | 1492 | 1415 | 1522 | 1588
+
+en: Which treaty of 1494 divided the newly discovered world between Portugal and Spain? | Treaty of Tordesillas | Treaty of Windsor | Treaty of Utrecht | Treaty of Versailles
+pt: Que tratado de 1494 dividiu o mundo recém-descoberto entre Portugal e Espanha? | Tratado de Tordesilhas | Tratado de Windsor | Tratado de Utreque | Tratado de Versalhes
+es: ¿Qué tratado de 1494 repartió el mundo recién descubierto entre Portugal y España? | Tratado de Tordesillas | Tratado de Windsor | Tratado de Utrecht | Tratado de Versalles
+
+en: Which ancient civilisation built the pyramids of Giza? | Egyptians | Romans | Greeks | Persians
+pt: Que civilização antiga construiu as pirâmides de Gizé? | Egípcios | Romanos | Gregos | Persas
+es: ¿Qué civilización antigua construyó las pirámides de Guiza? | Egipcios | Romanos | Griegos | Persas
+
+en: In which year did the Berlin Wall fall? | 1989 | 1979 | 1991 | 1985
+pt: Em que ano caiu o Muro de Berlim? | 1989 | 1979 | 1991 | 1985
+es: ¿En qué año cayó el Muro de Berlín? | 1989 | 1979 | 1991 | 1985
+
+en: Who was the first person to walk on the Moon? | Neil Armstrong | Buzz Aldrin | Yuri Gagarin | John Glenn
+pt: Quem foi a primeira pessoa a pisar a Lua? | Neil Armstrong | Buzz Aldrin | Iuri Gagarin | John Glenn
+es: ¿Quién fue la primera persona en pisar la Luna? | Neil Armstrong | Buzz Aldrin | Yuri Gagarin | John Glenn
+
+en: In which year did the Western Roman Empire fall? | 476 | 410 | 800 | 1453
+pt: Em que ano caiu o Império Romano do Ocidente? | 476 | 410 | 800 | 1453
+es: ¿En qué año cayó el Imperio romano de Occidente? | 476 | 410 | 800 | 1453
+
+en: What happened in Portugal on 25 April 1974? | The Carnation Revolution | The fall of the monarchy | Joining the EEC | The opening of Expo 98
+pt: O que aconteceu em Portugal a 25 de abril de 1974? | A Revolução dos Cravos | A queda da monarquia | A adesão à CEE | A abertura da Expo 98
+es: ¿Qué ocurrió en Portugal el 25 de abril de 1974? | Revolución de los Claveles | Caída de la monarquía | Ingreso en la CEE | Apertura de la Expo 98
+
+en: Which Roman city was buried by the eruption of Mount Vesuvius in AD 79? | Pompeii | Carthage | Troy | Athens
+pt: Que cidade romana foi soterrada pela erupção do Vesúvio no ano 79? | Pompeia | Cartago | Troia | Atenas
+es: ¿Qué ciudad romana quedó sepultada por la erupción del Vesubio en el año 79? | Pompeya | Cartago | Troya | Atenas
+
+en: Who introduced the printing press with movable type to Europe around 1450? | Johannes Gutenberg | Leonardo da Vinci | Galileo Galilei | Isaac Newton
+pt: Quem introduziu na Europa a imprensa de tipos móveis, por volta de 1450? | Johannes Gutenberg | Leonardo da Vinci | Galileu Galilei | Isaac Newton
+es: ¿Quién introdujo en Europa la imprenta de tipos móviles, hacia 1450? | Johannes Gutenberg | Leonardo da Vinci | Galileo Galilei | Isaac Newton
+
+en: Which ancient wonder of the world stood in the city of Alexandria? | The Lighthouse | The Colossus | The Hanging Gardens | The Mausoleum
+pt: Que maravilha do mundo antigo ficava na cidade de Alexandria? | O Farol | O Colosso | Os Jardins Suspensos | O Mausoléu
+es: ¿Qué maravilla del mundo antiguo estaba en la ciudad de Alejandría? | El Faro | El Coloso | Los Jardines Colgantes | El Mausoleo
+
+en: In which year did the French Revolution begin? | 1789 | 1776 | 1815 | 1848
+pt: Em que ano começou a Revolução Francesa? | 1789 | 1776 | 1815 | 1848
+es: ¿En qué año comenzó la Revolución francesa? | 1789 | 1776 | 1815 | 1848
+
+en: Which ship sank on its maiden voyage in 1912 after hitting an iceberg? | Titanic | Lusitania | Bismarck | Mayflower
+pt: Que navio se afundou na viagem inaugural, em 1912, depois de bater num icebergue? | Titanic | Lusitania | Bismarck | Mayflower
+es: ¿Qué barco se hundió en su viaje inaugural, en 1912, tras chocar con un iceberg? | Titanic | Lusitania | Bismarck | Mayflower
+
+en: Who was the British Prime Minister for most of the Second World War? | Winston Churchill | Neville Chamberlain | Clement Attlee | Anthony Eden
+pt: Quem foi o primeiro-ministro britânico durante a maior parte da Segunda Guerra Mundial? | Winston Churchill | Neville Chamberlain | Clement Attlee | Anthony Eden
+es: ¿Quién fue el primer ministro británico durante la mayor parte de la Segunda Guerra Mundial? | Winston Churchill | Neville Chamberlain | Clement Attlee | Anthony Eden
+
+en: Which Spanish city did the Catholic Monarchs conquer in 1492, ending the Reconquista? | Granada | Seville | Córdoba | Toledo
+pt: Que cidade espanhola foi conquistada pelos Reis Católicos em 1492, pondo fim à Reconquista? | Granada | Sevilha | Córdova | Toledo
+es: ¿Qué ciudad española conquistaron los Reyes Católicos en 1492, poniendo fin a la Reconquista? | Granada | Sevilla | Córdoba | Toledo
+
+en: Which battle of 1815 was Napoleon's final defeat? | Waterloo | Austerlitz | Trafalgar | Leipzig
+pt: Que batalha de 1815 foi a derrota final de Napoleão? | Waterloo | Austerlitz | Trafalgar | Leipzig
+es: ¿Qué batalla de 1815 fue la derrota definitiva de Napoleón? | Waterloo | Austerlitz | Trafalgar | Leipzig
+
+en: Which queen of Egypt had love affairs with Julius Caesar and Mark Antony? | Cleopatra | Nefertiti | Hatshepsut | Dido
+pt: Que rainha do Egito teve romances com Júlio César e Marco António? | Cleópatra | Nefertiti | Hatshepsut | Dido
+es: ¿Qué reina de Egipto tuvo romances con Julio César y Marco Antonio? | Cleopatra | Nefertiti | Hatshepsut | Dido
+
+en: Which European capital was destroyed by an earthquake and a tsunami in 1755? | Lisbon | Madrid | Rome | Vienna
+pt: Que capital europeia foi destruída por um terramoto e um maremoto em 1755? | Lisboa | Madrid | Roma | Viena
+es: ¿Qué capital europea fue destruida por un terremoto y un maremoto en 1755? | Lisboa | Madrid | Roma | Viena
+
+en: Which country gave the Statue of Liberty to the United States? | France | United Kingdom | Spain | Italy
+pt: Que país ofereceu a Estátua da Liberdade aos Estados Unidos? | França | Reino Unido | Espanha | Itália
+es: ¿Qué país regaló la Estatua de la Libertad a Estados Unidos? | Francia | Reino Unido | España | Italia
+
+en: Which civilisation built Machu Picchu, high in the Andes? | Incas | Aztecs | Maya | Olmecs
+pt: Que civilização construiu Machu Picchu, no alto dos Andes? | Incas | Astecas | Maias | Olmecas
+es: ¿Qué civilización construyó Machu Picchu, en lo alto de los Andes? | Incas | Aztecas | Mayas | Olmecas
+
+en: Which US president led the Union in the Civil War and was assassinated in 1865? | Abraham Lincoln | George Washington | Thomas Jefferson | Ulysses S. Grant
+pt: Que presidente dos EUA liderou a União na Guerra Civil e foi assassinado em 1865? | Abraham Lincoln | George Washington | Thomas Jefferson | Ulysses S. Grant
+es: ¿Qué presidente de EE. UU. dirigió la Unión en la Guerra Civil y fue asesinado en 1865? | Abraham Lincoln | George Washington | Thomas Jefferson | Ulysses S. Grant
+
+en: Who was granted the first patent for the telephone, in 1876? | Alexander Graham Bell | Thomas Edison | Nikola Tesla | Guglielmo Marconi
+pt: Quem obteve a primeira patente do telefone, em 1876? | Alexander Graham Bell | Thomas Edison | Nikola Tesla | Guglielmo Marconi
+es: ¿Quién obtuvo la primera patente del teléfono, en 1876? | Alexander Graham Bell | Thomas Edison | Nikola Tesla | Guglielmo Marconi
+
+en: Who led the expedition that first sailed around the world, although he died on the way? | Ferdinand Magellan | Francis Drake | James Cook | Amerigo Vespucci
+pt: Quem liderou a expedição que deu a primeira volta ao mundo, embora tenha morrido pelo caminho? | Fernão de Magalhães | Francis Drake | James Cook | Américo Vespúcio
+es: ¿Quién dirigió la expedición que dio la primera vuelta al mundo, aunque murió por el camino? | Fernando de Magallanes | Francis Drake | James Cook | Américo Vespucio
+
+en: Who led the Soviet Union during the Second World War? | Joseph Stalin | Vladimir Lenin | Nikita Khrushchev | Leon Trotsky
+pt: Quem liderava a União Soviética durante a Segunda Guerra Mundial? | José Estaline | Vladimir Lenine | Nikita Khrushchov | Leon Trotsky
+es: ¿Quién dirigía la Unión Soviética durante la Segunda Guerra Mundial? | Iósif Stalin | Vladímir Lenin | Nikita Jrushchov | León Trotski
+
+en: In which year did the Spanish Civil War begin? | 1936 | 1931 | 1939 | 1945
+pt: Em que ano começou a Guerra Civil de Espanha? | 1936 | 1931 | 1939 | 1945
+es: ¿En qué año comenzó la Guerra Civil española? | 1936 | 1931 | 1939 | 1945
+
+en: In 1385, Portugal defeated Castile at which famous battle? | Aljubarrota | Ourique | Toro | Salado
+pt: Em 1385, Portugal derrotou Castela em que famosa batalha? | Aljubarrota | Ourique | Toro | Salado
+es: En 1385, Portugal derrotó a Castilla en ¿qué famosa batalla? | Aljubarrota | Ourique | Toro | Salado
+
+en: Which Roman emperor gave his name to a wall built across northern England? | Hadrian | Nero | Caligula | Trajan
+pt: Que imperador romano deu o nome a uma muralha construída no norte de Inglaterra? | Adriano | Nero | Calígula | Trajano
+es: ¿Qué emperador romano dio nombre a una muralla construida en el norte de Inglaterra? | Adriano | Nerón | Calígula | Trajano
+
+en: Which Mongol leader founded the Mongol Empire in the 13th century? | Genghis Khan | Kublai Khan | Attila | Tamerlane
+pt: Que líder mongol fundou o Império Mongol no século XIII? | Gengis Khan | Kublai Khan | Átila | Tamerlão
+es: ¿Qué líder mongol fundó el Imperio mongol en el siglo XIII? | Gengis Kan | Kublai Kan | Atila | Tamerlán
+
+en: Which Spanish conquistador defeated the Aztec Empire? | Hernán Cortés | Francisco Pizarro | Vasco Núñez de Balboa | Juan Ponce de León
+pt: Que conquistador espanhol derrotou o Império Asteca? | Hernán Cortés | Francisco Pizarro | Vasco Núñez de Balboa | Juan Ponce de León
+es: ¿Qué conquistador español derrotó al Imperio azteca? | Hernán Cortés | Francisco Pizarro | Vasco Núñez de Balboa | Juan Ponce de León
+
+en: Whose assassination in Sarajevo in 1914 set off the First World War? | Archduke Franz Ferdinand | Emperor Franz Joseph | Tsar Nicholas II | Kaiser Wilhelm II
+pt: O assassinato de quem, em Sarajevo, em 1914, desencadeou a Primeira Guerra Mundial? | Francisco Fernando | Francisco José | Czar Nicolau II | Kaiser Guilherme II
+es: ¿El asesinato de quién, en Sarajevo en 1914, desencadenó la Primera Guerra Mundial? | Francisco Fernando | Francisco José | Zar Nicolás II | Káiser Guillermo II
+
+en: Who was the first emperor of Rome? | Augustus | Julius Caesar | Tiberius | Constantine
+pt: Quem foi o primeiro imperador de Roma? | Augusto | Júlio César | Tibério | Constantino
+es: ¿Quién fue el primer emperador de Roma? | Augusto | Julio César | Tiberio | Constantino
+
+en: Who gave the famous "I Have a Dream" speech in Washington in 1963? | Martin Luther King Jr. | Malcolm X | John F. Kennedy | Rosa Parks
+pt: Quem fez o famoso discurso "I Have a Dream" em Washington, em 1963? | Martin Luther King Jr. | Malcolm X | John F. Kennedy | Rosa Parks
+es: ¿Quién pronunció el famoso discurso "I Have a Dream" en Washington en 1963? | Martin Luther King Jr. | Malcolm X | John F. Kennedy | Rosa Parks
+
+en: Which ancient region, between the Tigris and Euphrates, developed cuneiform writing? | Mesopotamia | Ancient Egypt | Ancient Greece | Phoenicia
+pt: Que região antiga, entre o Tigre e o Eufrates, criou a escrita cuneiforme? | Mesopotâmia | Antigo Egito | Grécia Antiga | Fenícia
+es: ¿Qué región antigua, entre el Tigris y el Éufrates, creó la escritura cuneiforme? | Mesopotamia | Antiguo Egipto | Antigua Grecia | Fenicia
+
+en: Which Portuguese prince, born in 1394, is known as "the Navigator"? | Prince Henry | Prince Pedro | Prince Fernando | Prince John
+pt: Que infante português, nascido em 1394, ficou conhecido como "o Navegador"? | Infante D. Henrique | Infante D. Pedro | Infante D. Fernando | Infante D. João
+es: ¿Qué infante portugués, nacido en 1394, es conocido como "el Navegante"? | Infante Enrique | Infante Pedro | Infante Fernando | Infante Juan
+
+en: The Hundred Years' War was fought mainly between which two kingdoms? | England and France | Spain and Portugal | France and Spain | England and Scotland
+pt: A Guerra dos Cem Anos opôs sobretudo que dois reinos? | Inglaterra e França | Espanha e Portugal | França e Espanha | Inglaterra e Escócia
+es: ¿Qué dos reinos se enfrentaron principalmente en la guerra de los Cien Años? | Inglaterra y Francia | España y Portugal | Francia y España | Inglaterra y Escocia
+
+en: Which country attacked the US naval base at Pearl Harbor in December 1941? | Japan | Germany | Italy | Soviet Union
+pt: Que país atacou a base naval norte-americana de Pearl Harbor em dezembro de 1941? | Japão | Alemanha | Itália | União Soviética
+es: ¿Qué país atacó la base naval estadounidense de Pearl Harbor en diciembre de 1941? | Japón | Alemania | Italia | Unión Soviética
+
+en: Which English king was forced to seal the Magna Carta in 1215? | King John | Richard the Lionheart | Henry II | Edward I
+pt: Que rei inglês foi obrigado a selar a Magna Carta em 1215? | João sem Terra | Ricardo Coração de Leão | Henrique II | Eduardo I
+es: ¿Qué rey inglés fue obligado a sellar la Carta Magna en 1215? | Juan sin Tierra | Ricardo Corazón de León | Enrique II | Eduardo I
+
+en: On which island was Napoleon Bonaparte born? | Corsica | Sardinia | Elba | Sicily
+pt: Em que ilha nasceu Napoleão Bonaparte? | Córsega | Sardenha | Elba | Sicília
+es: ¿En qué isla nació Napoleón Bonaparte? | Córcega | Cerdeña | Elba | Sicilia
+
+en: Which Viking explorer reached North America around the year 1000? | Leif Erikson | Erik the Red | Harald Hardrada | Ragnar Lothbrok
+pt: Que explorador viking chegou à América do Norte por volta do ano 1000? | Leif Erikson | Erik, o Vermelho | Harald Hardrada | Ragnar Lothbrok
+es: ¿Qué explorador vikingo llegó a América del Norte hacia el año 1000? | Leif Erikson | Erik el Rojo | Harald Hardrada | Ragnar Lodbrok
+
+en: Which Spanish king sent the "Invincible Armada" against England in 1588? | Philip II | Charles V | Philip V | Ferdinand II
+pt: Que rei espanhol enviou a "Armada Invencível" contra Inglaterra em 1588? | Filipe II | Carlos V | Filipe V | Fernando II
+es: ¿Qué rey español envió la "Armada Invencible" contra Inglaterra en 1588? | Felipe II | Carlos V | Felipe V | Fernando II
+
+en: Which country did Nelson Mandela lead as its first Black president? | South Africa | Zimbabwe | Kenya | Namibia
+pt: Que país foi liderado por Nelson Mandela como o seu primeiro presidente negro? | África do Sul | Zimbabué | Quénia | Namíbia
+es: ¿Qué país dirigió Nelson Mandela como su primer presidente negro? | Sudáfrica | Zimbabue | Kenia | Namibia
+
+en: Who was the tutor of the young Alexander the Great? | Aristotle | Plato | Socrates | Pythagoras
+pt: Quem foi o professor do jovem Alexandre, o Grande? | Aristóteles | Platão | Sócrates | Pitágoras
+es: ¿Quién fue el maestro del joven Alejandro Magno? | Aristóteles | Platón | Sócrates | Pitágoras
+
+en: In 1500, which navigator claimed Brazil for the Portuguese crown? | Pedro Álvares Cabral | Ferdinand Magellan | Gil Eanes | João Gonçalves Zarco
+pt: Em 1500, que navegador chegou ao Brasil ao serviço da coroa portuguesa? | Pedro Álvares Cabral | Fernão de Magalhães | Gil Eanes | João Gonçalves Zarco
+es: En 1500, ¿qué navegante llegó a Brasil al servicio de la corona portuguesa? | Pedro Álvares Cabral | Fernando de Magallanes | Gil Eanes | João Gonçalves Zarco
+
+en: Which Carthaginian general crossed the Alps with war elephants to attack Rome? | Hannibal | Hamilcar | Hasdrubal | Scipio
+pt: Que general cartaginês atravessou os Alpes com elefantes de guerra para atacar Roma? | Aníbal | Amílcar | Asdrúbal | Cipião
+es: ¿Qué general cartaginés cruzó los Alpes con elefantes de guerra para atacar Roma? | Aníbal | Amílcar | Asdrúbal | Escipión
+
+en: What was the name of the regime led by António de Oliveira Salazar in Portugal? | Estado Novo | First Republic | Regeneration | Constitutional Monarchy
+pt: Como se chamava o regime liderado por António de Oliveira Salazar em Portugal? | Estado Novo | Primeira República | Regeneração | Monarquia Constitucional
+es: ¿Cómo se llamaba el régimen dirigido por António de Oliveira Salazar en Portugal? | Estado Novo | Primera República | Regeneración | Monarquía constitucional
+
+en: Which US president resigned in 1974 because of the Watergate scandal? | Richard Nixon | Gerald Ford | Lyndon B. Johnson | Jimmy Carter
+pt: Que presidente dos EUA se demitiu em 1974 por causa do escândalo Watergate? | Richard Nixon | Gerald Ford | Lyndon B. Johnson | Jimmy Carter
+es: ¿Qué presidente de EE. UU. dimitió en 1974 por el escándalo Watergate? | Richard Nixon | Gerald Ford | Lyndon B. Johnson | Jimmy Carter
+
+en: In which French region did the Allied D-Day landings take place in June 1944? | Normandy | Brittany | Provence | Picardy
+pt: Em que região francesa decorreu o desembarque aliado do Dia D, em junho de 1944? | Normandia | Bretanha | Provença | Picardia
+es: ¿En qué región francesa tuvo lugar el desembarco aliado del Día D, en junio de 1944? | Normandía | Bretaña | Provenza | Picardía
+
+en: In 711, which people crossed from North Africa and began the conquest of the Iberian Peninsula? | The Moors | The Visigoths | The Vikings | The Vandals
+pt: Em 711, que povo atravessou do Norte de África e iniciou a conquista da Península Ibérica? | Os Mouros | Os Visigodos | Os Vikings | Os Vândalos
+es: En 711, ¿qué pueblo cruzó desde el norte de África e inició la conquista de la península ibérica? | Los musulmanes | Los visigodos | Los vikingos | Los vándalos
+
+en: Who was the first human to travel into space, in 1961? | Yuri Gagarin | Alexei Leonov | John Glenn | Alan Shepard
+pt: Quem foi o primeiro ser humano a viajar até ao espaço, em 1961? | Yuri Gagarin | Alexei Leonov | John Glenn | Alan Shepard
+es: ¿Quién fue el primer ser humano en viajar al espacio, en 1961? | Yuri Gagarin | Alexéi Leónov | John Glenn | Alan Shepard
+
+en: Who published the 95 Theses in 1517, starting the Protestant Reformation? | Martin Luther | John Calvin | Henry VIII | Erasmus
+pt: Quem publicou as 95 Teses em 1517, dando início à Reforma Protestante? | Martinho Lutero | João Calvino | Henrique VIII | Erasmo
+es: ¿Quién publicó las 95 tesis en 1517, dando inicio a la Reforma protestante? | Martín Lutero | Juan Calvino | Enrique VIII | Erasmo
+
+en: Who became King of Spain in 1975, after the death of Franco? | Juan Carlos I | Felipe VI | Alfonso XIII | Felipe V
+pt: Quem se tornou rei de Espanha em 1975, após a morte de Franco? | Juan Carlos I | Filipe VI | Afonso XIII | Filipe V
+es: ¿Quién se convirtió en rey de España en 1975, tras la muerte de Franco? | Juan Carlos I | Felipe VI | Alfonso XIII | Felipe V
+
+en: In 1453, Constantinople was conquered by which empire? | Ottoman Empire | Mongol Empire | Persian Empire | Russian Empire
+pt: Em 1453, Constantinopla foi conquistada por que império? | Império Otomano | Império Mongol | Império Persa | Império Russo
+es: En 1453, ¿qué imperio conquistó Constantinopla? | Imperio otomano | Imperio mongol | Imperio persa | Imperio ruso
+
+en: Which Indian leader led the famous Salt March of 1930? | Mahatma Gandhi | Jawaharlal Nehru | Subhas Chandra Bose | B. R. Ambedkar
+pt: Que líder indiano liderou a famosa Marcha do Sal de 1930? | Mahatma Gandhi | Jawaharlal Nehru | Subhas Chandra Bose | B. R. Ambedkar
+es: ¿Qué líder indio encabezó la famosa Marcha de la Sal de 1930? | Mahatma Gandhi | Jawaharlal Nehru | Subhas Chandra Bose | B. R. Ambedkar
+
+en: The 1986 Chernobyl nuclear disaster happened in what is now which country? | Ukraine | Russia | Belarus | Poland
+pt: O desastre nuclear de Chernobyl, em 1986, aconteceu no território de que país atual? | Ucrânia | Rússia | Bielorrússia | Polónia
+es: El desastre nuclear de Chernóbil, en 1986, ocurrió en lo que hoy es ¿qué país? | Ucrania | Rusia | Bielorrusia | Polonia
+
+en: Which Spartan king led the famous 300 at the Battle of Thermopylae? | Leonidas | Xerxes | Pericles | Lycurgus
+pt: Que rei espartano comandou os famosos 300 na Batalha das Termópilas? | Leónidas | Xerxes | Péricles | Licurgo
+es: ¿Qué rey espartano dirigió a los famosos 300 en la batalla de las Termópilas? | Leónidas | Jerjes | Pericles | Licurgo
+
+en: Who was the first woman to fly solo across the Atlantic, in 1932? | Amelia Earhart | Amy Johnson | Bessie Coleman | Valentina Tereshkova
+pt: Quem foi a primeira mulher a atravessar sozinha o Atlântico de avião, em 1932? | Amelia Earhart | Amy Johnson | Bessie Coleman | Valentina Tereshkova
+es: ¿Quién fue la primera mujer en cruzar sola el Atlántico en avión, en 1932? | Amelia Earhart | Amy Johnson | Bessie Coleman | Valentina Tereshkova
+
+en: In which year did the Russian Revolution bring the Bolsheviks to power? | 1917 | 1905 | 1923 | 1914
+pt: Em que ano a Revolução Russa levou os bolcheviques ao poder? | 1917 | 1905 | 1923 | 1914
+es: ¿En qué año llevó la Revolución rusa a los bolcheviques al poder? | 1917 | 1905 | 1923 | 1914
+
+en: Which disease devastated Europe from 1347, killing millions in the Black Death? | Bubonic plague | Smallpox | Cholera | Typhus
+pt: Que doença devastou a Europa a partir de 1347, matando milhões de pessoas? | Peste bubónica | Varíola | Cólera | Tifo
+es: ¿Qué enfermedad asoló Europa a partir de 1347, matando a millones de personas? | Peste bubónica | Viruela | Cólera | Tifus
+
+en: To which colony did the Portuguese royal family flee in 1807, escaping Napoleon's troops? | Brazil | Angola | Goa | Mozambique
+pt: Para que colónia fugiu a família real portuguesa em 1807, escapando às tropas de Napoleão? | Brasil | Angola | Goa | Moçambique
+es: ¿A qué colonia huyó la familia real portuguesa en 1807, escapando de las tropas de Napoleón? | Brasil | Angola | Goa | Mozambique
+
+en: Which archaeologist discovered the tomb of Tutankhamun in 1922? | Howard Carter | Heinrich Schliemann | Arthur Evans | Flinders Petrie
+pt: Que arqueólogo descobriu o túmulo de Tutankhamon em 1922? | Howard Carter | Heinrich Schliemann | Arthur Evans | Flinders Petrie
+es: ¿Qué arqueólogo descubrió la tumba de Tutankamón en 1922? | Howard Carter | Heinrich Schliemann | Arthur Evans | Flinders Petrie
+
+en: Which battle of 1066 led to the Norman conquest of England? | Hastings | Agincourt | Bannockburn | Bosworth
+pt: Que batalha de 1066 levou à conquista normanda de Inglaterra? | Hastings | Azincourt | Bannockburn | Bosworth
+es: ¿Qué batalla de 1066 dio paso a la conquista normanda de Inglaterra? | Hastings | Azincourt | Bannockburn | Bosworth

@@ -1,0 +1,263 @@
+en: How many players does a football team have on the pitch? | 11 | 10 | 12 | 9
+pt: Quantos jogadores tem uma equipa de futebol em campo? | 11 | 10 | 12 | 9
+es: ¿Cuántos jugadores tiene un equipo de fútbol en el campo? | 11 | 10 | 12 | 9
+
+en: Which Spanish city hosted the 1992 Summer Olympics? | Barcelona | Madrid | Seville | Valencia
+pt: Que cidade espanhola recebeu os Jogos Olímpicos de 1992? | Barcelona | Madrid | Sevilha | Valência
+es: ¿Qué ciudad española acogió los Juegos Olímpicos de 1992? | Barcelona | Madrid | Sevilla | Valencia
+
+en: Which is the oldest of the four Grand Slam tennis tournaments? | Wimbledon | US Open | Roland Garros | Australian Open
+pt: Qual é o mais antigo dos quatro torneios do Grand Slam de ténis? | Wimbledon | US Open | Roland Garros | Open da Austrália
+es: ¿Cuál es el más antiguo de los cuatro torneos de Grand Slam de tenis? | Wimbledon | US Open | Roland Garros | Abierto de Australia
+
+en: Which Spanish cyclist won five Tours de France in a row, from 1991 to 1995? | Miguel Induráin | Pedro Delgado | Luis Ocaña | Federico Bahamontes
+pt: Que ciclista espanhol ganhou cinco Voltas a França seguidas, de 1991 a 1995? | Miguel Induráin | Pedro Delgado | Luis Ocaña | Federico Bahamontes
+es: ¿Qué ciclista español ganó cinco Tours de Francia seguidos, de 1991 a 1995? | Miguel Induráin | Pedro Delgado | Luis Ocaña | Federico Bahamontes
+
+en: What is the highest possible score with three darts? | 180 | 150 | 170 | 200
+pt: Qual é a pontuação máxima possível com três dardos? | 180 | 150 | 170 | 200
+es: ¿Cuál es la puntuación máxima posible con tres dardos? | 180 | 150 | 170 | 200
+
+en: In which sport do players sweep the ice with brooms? | Curling | Ice hockey | Bobsleigh | Biathlon
+pt: Em que desporto se varre o gelo com vassouras? | Curling | Hóquei no gelo | Bobsleigh | Biatlo
+es: ¿En qué deporte se barre el hielo con escobas? | Curling | Hockey sobre hielo | Bobsleigh | Biatlón
+
+en: In golf, what is a score of one stroke under par on a hole called? | Birdie | Eagle | Bogey | Albatross
+pt: No golfe, como se chama fazer um buraco com uma pancada abaixo do par? | Birdie | Eagle | Bogey | Albatroz
+es: En golf, ¿cómo se llama hacer un hoyo con un golpe bajo par? | Birdie | Eagle | Bogey | Albatros
+
+en: Which Portuguese runner won the Olympic marathon in Los Angeles in 1984? | Carlos Lopes | Fernando Mamede | António Leitão | Domingos Castro
+pt: Que atleta português ganhou a maratona olímpica de Los Angeles, em 1984? | Carlos Lopes | Fernando Mamede | António Leitão | Domingos Castro
+es: ¿Qué atleta portugués ganó el maratón olímpico de Los Ángeles en 1984? | Carlos Lopes | Fernando Mamede | António Leitão | Domingos Castro
+
+en: Which Portuguese footballer, the "Black Panther", was top scorer at the 1966 World Cup? | Eusébio | Mário Coluna | José Torres | António Simões
+pt: Que futebolista português, o "Pantera Negra", foi o melhor marcador do Mundial de 1966? | Eusébio | Mário Coluna | José Torres | António Simões
+es: ¿Qué futbolista portugués, la "Pantera Negra", fue el máximo goleador del Mundial de 1966? | Eusébio | Mário Coluna | José Torres | António Simões
+
+en: How many rings are there on the Olympic flag? | 5 | 4 | 6 | 7
+pt: Quantos anéis tem a bandeira olímpica? | 5 | 4 | 6 | 7
+es: ¿Cuántos anillos tiene la bandera olímpica? | 5 | 4 | 6 | 7
+
+en: On which surface is the Wimbledon tennis tournament played? | Grass | Clay | Hard court | Carpet
+pt: Em que piso se joga o torneio de ténis de Wimbledon? | Relva | Terra batida | Piso duro | Alcatifa
+es: ¿Sobre qué superficie se juega el torneo de tenis de Wimbledon? | Hierba | Tierra batida | Pista dura | Moqueta
+
+en: Which country won the football European Championship in 2016? | Portugal | France | Germany | Spain
+pt: Que país ganhou o Campeonato da Europa de futebol em 2016? | Portugal | França | Alemanha | Espanha
+es: ¿Qué país ganó la Eurocopa de fútbol en 2016? | Portugal | Francia | Alemania | España
+
+en: How long is an Olympic swimming pool? | 50 m | 25 m | 100 m | 75 m
+pt: Que comprimento tem uma piscina olímpica? | 50 m | 25 m | 100 m | 75 m
+es: ¿Cuánto mide de largo una piscina olímpica? | 50 m | 25 m | 100 m | 75 m
+
+en: In which country were the ancient Olympic Games held? | Greece | Italy | Egypt | Turkey
+pt: Em que país se realizavam os Jogos Olímpicos da Antiguidade? | Grécia | Itália | Egito | Turquia
+es: ¿En qué país se celebraban los Juegos Olímpicos de la Antigüedad? | Grecia | Italia | Egipto | Turquía
+
+en: What colour is the jersey of the leader of the Tour de France? | Yellow | Green | Pink | Red
+pt: De que cor é a camisola do líder da Volta a França? | Amarela | Verde | Rosa | Vermelha
+es: ¿De qué color es el maillot del líder del Tour de Francia? | Amarillo | Verde | Rosa | Rojo
+
+en: In which city were the first modern Olympic Games held, in 1896? | Athens | Paris | London | Rome
+pt: Em que cidade se realizaram os primeiros Jogos Olímpicos modernos, em 1896? | Atenas | Paris | Londres | Roma
+es: ¿En qué ciudad se celebraron los primeros Juegos Olímpicos modernos, en 1896? | Atenas | París | Londres | Roma
+
+en: Which country won the first football World Cup, in 1930? | Uruguay | Brazil | Argentina | Italy
+pt: Que país ganhou o primeiro Campeonato do Mundo de futebol, em 1930? | Uruguai | Brasil | Argentina | Itália
+es: ¿Qué país ganó el primer Mundial de fútbol, en 1930? | Uruguay | Brasil | Argentina | Italia
+
+en: How high above the floor is a basketball hoop? | 3.05 m | 2.75 m | 3.25 m | 3.50 m
+pt: A que altura do chão está o cesto de basquetebol? | 3,05 m | 2,75 m | 3,25 m | 3,50 m
+es: ¿A qué altura del suelo está el aro de baloncesto? | 3,05 m | 2,75 m | 3,25 m | 3,50 m
+
+en: What is the official distance of a marathon? | 42.195 km | 40.195 km | 45.195 km | 38.195 km
+pt: Qual é a distância oficial de uma maratona? | 42,195 km | 40,195 km | 45,195 km | 38,195 km
+es: ¿Cuál es la distancia oficial de un maratón? | 42,195 km | 40,195 km | 45,195 km | 38,195 km
+
+en: What colour is the card that sends a footballer off? | Red | Yellow | Blue | Black
+pt: De que cor é o cartão que expulsa um jogador de futebol? | Vermelho | Amarelo | Azul | Preto
+es: ¿De qué color es la tarjeta que expulsa a un futbolista? | Roja | Amarilla | Azul | Negra
+
+en: In Formula 1, which flag signals the end of the race? | Chequered | Red | Yellow | Blue
+pt: Na Fórmula 1, que bandeira assinala o fim da corrida? | Axadrezada | Vermelha | Amarela | Azul
+es: En Fórmula 1, ¿qué bandera señala el final de la carrera? | A cuadros | Roja | Amarilla | Azul
+
+en: Which Brazilian three-time Formula 1 champion died at Imola in 1994? | Ayrton Senna | Nelson Piquet | Emerson Fittipaldi | Rubens Barrichello
+pt: Que piloto brasileiro, tricampeão de Fórmula 1, morreu em Ímola em 1994? | Ayrton Senna | Nelson Piquet | Emerson Fittipaldi | Rubens Barrichello
+es: ¿Qué piloto brasileño, tricampeón de Fórmula 1, murió en Imola en 1994? | Ayrton Senna | Nelson Piquet | Emerson Fittipaldi | Rubens Barrichello
+
+en: Which country won the football World Cup in 2010? | Spain | Netherlands | Germany | Brazil
+pt: Que país ganhou o Campeonato do Mundo de futebol em 2010? | Espanha | Países Baixos | Alemanha | Brasil
+es: ¿Qué país ganó el Mundial de fútbol en 2010? | España | Países Bajos | Alemania | Brasil
+
+en: In which city did Jesse Owens win four gold medals at the 1936 Olympics? | Berlin | Munich | Amsterdam | Los Angeles
+pt: Em que cidade ganhou Jesse Owens quatro medalhas de ouro nos Jogos Olímpicos de 1936? | Berlim | Munique | Amesterdão | Los Angeles
+es: ¿En qué ciudad ganó Jesse Owens cuatro medallas de oro en los Juegos Olímpicos de 1936? | Berlín | Múnich | Ámsterdam | Los Ángeles
+
+en: Which gymnast scored the first perfect 10 at the Olympic Games, in 1976? | Nadia Comaneci | Olga Korbut | Nellie Kim | Larisa Latynina
+pt: Que ginasta conseguiu o primeiro 10 perfeito nos Jogos Olímpicos, em 1976? | Nadia Comaneci | Olga Korbut | Nellie Kim | Larisa Latynina
+es: ¿Qué gimnasta logró el primer 10 perfecto en unos Juegos Olímpicos, en 1976? | Nadia Comaneci | Olga Korbut | Nellie Kim | Larisa Latynina
+
+en: Which sport is played with a shuttlecock? | Badminton | Squash | Table tennis | Cricket
+pt: Que desporto se joga com um volante? | Badminton | Squash | Ténis de mesa | Críquete
+es: ¿Qué deporte se juega con un volante? | Bádminton | Squash | Tenis de mesa | Críquet
+
+en: How many players per team are on the court in indoor volleyball? | 6 | 5 | 7 | 4
+pt: Quantos jogadores de cada equipa estão em campo no voleibol de pavilhão? | 6 | 5 | 7 | 4
+es: ¿Cuántos jugadores de cada equipo hay en pista en el voleibol de pabellón? | 6 | 5 | 7 | 4
+
+en: Which Portuguese athlete won the women's marathon at the 1988 Seoul Olympics? | Rosa Mota | Fernanda Ribeiro | Aurora Cunha | Manuela Machado
+pt: Que atleta portuguesa venceu a maratona feminina nos Jogos Olímpicos de Seul 1988? | Rosa Mota | Fernanda Ribeiro | Aurora Cunha | Manuela Machado
+es: ¿Qué atleta portuguesa ganó el maratón femenino en los Juegos de Seúl 1988? | Rosa Mota | Fernanda Ribeiro | Aurora Cunha | Manuela Machado
+
+en: In rugby union, how many points is a try worth? | 5 | 3 | 4 | 6
+pt: No râguebi de 15, quantos pontos vale um ensaio? | 5 | 3 | 4 | 6
+es: En el rugby a 15, ¿cuántos puntos vale un ensayo? | 5 | 3 | 4 | 6
+
+en: In which sport is the America's Cup contested? | Sailing | Rowing | Polo | Golf
+pt: Em que desporto se disputa a America's Cup? | Vela | Remo | Polo | Golfe
+es: ¿En qué deporte se disputa la America's Cup? | Vela | Remo | Polo | Golf
+
+en: Which Spanish driver was Formula 1 world champion in 2005 and 2006? | Fernando Alonso | Carlos Sainz | Pedro de la Rosa | Marc Gené
+pt: Que piloto espanhol foi campeão do mundo de Fórmula 1 em 2005 e 2006? | Fernando Alonso | Carlos Sainz | Pedro de la Rosa | Marc Gené
+es: ¿Qué piloto español fue campeón del mundo de Fórmula 1 en 2005 y 2006? | Fernando Alonso | Carlos Sainz | Pedro de la Rosa | Marc Gené
+
+en: In tennis, which score comes after 30? | 40 | 45 | 35 | 50
+pt: No ténis, que pontuação vem depois de 30? | 40 | 45 | 35 | 50
+es: En tenis, ¿qué puntuación viene después de 30? | 40 | 45 | 35 | 50
+
+en: Which club won the first European Cup, in 1956? | Real Madrid | Benfica | AC Milan | Stade de Reims
+pt: Que clube venceu a primeira Taça dos Campeões Europeus, em 1956? | Real Madrid | Benfica | AC Milan | Stade de Reims
+es: ¿Qué club ganó la primera Copa de Europa, en 1956? | Real Madrid | Benfica | AC Milan | Stade de Reims
+
+en: In which country did taekwondo originate? | South Korea | Japan | China | Thailand
+pt: Em que país nasceu o taekwondo? | Coreia do Sul | Japão | China | Tailândia
+es: ¿En qué país nació el taekwondo? | Corea del Sur | Japón | China | Tailandia
+
+en: In snooker, how many points is the black ball worth? | 7 | 5 | 6 | 8
+pt: No snooker, quantos pontos vale a bola preta? | 7 | 5 | 6 | 8
+es: En el snooker, ¿cuántos puntos vale la bola negra? | 7 | 5 | 6 | 8
+
+en: In which event did Nelson Évora win Olympic gold at Beijing 2008? | Triple jump | Long jump | High jump | Pole vault
+pt: Em que prova ganhou Nelson Évora o ouro olímpico em Pequim 2008? | Triplo salto | Salto em comprimento | Salto em altura | Salto com vara
+es: ¿En qué prueba ganó Nelson Évora el oro olímpico en Pekín 2008? | Triple salto | Salto de longitud | Salto de altura | Salto con pértiga
+
+en: Who invented basketball in 1891? | James Naismith | Walter Camp | Abner Doubleday | William G. Morgan
+pt: Quem inventou o basquetebol, em 1891? | James Naismith | Walter Camp | Abner Doubleday | William G. Morgan
+es: ¿Quién inventó el baloncesto en 1891? | James Naismith | Walter Camp | Abner Doubleday | William G. Morgan
+
+en: In which sport did Portugal's Telma Monteiro win an Olympic bronze medal in Rio 2016? | Judo | Taekwondo | Wrestling | Fencing
+pt: Em que modalidade ganhou Telma Monteiro a medalha de bronze olímpica no Rio 2016? | Judo | Taekwondo | Luta | Esgrima
+es: ¿En qué deporte ganó la portuguesa Telma Monteiro el bronce olímpico en Río 2016? | Judo | Taekwondo | Lucha | Esgrima
+
+en: In baseball, how many strikes put the batter out? | 3 | 2 | 4 | 5
+pt: No basebol, quantos "strikes" eliminam o batedor? | 3 | 2 | 4 | 5
+es: En béisbol, ¿cuántos "strikes" eliminan al bateador? | 3 | 2 | 4 | 5
+
+en: Which Spanish golfer won The Open three times and the Masters twice? | Seve Ballesteros | José María Olazábal | Sergio García | Miguel Ángel Jiménez
+pt: Que golfista espanhol venceu o Open Britânico três vezes e o Masters duas? | Seve Ballesteros | José María Olazábal | Sergio García | Miguel Ángel Jiménez
+es: ¿Qué golfista español ganó tres veces el Open Británico y dos el Masters? | Seve Ballesteros | José María Olazábal | Sergio García | Miguel Ángel Jiménez
+
+en: In which sport is the Stanley Cup awarded? | Ice hockey | Baseball | American football | Basketball
+pt: Em que desporto se atribui a Taça Stanley? | Hóquei no gelo | Basebol | Futebol americano | Basquetebol
+es: ¿En qué deporte se entrega la Copa Stanley? | Hockey sobre hielo | Béisbol | Fútbol americano | Baloncesto
+
+en: In which sport have Portugal and Spain dominated the World Championships for decades? | Roller hockey | Handball | Water polo | Futsal
+pt: Em que desporto Portugal e Espanha dominam há décadas os Campeonatos do Mundo? | Hóquei em patins | Andebol | Polo aquático | Futsal
+es: ¿En qué deporte dominan desde hace décadas España y Portugal los Mundiales? | Hockey sobre patines | Balonmano | Waterpolo | Fútbol sala
+
+en: Who was the first man to run a mile in under four minutes, in 1954? | Roger Bannister | Jesse Owens | Emil Zátopek | Paavo Nurmi
+pt: Quem foi o primeiro homem a correr uma milha em menos de quatro minutos, em 1954? | Roger Bannister | Jesse Owens | Emil Zátopek | Paavo Nurmi
+es: ¿Quién fue el primer hombre en correr una milla en menos de cuatro minutos, en 1954? | Roger Bannister | Jesse Owens | Emil Zátopek | Paavo Nurmi
+
+en: Which country hosted the 1982 football World Cup? | Spain | Italy | Argentina | Mexico
+pt: Que país organizou o Mundial de futebol de 1982? | Espanha | Itália | Argentina | México
+es: ¿Qué país organizó el Mundial de fútbol de 1982? | España | Italia | Argentina | México
+
+en: How many players are there in a cricket team? | 11 | 9 | 12 | 15
+pt: Quantos jogadores tem uma equipa de críquete? | 11 | 9 | 12 | 15
+es: ¿Cuántos jugadores tiene un equipo de críquet? | 11 | 9 | 12 | 15
+
+en: Which country beat hosts Portugal in the Euro 2004 final in Lisbon? | Greece | France | Netherlands | Czech Republic
+pt: Que seleção venceu Portugal na final do Euro 2004, em Lisboa? | Grécia | França | Países Baixos | República Checa
+es: ¿Qué selección venció a Portugal, la anfitriona, en la final de la Euro 2004 en Lisboa? | Grecia | Francia | Países Bajos | República Checa
+
+en: In which sport do competitors use a foil, an épée and a sabre? | Fencing | Archery | Kendo | Polo
+pt: Em que desporto se usam o florete, a espada e o sabre? | Esgrima | Tiro com arco | Kendo | Polo
+es: ¿En qué deporte se usan el florete, la espada y el sable? | Esgrima | Tiro con arco | Kendo | Polo
+
+en: Which Spanish player won the Olympic badminton gold in Rio 2016? | Carolina Marín | Garbiñe Muguruza | Mireia Belmonte | Lydia Valentín
+pt: Que espanhola ganhou o ouro olímpico de badminton no Rio 2016? | Carolina Marín | Garbiñe Muguruza | Mireia Belmonte | Lydia Valentín
+es: ¿Qué española ganó el oro olímpico de bádminton en Río 2016? | Carolina Marín | Garbiñe Muguruza | Mireia Belmonte | Lydia Valentín
+
+en: How long does a football match last, not counting stoppage time or extra time? | 90 minutes | 80 minutes | 100 minutes | 120 minutes
+pt: Quanto dura um jogo de futebol, sem contar descontos nem prolongamento? | 90 minutos | 80 minutos | 100 minutos | 120 minutos
+es: ¿Cuánto dura un partido de fútbol, sin contar el descuento ni la prórroga? | 90 minutos | 80 minutos | 100 minutos | 120 minutos
+
+en: In American football, how many points is a touchdown worth? | 6 | 7 | 3 | 5
+pt: No futebol americano, quantos pontos vale um touchdown? | 6 | 7 | 3 | 5
+es: En el fútbol americano, ¿cuántos puntos vale un touchdown? | 6 | 7 | 3 | 5
+
+en: Which Spanish player won the Roland Garros tennis tournament 14 times? | Rafael Nadal | Carlos Alcaraz | Carlos Moyá | Juan Carlos Ferrero
+pt: Que tenista espanhol venceu 14 vezes o torneio de Roland Garros? | Rafael Nadal | Carlos Alcaraz | Carlos Moyá | Juan Carlos Ferrero
+es: ¿Qué tenista español ganó 14 veces el torneo de Roland Garros? | Rafael Nadal | Carlos Alcaraz | Carlos Moyá | Juan Carlos Ferrero
+
+en: Which martial art's name means "the gentle way" in Japanese? | Judo | Karate | Aikido | Kendo
+pt: Que arte marcial tem um nome que significa "o caminho suave" em japonês? | Judo | Karaté | Aikido | Kendo
+es: ¿Qué arte marcial tiene un nombre que significa "el camino suave" en japonés? | Judo | Kárate | Aikido | Kendo
+
+en: Which American swimmer won eight gold medals at the 2008 Beijing Olympics? | Michael Phelps | Mark Spitz | Ryan Lochte | Ian Thorpe
+pt: Que nadador norte-americano ganhou oito medalhas de ouro em Pequim 2008? | Michael Phelps | Mark Spitz | Ryan Lochte | Ian Thorpe
+es: ¿Qué nadador estadounidense ganó ocho medallas de oro en Pekín 2008? | Michael Phelps | Mark Spitz | Ryan Lochte | Ian Thorpe
+
+en: How many players per team, goalkeeper included, are on the ice in ice hockey? | 6 | 5 | 7 | 11
+pt: No hóquei no gelo, quantos jogadores de cada equipa estão em pista, guarda-redes incluído? | 6 | 5 | 7 | 11
+es: En el hockey sobre hielo, ¿cuántos jugadores por equipo hay en pista, portero incluido? | 6 | 5 | 7 | 11
+
+en: Which Portuguese town became world famous for giant-wave surfing at its Praia do Norte? | Nazaré | Ericeira | Peniche | Sagres
+pt: Que vila portuguesa ficou famosa no mundo inteiro pelo surf de ondas gigantes na Praia do Norte? | Nazaré | Ericeira | Peniche | Sagres
+es: ¿Qué pueblo portugués se hizo famoso en todo el mundo por el surf de olas gigantes en Praia do Norte? | Nazaré | Ericeira | Peniche | Sagres
+
+en: Who ran the 100 metres in 9.58 seconds in Berlin in 2009? | Usain Bolt | Asafa Powell | Yohan Blake | Tyson Gay
+pt: Quem correu os 100 metros em 9,58 segundos em Berlim, em 2009? | Usain Bolt | Asafa Powell | Yohan Blake | Tyson Gay
+es: ¿Quién corrió los 100 metros en 9,58 segundos en Berlín, en 2009? | Usain Bolt | Asafa Powell | Yohan Blake | Tyson Gay
+
+en: How many holes are played in a standard round of golf? | 18 | 9 | 16 | 20
+pt: Quantos buracos tem uma volta normal de golfe? | 18 | 9 | 16 | 20
+es: ¿Cuántos hoyos tiene un recorrido normal de golf? | 18 | 9 | 16 | 20
+
+en: Which Portuguese coach won the Champions League with FC Porto in 2004 and Inter in 2010? | José Mourinho | André Villas-Boas | Fernando Santos | Jorge Jesus
+pt: Que treinador português venceu a Liga dos Campeões com o FC Porto (2004) e o Inter (2010)? | José Mourinho | André Villas-Boas | Fernando Santos | Jorge Jesus
+es: ¿Qué entrenador portugués ganó la Champions con el Oporto (2004) y el Inter (2010)? | José Mourinho | André Villas-Boas | Fernando Santos | Jorge Jesus
+
+en: Which event combines cross-country skiing and rifle shooting? | Biathlon | Nordic combined | Triathlon | Pentathlon
+pt: Que modalidade combina esqui de fundo e tiro com carabina? | Biatlo | Combinado nórdico | Triatlo | Pentatlo
+es: ¿Qué modalidad combina esquí de fondo y tiro con carabina? | Biatlón | Combinada nórdica | Triatlón | Pentatlón
+
+en: How many rounds is a men's professional boxing world title fight? | 12 | 10 | 15 | 8
+pt: Quantos assaltos tem um combate masculino de boxe profissional para título mundial? | 12 | 10 | 15 | 8
+es: ¿Cuántos asaltos tiene un combate masculino de boxeo profesional por un título mundial? | 12 | 10 | 15 | 8
+
+en: Which tennis player won all four Grand Slams and Olympic gold in the same year, 1988? | Steffi Graf | Martina Navratilova | Monica Seles | Chris Evert
+pt: Que tenista ganhou os quatro torneios do Grand Slam e o ouro olímpico no mesmo ano, 1988? | Steffi Graf | Martina Navratilova | Monica Seles | Chris Evert
+es: ¿Qué tenista ganó los cuatro Grand Slam y el oro olímpico en el mismo año, 1988? | Steffi Graf | Martina Navratilova | Monica Seles | Chris Evert
+
+en: In which city is the famous Maracanã football stadium? | Rio de Janeiro | São Paulo | Buenos Aires | Montevideo
+pt: Em que cidade fica o famoso estádio de futebol do Maracanã? | Rio de Janeiro | São Paulo | Buenos Aires | Montevideu
+es: ¿En qué ciudad está el famoso estadio de fútbol de Maracaná? | Río de Janeiro | São Paulo | Buenos Aires | Montevideo
+
+en: Which Formula 1 team is known for its red cars and prancing horse badge? | Ferrari | McLaren | Williams | Lotus
+pt: Que equipa de Fórmula 1 é conhecida pelos carros vermelhos e pelo cavalo empinado? | Ferrari | McLaren | Williams | Lotus
+es: ¿Qué escudería de Fórmula 1 es conocida por sus coches rojos y su caballo rampante? | Ferrari | McLaren | Williams | Lotus
+
+en: Which team did Spain beat 4-0 in the Euro 2012 final? | Italy | Germany | Portugal | France
+pt: Que seleção perdeu 4-0 com a Espanha na final do Euro 2012? | Itália | Alemanha | Portugal | França
+es: ¿A qué selección goleó España por 4-0 en la final de la Euro 2012? | Italia | Alemania | Portugal | Francia
+
+en: In snooker, what is the classic maximum break? | 147 | 100 | 180 | 200
+pt: No snooker, qual é a clássica tacada máxima? | 147 | 100 | 180 | 200
+es: En el snooker, ¿cuál es la clásica tacada máxima? | 147 | 100 | 180 | 200
+
+en: In handball, how many players per team are on court, goalkeeper included? | 7 | 6 | 5 | 8
+pt: No andebol, quantos jogadores de cada equipa estão em campo, guarda-redes incluído? | 7 | 6 | 5 | 8
+es: En balonmano, ¿cuántos jugadores por equipo hay en pista, portero incluido? | 7 | 6 | 5 | 8

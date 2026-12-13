@@ -1,0 +1,143 @@
+en: How many days are there in a leap year? | 366 | 365 | 364 | 367
+pt: Quantos dias tem um ano bissexto? | 366 | 365 | 364 | 367
+es: ¿Cuántos días tiene un año bisiesto? | 366 | 365 | 364 | 367
+
+en: Which letter appears in no US state's name? | Q | Z | X | J
+pt: Que letra não aparece no nome de nenhum estado dos EUA? | Q | Z | X | J
+es: ¿Qué letra no aparece en el nombre de ningún estado de EE. UU.? | Q | Z | X | J
+
+en: Which Roman god gave his name to the month of March? | Mars | Janus | Juno | Jupiter
+pt: Que deus romano deu o nome ao mês de março? | Marte | Jano | Juno | Júpiter
+es: ¿Qué dios romano dio nombre al mes de marzo? | Marte | Jano | Juno | Júpiter
+
+en: What does a numismatist collect? | Coins | Stamps | Butterflies | Maps
+pt: O que coleciona um numismata? | Moedas | Selos | Borboletas | Mapas
+es: ¿Qué colecciona un numismático? | Monedas | Sellos | Mariposas | Mapas
+
+en: What colour are aircraft "black box" flight recorders actually painted? | Orange | Black | Yellow | Red
+pt: De que cor são, na verdade, as "caixas negras" dos aviões? | Laranja | Preto | Amarelo | Vermelho
+es: ¿De qué color son en realidad las "cajas negras" de los aviones? | Naranja | Negro | Amarillo | Rojo
+
+en: Who is the king of the gods in Greek mythology? | Zeus | Poseidon | Hades | Apollo
+pt: Quem é o rei dos deuses na mitologia grega? | Zeus | Poseidon | Hades | Apolo
+es: ¿Quién es el rey de los dioses en la mitología griega? | Zeus | Poseidón | Hades | Apolo
+
+en: Which pope gave his name to the calendar most of the world uses today? | Gregory XIII | Julius II | Pius V | Leo X
+pt: Que papa deu o nome ao calendário que hoje se usa em quase todo o mundo? | Gregório XIII | Júlio II | Pio V | Leão X
+es: ¿Qué papa dio nombre al calendario que hoy se usa en casi todo el mundo? | Gregorio XIII | Julio II | Pío V | León X
+
+en: How many hours are there in a week? | 168 | 144 | 172 | 186
+pt: Quantas horas tem uma semana? | 168 | 144 | 172 | 186
+es: ¿Cuántas horas tiene una semana? | 168 | 144 | 172 | 186
+
+en: What is the capital of Australia? | Canberra | Sydney | Melbourne | Perth
+pt: Qual é a capital da Austrália? | Camberra | Sydney | Melbourne | Perth
+es: ¿Cuál es la capital de Australia? | Canberra | Sídney | Melbourne | Perth
+
+en: What is Thor's hammer called in Norse mythology? | Mjölnir | Gungnir | Yggdrasil | Bifröst
+pt: Como se chama o martelo de Thor na mitologia nórdica? | Mjölnir | Gungnir | Yggdrasil | Bifröst
+es: ¿Cómo se llama el martillo de Thor en la mitología nórdica? | Mjölnir | Gungnir | Yggdrasil | Bifröst
+
+en: Who painted the Mona Lisa? | Leonardo da Vinci | Michelangelo | Raphael | Botticelli
+pt: Quem pintou a Mona Lisa? | Leonardo da Vinci | Miguel Ângelo | Rafael | Botticelli
+es: ¿Quién pintó la Gioconda? | Leonardo da Vinci | Miguel Ángel | Rafael | Botticelli
+
+en: In which year did euro banknotes and coins come into circulation? | 2002 | 1999 | 2000 | 2004
+pt: Em que ano entraram em circulação as notas e moedas de euro? | 2002 | 1999 | 2000 | 2004
+es: ¿En qué año empezaron a circular los billetes y monedas de euro? | 2002 | 1999 | 2000 | 2004
+
+en: Which Roman numeral stands for 50? | L | C | D | V
+pt: Que numeral romano representa o 50? | L | C | D | V
+es: ¿Qué número romano representa el 50? | L | C | D | V
+
+en: Which mythical creature is reborn from its own ashes? | Phoenix | Griffin | Pegasus | Harpy
+pt: Que criatura mitológica renasce das próprias cinzas? | Fénix | Grifo | Pégaso | Harpia
+es: ¿Qué criatura mitológica renace de sus propias cenizas? | Fénix | Grifo | Pegaso | Arpía
+
+en: The word "algebra" comes from which language? | Arabic | Greek | Latin | Persian
+pt: A palavra "álgebra" vem de que língua? | Árabe | Grego | Latim | Persa
+es: ¿De qué lengua viene la palabra "álgebra"? | Árabe | Griego | Latín | Persa
+
+en: Whose portrait is on the US one-dollar bill? | George Washington | Abraham Lincoln | Benjamin Franklin | Thomas Jefferson
+pt: Quem aparece na nota de um dólar americano? | George Washington | Abraham Lincoln | Benjamin Franklin | Thomas Jefferson
+es: ¿Quién aparece en el billete de un dólar estadounidense? | George Washington | Abraham Lincoln | Benjamin Franklin | Thomas Jefferson
+
+en: Arachnophobia is the fear of what? | Spiders | Heights | Snakes | Closed spaces
+pt: A aracnofobia é o medo de quê? | Aranhas | Alturas | Cobras | Espaços fechados
+es: ¿A qué se tiene miedo con la aracnofobia? | Arañas | Alturas | Serpientes | Espacios cerrados
+
+en: In which year was the Eiffel Tower completed? | 1889 | 1900 | 1875 | 1914
+pt: Em que ano ficou concluída a Torre Eiffel? | 1889 | 1900 | 1875 | 1914
+es: ¿En qué año se terminó la Torre Eiffel? | 1889 | 1900 | 1875 | 1914
+
+en: Who wrote "Don Quixote"? | Miguel de Cervantes | Lope de Vega | Calderón de la Barca | Francisco de Quevedo
+pt: Quem escreveu "D. Quixote de la Mancha"? | Miguel de Cervantes | Lope de Vega | Calderón de la Barca | Francisco de Quevedo
+es: ¿Quién escribió "Don Quijote de la Mancha"? | Miguel de Cervantes | Lope de Vega | Calderón de la Barca | Francisco de Quevedo
+
+en: In English, which day of the week is named after the god Thor? | Thursday | Tuesday | Wednesday | Friday
+pt: Em inglês, que dia da semana deve o nome ao deus Thor? | Thursday | Tuesday | Wednesday | Friday
+es: En inglés, ¿qué día de la semana debe su nombre al dios Thor? | Thursday | Tuesday | Wednesday | Friday
+
+en: What is the currency of Japan? | Yen | Won | Yuan | Baht
+pt: Qual é a moeda do Japão? | Iene | Won | Yuan | Baht
+es: ¿Cuál es la moneda de Japón? | Yen | Won | Yuan | Baht
+
+en: Which of the Seven Wonders of the Ancient World still stands? | Great Pyramid of Giza | Colossus of Rhodes | Lighthouse of Alexandria | Hanging Gardens
+pt: Qual das Sete Maravilhas do Mundo Antigo ainda existe? | Grande Pirâmide de Gizé | Colosso de Rodes | Farol de Alexandria | Jardins Suspensos
+es: ¿Cuál de las Siete Maravillas del Mundo Antiguo sigue en pie? | Gran Pirámide de Guiza | Coloso de Rodas | Faro de Alejandría | Jardines Colgantes
+
+en: A golden wedding anniversary celebrates how many years of marriage? | 50 | 25 | 40 | 60
+pt: As bodas de ouro celebram quantos anos de casamento? | 50 | 25 | 40 | 60
+es: ¿Cuántos años de matrimonio se celebran en las bodas de oro? | 50 | 25 | 40 | 60
+
+en: Which Greek hero could only be wounded in his heel? | Achilles | Hercules | Odysseus | Perseus
+pt: Que herói grego só podia ser ferido no calcanhar? | Aquiles | Hércules | Ulisses | Perseu
+es: ¿Qué héroe griego solo podía ser herido en el talón? | Aquiles | Hércules | Ulises | Perseo
+
+en: What was Spain's currency before the euro? | Peseta | Escudo | Real | Franc
+pt: Qual era a moeda de Espanha antes do euro? | Peseta | Escudo | Real | Franco
+es: ¿Cuál era la moneda de España antes del euro? | Peseta | Escudo | Real | Franco
+
+en: How many minutes are there in a day? | 1440 | 1240 | 1400 | 1460
+pt: Quantos minutos tem um dia? | 1440 | 1240 | 1400 | 1460
+es: ¿Cuántos minutos tiene un día? | 1440 | 1240 | 1400 | 1460
+
+en: Which Spanish artist painted "Guernica"? | Pablo Picasso | Salvador Dalí | Joan Miró | Francisco de Goya
+pt: Que pintor espanhol pintou "Guernica"? | Pablo Picasso | Salvador Dalí | Joan Miró | Francisco de Goya
+es: ¿Qué pintor español pintó el "Guernica"? | Pablo Picasso | Salvador Dalí | Joan Miró | Francisco de Goya
+
+en: What is the Roman name of the Greek goddess Aphrodite? | Venus | Minerva | Diana | Juno
+pt: Qual é o nome romano da deusa grega Afrodite? | Vénus | Minerva | Diana | Juno
+es: ¿Cuál es el nombre romano de la diosa griega Afrodita? | Venus | Minerva | Diana | Juno
+
+en: How many cards are in a standard poker deck, without jokers? | 52 | 54 | 48 | 50
+pt: Quantas cartas tem um baralho de póquer normal, sem jokers? | 52 | 54 | 48 | 50
+es: ¿Cuántas cartas tiene una baraja de póquer normal, sin comodines? | 52 | 54 | 48 | 50
+
+en: The abbreviation "e.g." comes from which Latin phrase? | exempli gratia | ergo gratia | et genera | exempla grata
+pt: A abreviatura inglesa "e.g." vem de que expressão latina? | exempli gratia | ergo gratia | et genera | exempla grata
+es: ¿De qué expresión latina viene la abreviatura inglesa "e.g."? | exempli gratia | ergo gratia | et genera | exempla grata
+
+en: Which Spanish town throws a giant tomato fight every August? | Buñol | Pamplona | Ronda | Cuenca
+pt: Que vila espanhola faz uma enorme batalha de tomates todos os agostos? | Buñol | Pamplona | Ronda | Cuenca
+es: ¿Qué pueblo español celebra cada agosto una enorme batalla de tomates? | Buñol | Pamplona | Ronda | Cuenca
+
+en: Which zodiac sign is symbolised by a goat? | Capricorn | Aries | Taurus | Sagittarius
+pt: Que signo do zodíaco é simbolizado por uma cabra? | Capricórnio | Carneiro | Touro | Sagitário
+es: ¿Qué signo del zodiaco se representa con una cabra? | Capricornio | Aries | Tauro | Sagitario
+
+en: Who flew too close to the sun on wings of feathers and wax? | Icarus | Daedalus | Theseus | Hermes
+pt: Quem voou demasiado perto do sol com asas de penas e cera? | Ícaro | Dédalo | Teseu | Hermes
+es: ¿Quién voló demasiado cerca del sol con alas de plumas y cera? | Ícaro | Dédalo | Teseo | Hermes
+
+en: What do you call a word that reads the same backwards, like "radar"? | Palindrome | Anagram | Acronym | Homonym
+pt: Como se chama uma palavra que se lê igual de trás para a frente, como "radar"? | Palíndromo | Anagrama | Acrónimo | Homónimo
+es: ¿Cómo se llama una palabra que se lee igual al revés, como "radar"? | Palíndromo | Anagrama | Acrónimo | Homónimo
+
+en: In Spain, on which day do the Three Wise Men bring children their presents? | 6 January | 24 December | 1 January | 8 December
+pt: Em Espanha, em que dia os Reis Magos trazem os presentes às crianças? | 6 de janeiro | 24 de dezembro | 1 de janeiro | 8 de dezembro
+es: ¿Qué día traen los Reyes Magos los regalos a los niños en España? | 6 de enero | 24 de diciembre | 1 de enero | 8 de diciembre
+
+en: What is the capital of Canada? | Ottawa | Toronto | Montreal | Vancouver
+pt: Qual é a capital do Canadá? | Otava | Toronto | Montreal | Vancouver
+es: ¿Cuál es la capital de Canadá? | Ottawa | Toronto | Montreal | Vancouver

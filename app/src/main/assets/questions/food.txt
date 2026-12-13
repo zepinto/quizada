@@ -1,0 +1,263 @@
+en: Which Italian city is considered the birthplace of pizza? | Naples | Rome | Milan | Venice
+pt: Que cidade italiana é considerada o berço da pizza? | Nápoles | Roma | Milão | Veneza
+es: ¿Qué ciudad italiana se considera la cuna de la pizza? | Nápoles | Roma | Milán | Venecia
+
+en: Besides eggs, what is the essential ingredient of a Spanish tortilla? | Potato | Rice | Courgette | Sweetcorn
+pt: Além dos ovos, qual é o ingrediente essencial da tortilha espanhola? | Batata | Arroz | Curgete | Milho
+es: Además de huevos, ¿cuál es el ingrediente esencial de la tortilla española? | Patata | Arroz | Calabacín | Maíz
+
+en: Wine is made from which fruit? | Grapes | Apples | Plums | Cherries
+pt: De que fruto se faz o vinho? | Uva | Maçã | Ameixa | Cereja
+es: ¿De qué fruta se hace el vino? | Uva | Manzana | Ciruela | Cereza
+
+en: What does the Scoville scale measure? | Heat of chilli peppers | Sweetness of fruit | Acidity of wine | Bitterness of beer
+pt: O que mede a escala de Scoville? | O picante das malaguetas | A doçura da fruta | A acidez do vinho | O amargor da cerveja
+es: ¿Qué mide la escala Scoville? | El picante de los chiles | El dulzor de la fruta | La acidez del vino | El amargor de la cerveza
+
+en: Chocolate is made from the seeds of which plant? | Cacao | Coffee | Carob | Vanilla
+pt: O chocolate faz-se com as sementes de que planta? | Cacaueiro | Cafeeiro | Alfarrobeira | Baunilha
+es: ¿Con las semillas de qué planta se hace el chocolate? | Cacao | Café | Algarrobo | Vainilla
+
+en: Which pastry is the Belém district of Lisbon famous for? | Pastel de nata | Bola de Berlim | Queijada | Travesseiro
+pt: Por que doce é famoso o bairro de Belém, em Lisboa? | Pastel de nata | Bola de Berlim | Queijada | Travesseiro
+es: ¿Por qué dulce es famoso el barrio de Belém, en Lisboa? | Pastel de nata | Bola de Berlim | Queijada | Travesseiro
+
+en: Which Spanish rice dish is named after the wide pan it is cooked in? | Paella | Fabada | Cocido | Pisto
+pt: Que prato espanhol de arroz tem o nome da frigideira larga em que é cozinhado? | Paella | Fabada | Cocido | Pisto
+es: ¿Qué plato español de arroz lleva el nombre de la sartén ancha en la que se cocina? | Paella | Fabada | Cocido | Pisto
+
+en: Which spirit is the base of a caipirinha? | Cachaça | White rum | Vodka | Tequila
+pt: Que bebida espirituosa é a base da caipirinha? | Cachaça | Rum branco | Vodka | Tequila
+es: ¿Qué bebida alcohólica es la base de la caipiriña? | Cachaza | Ron blanco | Vodka | Tequila
+
+en: Which Japanese drink is made from fermented rice? | Sake | Soju | Matcha | Ouzo
+pt: Que bebida japonesa é feita de arroz fermentado? | Saqué | Soju | Matcha | Ouzo
+es: ¿Qué bebida japonesa se elabora con arroz fermentado? | Sake | Soju | Matcha | Ouzo
+
+en: Which Italian cheese is the traditional base of tiramisu? | Mascarpone | Ricotta | Mozzarella | Gorgonzola
+pt: Que queijo italiano é a base tradicional do tiramisù? | Mascarpone | Ricotta | Mozzarella | Gorgonzola
+es: ¿Qué queso italiano es la base tradicional del tiramisú? | Mascarpone | Ricotta | Mozzarella | Gorgonzola
+
+en: Port wine is produced in the valley of which river? | Douro | Tagus | Minho | Mondego
+pt: O vinho do Porto é produzido no vale de que rio? | Douro | Tejo | Minho | Mondego
+es: ¿En el valle de qué río se produce el vino de Oporto? | Duero | Tajo | Miño | Mondego
+
+en: What is tofu made from? | Soybeans | Rice | Wheat | Goat's milk
+pt: De que é feito o tofu? | Soja | Arroz | Trigo | Leite de cabra
+es: ¿De qué está hecho el tofu? | Soja | Arroz | Trigo | Leche de cabra
+
+en: Which Portuguese soup is made with potato and finely shredded kale? | Caldo verde | Açorda | Canja | Sopa da pedra
+pt: Que sopa portuguesa se faz com batata e couve cortada muito fina? | Caldo verde | Açorda | Canja | Sopa da pedra
+es: ¿Qué sopa portuguesa se hace con patata y col cortada muy fina? | Caldo verde | Açorda | Canja | Sopa da pedra
+
+en: Which nut is marzipan made from? | Almond | Hazelnut | Walnut | Pistachio
+pt: Com que fruto seco se faz o maçapão? | Amêndoa | Avelã | Noz | Pistácio
+es: ¿Con qué fruto seco se hace el mazapán? | Almendra | Avellana | Nuez | Pistacho
+
+en: Which pasta's name means "little worms" in Italian? | Vermicelli | Farfalle | Penne | Linguine
+pt: O nome de que massa significa "pequenos vermes" em italiano? | Vermicelli | Farfalle | Penne | Linguine
+es: ¿El nombre de qué pasta significa "gusanitos" en italiano? | Vermicelli | Farfalle | Penne | Linguine
+
+en: Which country does sushi come from? | Japan | China | Thailand | Vietnam
+pt: De que país vem o sushi? | Japão | China | Tailândia | Vietname
+es: ¿De qué país procede el sushi? | Japón | China | Tailandia | Vietnam
+
+en: The coffee plant is native to which country? | Ethiopia | Brazil | Colombia | Indonesia
+pt: De que país é originária a planta do café? | Etiópia | Brasil | Colômbia | Indonésia
+es: ¿De qué país es originaria la planta del café? | Etiopía | Brasil | Colombia | Indonesia
+
+en: Which ingredient gives beer its bitter taste? | Hops | Barley | Yeast | Malt
+pt: Que ingrediente dá à cerveja o seu sabor amargo? | Lúpulo | Cevada | Levedura | Malte
+es: ¿Qué ingrediente da a la cerveza su sabor amargo? | Lúpulo | Cebada | Levadura | Malta
+
+en: Which Andalusian soup is made with tomato and served cold? | Gazpacho | Caldo gallego | Sopa de ajo | Escudella
+pt: Que sopa andaluza se faz com tomate e se serve fria? | Gaspacho | Caldo galego | Sopa de alho | Escudella
+es: ¿Qué sopa andaluza se hace con tomate y se sirve fría? | Gazpacho | Caldo gallego | Sopa de ajo | Escudella
+
+en: Which spice comes from the stigmas of a crocus flower? | Saffron | Turmeric | Paprika | Cumin
+pt: Que especiaria se obtém dos estigmas de uma flor de croco? | Açafrão | Curcuma | Pimentão-doce | Cominhos
+es: ¿Qué especia se obtiene de los estigmas de una flor de croco? | Azafrán | Cúrcuma | Pimentón | Comino
+
+en: What is the main ingredient of an omelette? | Eggs | Flour | Milk | Cheese
+pt: Qual é o ingrediente principal de uma omelete? | Ovos | Farinha | Leite | Queijo
+es: ¿Cuál es el ingrediente principal de una tortilla francesa? | Huevos | Harina | Leche | Queso
+
+en: Which cured pork is used in a traditional Roman carbonara? | Guanciale | Prosciutto | Mortadella | Salami
+pt: Que carne de porco curada se usa na carbonara romana tradicional? | Guanciale | Prosciutto | Mortadela | Salame
+es: ¿Qué carne de cerdo curada se usa en la carbonara romana tradicional? | Guanciale | Prosciutto | Mortadela | Salami
+
+en: What is the main ingredient of guacamole? | Avocado | Green pepper | Cucumber | Spinach
+pt: Qual é o ingrediente principal do guacamole? | Abacate | Pimento verde | Pepino | Espinafres
+es: ¿Cuál es el ingrediente principal del guacamole? | Aguacate | Pimiento verde | Pepino | Espinacas
+
+en: Which country does feta cheese come from? | Greece | Italy | France | Switzerland
+pt: De que país vem o queijo feta? | Grécia | Itália | França | Suíça
+es: ¿De qué país procede el queso feta? | Grecia | Italia | Francia | Suiza
+
+en: What is the main ingredient of hummus? | Chickpeas | Lentils | Broad beans | Aubergine
+pt: Qual é o ingrediente principal do hummus? | Grão-de-bico | Lentilhas | Favas | Beringela
+es: ¿Cuál es el ingrediente principal del hummus? | Garbanzos | Lentejas | Habas | Berenjena
+
+en: Which country does kimchi come from? | Korea | Japan | China | Mongolia
+pt: De que país vem o kimchi? | Coreia | Japão | China | Mongólia
+es: ¿De qué país procede el kimchi? | Corea | Japón | China | Mongolia
+
+en: Which Swiss cheese is famous for its large holes? | Emmental | Gruyère | Gouda | Brie
+pt: Que queijo suíço é famoso pelos seus grandes buracos? | Emmental | Gruyère | Gouda | Brie
+es: ¿Qué queso suizo es famoso por sus grandes agujeros? | Emmental | Gruyère | Gouda | Brie
+
+en: The finest Iberian ham comes from pigs fattened on what? | Acorns | Chestnuts | Corn | Barley
+pt: O melhor presunto ibérico vem de porcos engordados com quê? | Bolotas | Castanhas | Milho | Cevada
+es: El mejor jamón ibérico procede de cerdos engordados con ¿qué? | Bellotas | Castañas | Maíz | Cebada
+
+en: Which spice gives Hungarian goulash its red colour? | Paprika | Saffron | Turmeric | Cinnamon
+pt: Que especiaria dá a cor vermelha ao goulash húngaro? | Paprica | Açafrão | Curcuma | Canela
+es: ¿Qué especia da su color rojo al gulash húngaro? | Pimentón | Azafrán | Cúrcuma | Canela
+
+en: Which Portuguese city is the francesinha sandwich from? | Porto | Lisbon | Coimbra | Braga
+pt: De que cidade portuguesa é a francesinha? | Porto | Lisboa | Coimbra | Braga
+es: ¿De qué ciudad portuguesa es el sándwich francesinha? | Oporto | Lisboa | Coímbra | Braga
+
+en: Which white grape is typical of Galicia's Rías Baixas wines? | Albariño | Verdejo | Airén | Macabeo
+pt: Que casta branca é típica dos vinhos das Rías Baixas, na Galiza? | Alvarinho | Verdejo | Airén | Macabeo
+es: ¿Qué uva blanca es típica de los vinos de las Rías Baixas? | Albariño | Verdejo | Airén | Macabeo
+
+en: Which fish do the Portuguese say can be cooked in 1001 ways? | Cod | Sardine | Hake | Tuna
+pt: De que peixe se diz em Portugal que há 1001 maneiras de o cozinhar? | Bacalhau | Sardinha | Pescada | Atum
+es: ¿De qué pescado dicen los portugueses que hay 1001 formas de cocinarlo? | Bacalao | Sardina | Merluza | Atún
+
+en: What is churros traditionally dipped in, in Spain? | Hot chocolate | Coffee | Honey | Caramel
+pt: Em Espanha, em que se molham tradicionalmente os churros? | Chocolate quente | Café | Mel | Caramelo
+es: ¿En qué se mojan tradicionalmente los churros? | Chocolate caliente | Café | Miel | Caramelo
+
+en: Which nut is used in traditional Genoese pesto? | Pine nuts | Walnuts | Almonds | Cashews
+pt: Que fruto seco leva o pesto genovês tradicional? | Pinhões | Nozes | Amêndoas | Cajus
+es: ¿Qué fruto seco lleva el pesto genovés tradicional? | Piñones | Nueces | Almendras | Anacardos
+
+en: Which Portuguese island gives its name to a famous fortified wine? | Madeira | São Miguel | Faial | Porto Santo
+pt: Que ilha portuguesa dá nome a um famoso vinho licoroso? | Madeira | São Miguel | Faial | Porto Santo
+es: ¿Qué isla portuguesa da nombre a un famoso vino generoso? | Madeira | San Miguel | Faial | Porto Santo
+
+en: What is the largest fruit that grows on a tree? | Jackfruit | Durian | Coconut | Breadfruit
+pt: Qual é o maior fruto que cresce numa árvore? | Jaca | Durião | Coco | Fruta-pão
+es: ¿Cuál es la fruta más grande que crece en un árbol? | Yaca | Durián | Coco | Fruta del pan
+
+en: Which Portuguese sausage is traditionally made with poultry and bread? | Alheira | Chouriço | Morcela | Farinheira
+pt: Que enchido português é tradicionalmente feito com aves e pão? | Alheira | Chouriço | Morcela | Farinheira
+es: ¿Qué embutido portugués se hace tradicionalmente con aves y pan? | Alheira | Chouriço | Morcela | Farinheira
+
+en: Which spirit is made from the blue agave plant? | Tequila | Rum | Gin | Pisco
+pt: Que bebida destilada é feita a partir do agave-azul? | Tequila | Rum | Gin | Pisco
+es: ¿Qué destilado se elabora con el agave azul? | Tequila | Ron | Ginebra | Pisco
+
+en: Which of these is a Spanish blue cheese? | Cabrales | Manchego | Idiazabal | Tetilla
+pt: Qual destes é um queijo azul espanhol? | Cabrales | Manchego | Idiazabal | Tetilla
+es: ¿Cuál de estos es un queso azul español? | Cabrales | Manchego | Idiazábal | Tetilla
+
+en: Which Spanish region is famous for cider poured from high above the glass? | Asturias | Andalusia | Murcia | Extremadura
+pt: Que região espanhola é famosa pela sidra servida de muito alto para o copo? | Astúrias | Andaluzia | Múrcia | Estremadura
+es: ¿Qué comunidad es famosa por escanciar la sidra desde lo alto? | Asturias | Andalucía | Murcia | Extremadura
+
+en: Which vitamin are oranges and lemons especially rich in? | Vitamin C | Vitamin A | Vitamin D | Vitamin K
+pt: Em que vitamina são especialmente ricas as laranjas e os limões? | Vitamina C | Vitamina A | Vitamina D | Vitamina K
+es: ¿En qué vitamina son especialmente ricas las naranjas y los limones? | Vitamina C | Vitamina A | Vitamina D | Vitamina K
+
+en: Which Portuguese city is famous for the egg sweets called ovos moles? | Aveiro | Tomar | Sintra | Évora
+pt: Que cidade portuguesa é famosa pelos ovos moles? | Aveiro | Tomar | Sintra | Évora
+es: ¿Qué ciudad portuguesa es famosa por el dulce de huevo ovos moles? | Aveiro | Tomar | Sintra | Évora
+
+en: Kalimotxo is red wine mixed with what? | Cola | Lemonade | Orange juice | Soda water
+pt: O kalimotxo é vinho tinto misturado com quê? | Cola | Limonada | Sumo de laranja | Água com gás
+es: El kalimotxo es vino tinto mezclado con ¿qué? | Refresco de cola | Gaseosa | Zumo de naranja | Soda
+
+en: Which gas makes bread dough rise? | Carbon dioxide | Oxygen | Nitrogen | Hydrogen
+pt: Que gás faz crescer a massa do pão? | Dióxido de carbono | Oxigénio | Azoto | Hidrogénio
+es: ¿Qué gas hace subir la masa del pan? | Dióxido de carbono | Oxígeno | Nitrógeno | Hidrógeno
+
+en: What is the main alcoholic ingredient of sangria? | Red wine | Rum | Gin | Beer
+pt: Qual é o principal ingrediente alcoólico da sangria? | Vinho tinto | Rum | Gin | Cerveja
+es: ¿Cuál es el principal ingrediente alcohólico de la sangría? | Vino tinto | Ron | Ginebra | Cerveza
+
+en: Which shellfish is the star of the Portuguese dish "à Bulhão Pato"? | Clams | Mussels | Prawns | Oysters
+pt: Que marisco é a estrela do prato português "à Bulhão Pato"? | Amêijoas | Mexilhões | Camarões | Ostras
+es: ¿Qué marisco es el protagonista del plato portugués "à Bulhão Pato"? | Almejas | Mejillones | Gambas | Ostras
+
+en: Which berry gives gin its main flavour? | Juniper | Blackcurrant | Elderberry | Cranberry
+pt: Que baga dá ao gin o seu sabor principal? | Zimbro | Groselha-preta | Sabugueiro | Arando
+es: ¿Qué baya da a la ginebra su sabor principal? | Enebro | Grosella negra | Saúco | Arándano rojo
+
+en: Sherry wine comes from which Spanish region? | Andalusia | Catalonia | La Rioja | Galicia
+pt: De que região espanhola vem o vinho de Xerez? | Andaluzia | Catalunha | La Rioja | Galiza
+es: ¿De qué región procede el vino de Jerez? | Andalucía | Cataluña | La Rioja | Galicia
+
+en: Which spice is the dried flower bud of a tropical tree? | Clove | Nutmeg | Cinnamon | Black pepper
+pt: Que especiaria é o botão de flor seco de uma árvore tropical? | Cravinho | Noz-moscada | Canela | Pimenta-preta
+es: ¿Qué especia es el capullo floral seco de un árbol tropical? | Clavo | Nuez moscada | Canela | Pimienta negra
+
+en: Which Italian rice variety is a classic choice for risotto? | Arborio | Basmati | Jasmine | Bomba
+pt: Que variedade de arroz italiano é a escolha clássica para risotto? | Arbório | Basmati | Jasmim | Bomba
+es: ¿Qué variedad de arroz italiano es la clásica para el risotto? | Arborio | Basmati | Jazmín | Bomba
+
+en: Which country does Guinness stout come from? | Ireland | Scotland | England | Wales
+pt: De que país é a cerveja Guinness? | Irlanda | Escócia | Inglaterra | País de Gales
+es: ¿De qué país es la cerveza Guinness? | Irlanda | Escocia | Inglaterra | Gales
+
+en: What is the main ingredient of the Basque stew marmitako? | Tuna | Cod | Lamb | Beef
+pt: Qual é o ingrediente principal do guisado basco marmitako? | Atum | Bacalhau | Borrego | Vaca
+es: ¿Cuál es el ingrediente principal del marmitako vasco? | Bonito | Bacalao | Cordero | Ternera
+
+en: What is the Valencian drink horchata made from? | Tiger nuts | Almonds | Rice | Coconut
+pt: De que é feita a bebida valenciana horchata? | Chufas | Amêndoas | Arroz | Coco
+es: ¿De qué se hace la horchata valenciana? | Chufas | Almendras | Arroz | Coco
+
+en: Queijo da Serra da Estrela is made from which milk? | Sheep's milk | Cow's milk | Goat's milk | Buffalo milk
+pt: O queijo da Serra da Estrela é feito com que leite? | Leite de ovelha | Leite de vaca | Leite de cabra | Leite de búfala
+es: ¿Con qué leche se elabora el queso Serra da Estrela? | Leche de oveja | Leche de vaca | Leche de cabra | Leche de búfala
+
+en: Which fruit carries its seeds on the outside? | Strawberry | Raspberry | Kiwi | Fig
+pt: Que fruto tem as sementes por fora? | Morango | Framboesa | Kiwi | Figo
+es: ¿Qué fruta tiene las semillas por fuera? | Fresa | Frambuesa | Kiwi | Higo
+
+en: Which Portuguese liqueur is made from sour cherries? | Ginjinha | Licor Beirão | Amarguinha | Medronho
+pt: Que licor português é feito com ginjas? | Ginjinha | Licor Beirão | Amarguinha | Medronho
+es: ¿Qué licor portugués se hace con guindas? | Ginjinha | Licor Beirão | Amarguinha | Medronho
+
+en: Which French sauce is made from butter, flour and milk? | Béchamel | Hollandaise | Mayonnaise | Velouté
+pt: Que molho francês é feito com manteiga, farinha e leite? | Bechamel | Holandês | Maionese | Velouté
+es: ¿Qué salsa francesa se hace con mantequilla, harina y leche? | Bechamel | Holandesa | Mayonesa | Velouté
+
+en: Which seaweed is used to wrap sushi rolls? | Nori | Kombu | Wakame | Agar
+pt: Que alga se usa para enrolar o sushi? | Nori | Kombu | Wakame | Ágar
+es: ¿Qué alga se usa para enrollar el sushi? | Nori | Kombu | Wakame | Agar
+
+en: What does an oenologist specialise in? | Wine | Cheese | Beer | Coffee
+pt: Em que é especialista um enólogo? | Vinho | Queijo | Cerveja | Café
+es: ¿En qué está especializado un enólogo? | Vino | Queso | Cerveza | Café
+
+en: Portuguese "marmelada" is made from which fruit? | Quince | Plum | Apricot | Apple
+pt: De que fruta é feita a marmelada portuguesa? | Marmelo | Ameixa | Alperce | Maçã
+es: ¿Con qué fruta se hace la "marmelada" portuguesa? | Membrillo | Ciruela | Albaricoque | Manzana
+
+en: What flavours Earl Grey tea? | Bergamot | Lemon | Jasmine | Mint
+pt: O que dá sabor ao chá Earl Grey? | Bergamota | Limão | Jasmim | Hortelã
+es: ¿Qué da sabor al té Earl Grey? | Bergamota | Limón | Jazmín | Menta
+
+en: Which vegetable goes into Greek tzatziki? | Cucumber | Courgette | Aubergine | Green pepper
+pt: Que legume leva o tzatziki grego? | Pepino | Curgete | Beringela | Pimento verde
+es: ¿Qué hortaliza lleva el tzatziki griego? | Pepino | Calabacín | Berenjena | Pimiento verde
+
+en: Which Spanish sausage gets its red colour from paprika? | Chorizo | Fuet | Morcilla | Butifarra
+pt: Que enchido espanhol deve a cor vermelha ao pimentão-doce? | Chorizo | Fuet | Morcilla | Butifarra
+es: ¿Qué embutido español debe su color rojo al pimentón? | Chorizo | Fuet | Morcilla | Butifarra
+
+en: Which spice comes from the same fruit as nutmeg? | Mace | Clove | Allspice | Cardamom
+pt: Que especiaria vem do mesmo fruto que a noz-moscada? | Macis | Cravinho | Pimenta-da-jamaica | Cardamomo
+es: ¿Qué especia procede del mismo fruto que la nuez moscada? | Macis | Clavo | Pimienta de Jamaica | Cardamomo
+
+en: Vinho Verde comes from which region of Portugal? | Minho | Alentejo | Algarve | Dão
+pt: De que região de Portugal vem o Vinho Verde? | Minho | Alentejo | Algarve | Dão
+es: ¿De qué región de Portugal procede el Vinho Verde? | Miño | Alentejo | Algarve | Dão
+
+en: What is an espresso "stained" with a little milk foam called? | Macchiato | Latte | Americano | Lungo
+pt: Como se chama um expresso "manchado" com um pouco de espuma de leite? | Macchiato | Latte | Americano | Lungo
+es: ¿Cómo se llama un expreso "manchado" con un poco de espuma de leche? | Macchiato | Latte | Americano | Lungo

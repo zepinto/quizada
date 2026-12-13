@@ -1,0 +1,263 @@
+en: 🚢🧊💔 | Titanic | Poseidon | Pearl Harbor | Moby Dick
+pt: 🚢🧊💔 | Titanic | Poseidon | Pearl Harbor | Moby Dick
+es: 🚢🧊💔 | Titanic | Poseidón | Pearl Harbor | Moby Dick
+
+en: 🧙💍🌋 | The Lord of the Rings | Harry Potter | The Sword in the Stone | The Chronicles of Narnia
+pt: 🧙💍🌋 | O Senhor dos Anéis | Harry Potter | A Espada Era a Lei | As Crónicas de Nárnia
+es: 🧙💍🌋 | El Señor de los Anillos | Harry Potter | Merlín el encantador | Las crónicas de Narnia
+
+en: 🏠👦🎄 | Home Alone | The Grinch | The Polar Express | Love Actually
+pt: 🏠👦🎄 | Sozinho em Casa | O Grinch | Polar Express | O Amor Acontece
+es: 🏠👦🎄 | Solo en casa | El Grinch | Polar Express | Love Actually
+
+en: 🚀🥔🔴 | The Martian | Gravity | Apollo 13 | Armageddon
+pt: 🚀🥔🔴 | Perdido em Marte | Gravidade | Apollo 13 | Armageddon
+es: 🚀🥔🔴 | Marte | Gravity | Apolo 13 | Armageddon
+
+en: 🦖🦕🚙🌴 | Jurassic Park | Jumanji | Ice Age | Dinosaur
+pt: 🦖🦕🚙🌴 | Parque Jurássico | Jumanji | A Idade do Gelo | Dinossauro
+es: 🦖🦕🚙🌴 | Parque Jurásico | Jumanji | Ice Age: La edad de hielo | Dinosaurio
+
+en: 🐀🍲🥖 | Ratatouille | Stuart Little | Cinderella | The Aristocats
+pt: 🐀🍲🥖 | Ratatui | Stuart Little | Cinderela | Os Aristogatos
+es: 🐀🍲🥖 | Ratatouille | Stuart Little | La Cenicienta | Los Aristogatos
+
+en: 💃🕺🍉 | Dirty Dancing | Mamma Mia! | Footloose | Flashdance
+pt: 💃🕺🍉 | Dirty Dancing | Mamma Mia! | Footloose | Flashdance
+es: 💃🕺🍉 | Dirty Dancing | Mamma Mia! | Footloose | Flashdance
+
+en: 👽🚲🌕 | E.T. the Extra-Terrestrial | Alien | Interstellar | Avatar
+pt: 👽🚲🌕 | E.T. - O Extra-Terrestre | Alien - O 8.º Passageiro | Interstellar | Avatar
+es: 👽🚲🌕 | E.T., el extraterrestre | Alien, el octavo pasajero | Interstellar | Avatar
+
+en: 👻🚫📞 | Ghostbusters | Casper | The Sixth Sense | The Others
+pt: 👻🚫📞 | Os Caça-Fantasmas | Casper | O Sexto Sentido | Os Outros
+es: 👻🚫📞 | Los cazafantasmas | Casper | El sexto sentido | Los otros
+
+en: 🏝️🏐📦 | Cast Away | Life of Pi | Robinson Crusoe | The Blue Lagoon
+pt: 🏝️🏐📦 | O Náufrago | A Vida de Pi | Robinson Crusoe | A Lagoa Azul
+es: 🏝️🏐📦 | Náufrago | La vida de Pi | Robinson Crusoe | El lago azul
+
+en: 🕷️🕸️🏙️ | Spider-Man | Batman | Ant-Man | Superman
+pt: 🕷️🕸️🏙️ | Homem-Aranha | Batman | Homem-Formiga | Super-Homem
+es: 🕷️🕸️🏙️ | Spider-Man | Batman | Ant-Man | Superman
+
+en: 🎈🏠👴 | Up | Mary Poppins | The Wizard of Oz | Peter Pan
+pt: 🎈🏠👴 | Up - Altamente | Mary Poppins | O Feiticeiro de Oz | Peter Pan
+es: 🎈🏠👴 | Up | Mary Poppins | El mago de Oz | Peter Pan
+
+en: 🥊🥩🏃 | Rocky | Raging Bull | Million Dollar Baby | Ali
+pt: 🥊🥩🏃 | Rocky | O Touro Enraivecido | Million Dollar Baby | Ali
+es: 🥊🥩🏃 | Rocky | Toro salvaje | Million Dollar Baby | Ali
+
+en: 🔪🚿🏨 | Psycho | Scream | The Shining | Saw
+pt: 🔪🚿🏨 | Psico | Gritos | Shining | Saw
+es: 🔪🚿🏨 | Psicosis | Scream | El resplandor | Saw
+
+en: 🐼🥋🍜 | Kung Fu Panda | Mulan | Madagascar | Zootopia
+pt: 🐼🥋🍜 | O Panda do Kung Fu | Mulan | Madagáscar | Zootrópolis
+es: 🐼🥋🍜 | Kung Fu Panda | Mulán | Madagascar | Zootrópolis
+
+en: 🤖🌱🚀 | WALL-E | Robots | I, Robot | Big Hero 6
+pt: 🤖🌱🚀 | WALL-E | Robôs | Eu, Robot | Big Hero 6
+es: 🤖🌱🚀 | WALL-E | Robots | Yo, robot | Big Hero 6
+
+en: 🧞🪔🐒 | Aladdin | The Jungle Book | Hercules | Tarzan
+pt: 🧞🪔🐒 | Aladdin | O Livro da Selva | Hércules | Tarzan
+es: 🧞🪔🐒 | Aladdín | El libro de la selva | Hércules | Tarzán
+
+en: 🏹👧🔥 | The Hunger Games | Brave | Robin Hood | Divergent
+pt: 🏹👧🔥 | Os Jogos da Fome | Brave - Indomável | Robin dos Bosques | Divergente
+es: 🏹👧🔥 | Los juegos del hambre | Brave | Robin Hood | Divergente
+
+en: 🧛🐺💔 | Twilight | Dracula | Van Helsing | Underworld
+pt: 🧛🐺💔 | Crepúsculo | Drácula | Van Helsing | Underworld
+es: 🧛🐺💔 | Crepúsculo | Drácula | Van Helsing | Underworld
+
+en: 🤠🚀🧸 | Toy Story | Monsters, Inc. | Ted | Small Soldiers
+pt: 🤠🚀🧸 | Toy Story | Monstros e Companhia | Ted | Pequenos Guerreiros
+es: 🤠🚀🧸 | Toy Story | Monstruos, S.A. | Ted | Pequeños guerreros
+
+en: 💀🎸🌼 | Coco | Soul | Encanto | Rio
+pt: 💀🎸🌼 | Coco | Soul | Encanto | Rio
+es: 💀🎸🌼 | Coco | Soul | Encanto | Rio
+
+en: 🦍🏙️✈️ | King Kong | Planet of the Apes | Gorillas in the Mist | Godzilla
+pt: 🦍🏙️✈️ | King Kong | O Planeta dos Macacos | Gorilas na Bruma | Godzilla
+es: 🦍🏙️✈️ | King Kong | El planeta de los simios | Gorilas en la niebla | Godzilla
+
+en: 🐘👂🎪 | Dumbo | Bambi | Pinocchio | Babe
+pt: 🐘👂🎪 | Dumbo | Bambi | Pinóquio | Um Porquinho Chamado Babe
+es: 🐘👂🎪 | Dumbo | Bambi | Pinocho | Babe, el cerdito valiente
+
+en: 🧜🦀🔱 | The Little Mermaid | Aquaman | Finding Nemo | Moana
+pt: 🧜🦀🔱 | A Pequena Sereia | Aquaman | À Procura de Nemo | Vaiana
+es: 🧜🦀🔱 | La sirenita | Aquaman | Buscando a Nemo | Vaiana
+
+en: 🌹👹📚 | Beauty and the Beast | Sleeping Beauty | Shrek | Snow White
+pt: 🌹👹📚 | A Bela e o Monstro | A Bela Adormecida | Shrek | Branca de Neve
+es: 🌹👹📚 | La bella y la bestia | La bella durmiente | Shrek | Blancanieves
+
+en: 🏎️⚡🏁 | Cars | The Fast and the Furious | Rush | Speed Racer
+pt: 🏎️⚡🏁 | Carros | Velocidade Furiosa | Rush | Speed Racer
+es: 🏎️⚡🏁 | Cars | A todo gas | Rush | Speed Racer
+
+en: 🦈🏖️🚤 | Jaws | Moby Dick | Finding Nemo | The Abyss
+pt: 🦈🏖️🚤 | Tubarão | Moby Dick | À Procura de Nemo | O Abismo
+es: 🦈🏖️🚤 | Tiburón | Moby Dick | Buscando a Nemo | Abyss
+
+en: 🕶️💊🐇 | The Matrix | Blade Runner | Tron | Total Recall
+pt: 🕶️💊🐇 | Matrix | Blade Runner | Tron | Desafio Total
+es: 🕶️💊🐇 | Matrix | Blade Runner | Tron | Desafío total
+
+en: 😈👠👜 | The Devil Wears Prada | Legally Blonde | Mean Girls | Sex and the City
+pt: 😈👠👜 | O Diabo Veste Prada | Legalmente Loira | Giras e Terríveis | O Sexo e a Cidade
+es: 😈👠👜 | El diablo viste de Prada | Una rubia muy legal | Chicas malas | Sexo en Nueva York
+
+en: 🦁👑🐗 | The Lion King | Madagascar | Tarzan | Bambi
+pt: 🦁👑🐗 | O Rei Leão | Madagáscar | Tarzan | Bambi
+es: 🦁👑🐗 | El rey león | Madagascar | Tarzán | Bambi
+
+en: 🤡🎈⛵ | It | Halloween | Annabelle | Carrie
+pt: 🤡🎈⛵ | It | Halloween | Annabelle | Carrie
+es: 🤡🎈⛵ | It | Halloween | Annabelle | Carrie
+
+en: ❄️👸⛄ | Frozen | Snow White | Brave | The Polar Express
+pt: ❄️👸⛄ | Frozen: O Reino do Gelo | Branca de Neve | Brave - Indomável | Polar Express
+es: ❄️👸⛄ | Frozen: El reino del hielo | Blancanieves | Brave | Polar Express
+
+en: 🏛️⚔️🐅 | Gladiator | Troy | 300 | Ben-Hur
+pt: 🏛️⚔️🐅 | Gladiador | Tróia | 300 | Ben-Hur
+es: 🏛️⚔️🐅 | Gladiator (El gladiador) | Troya | 300 | Ben-Hur
+
+en: ⚡👓🦉🧹 | Harry Potter | Percy Jackson | The Hobbit | Matilda
+pt: ⚡👓🦉🧹 | Harry Potter | Percy Jackson | O Hobbit | Matilda
+es: ⚡👓🦉🧹 | Harry Potter | Percy Jackson | El hobbit | Matilda
+
+en: 🚗⏰⚡ | Back to the Future | The Terminator | Groundhog Day | The Fast and the Furious
+pt: 🚗⏰⚡ | Regresso ao Futuro | O Exterminador Implacável | O Feitiço do Tempo | Velocidade Furiosa
+es: 🚗⏰⚡ | Regreso al futuro | Terminator | Atrapado en el tiempo | A todo gas
+
+en: 😀😢😡🤢😨 | Inside Out | Soul | Up | The Emoji Movie
+pt: 😀😢😡🤢😨 | Divertida-Mente | Soul | Up - Altamente | Emoji: O Filme
+es: 😀😢😡🤢😨 | Del revés | Soul | Up | Emoji: la película
+
+en: 🐟🔍🌊 | Finding Nemo | Shark Tale | The Little Mermaid | Moana
+pt: 🐟🔍🌊 | À Procura de Nemo | O Gang dos Tubarões | A Pequena Sereia | Vaiana
+es: 🐟🔍🌊 | Buscando a Nemo | El espantatiburones | La sirenita | Vaiana
+
+en: 👊🧼🏚️ | Fight Club | Trainspotting | Se7en | The Wolf of Wall Street
+pt: 👊🧼🏚️ | Clube de Combate | Trainspotting | Sete Pecados Mortais | O Lobo de Wall Street
+es: 👊🧼🏚️ | El club de la lucha | Trainspotting | Seven | El lobo de Wall Street
+
+en: 👸👠🕛 | Cinderella | Sleeping Beauty | Snow White | Aladdin
+pt: 👸👠🕛 | Cinderela | A Bela Adormecida | Branca de Neve | Aladdin
+es: 👸👠🕛 | La Cenicienta | La bella durmiente | Blancanieves | Aladdín
+
+en: 🐻🎩🍊 | Paddington | Ted | Winnie the Pooh | Brother Bear
+pt: 🐻🎩🍊 | Paddington | Ted | Winnie the Pooh | Kenai e Koda
+es: 🐻🎩🍊 | Paddington | Ted | Winnie the Pooh | Hermano oso
+
+en: 🦇🃏🌃 | The Dark Knight | Watchmen | Superman | Iron Man
+pt: 🦇🃏🌃 | O Cavaleiro das Trevas | Watchmen | Super-Homem | Homem de Ferro
+es: 🦇🃏🌃 | El caballero oscuro | Watchmen | Superman | Iron Man
+
+en: ⭐⚔️🤖🌌 | Star Wars | Star Trek | Dune | Avatar
+pt: ⭐⚔️🤖🌌 | A Guerra das Estrelas | Star Trek | Dune | Avatar
+es: ⭐⚔️🤖🌌 | La guerra de las galaxias | Star Trek | Dune | Avatar
+
+en: 🏃🍫🦐 | Forrest Gump | Rain Man | The Terminal | Catch Me If You Can
+pt: 🏃🍫🦐 | Forrest Gump | Encontro de Irmãos | Terminal de Aeroporto | Apanha-me Se Puderes
+es: 🏃🍫🦐 | Forrest Gump | Rain Man | La terminal | Atrápame si puedes
+
+en: 🎃💀🎄 | Nightmare Before Christmas | Corpse Bride | The Addams Family | Hocus Pocus
+pt: 🎃💀🎄 | O Estranho Mundo de Jack | A Noiva Cadáver | A Família Addams | Abracadabra
+es: 🎃💀🎄 | Pesadilla antes de Navidad | La novia cadáver | La familia Addams | El retorno de las brujas
+
+en: 👸🐸💋 | The Princess and the Frog | The Little Mermaid | Sleeping Beauty | Pocahontas
+pt: 👸🐸💋 | A Princesa e o Sapo | A Pequena Sereia | A Bela Adormecida | Pocahontas
+es: 👸🐸💋 | Tiana y el sapo | La sirenita | La bella durmiente | Pocahontas
+
+en: 🐜🦗🎪 | A Bug's Life | Ant-Man | Madagascar | Ratatouille
+pt: 🐜🦗🎪 | Uma Vida de Insecto | Homem-Formiga | Madagáscar | Ratatui
+es: 🐜🦗🎪 | Bichos | Ant-Man | Madagascar | Ratatouille
+
+en: 💚👹🏰🐴 | Shrek | Puss in Boots | Monsters, Inc. | The Grinch
+pt: 💚👹🏰🐴 | Shrek | O Gato das Botas | Monstros e Companhia | O Grinch
+es: 💚👹🏰🐴 | Shrek | El gato con botas | Monstruos, S.A. | El Grinch
+
+en: 🦁🧙‍♀️🚪❄️ | The Chronicles of Narnia | The Golden Compass | Frozen | The Lion King
+pt: 🦁🧙‍♀️🚪❄️ | As Crónicas de Nárnia | A Bússola Dourada | Frozen: O Reino do Gelo | O Rei Leão
+es: 🦁🧙‍♀️🚪❄️ | Las crónicas de Narnia | La brújula dorada | Frozen: El reino del hielo | El rey león
+
+en: ☠️⛵🦜 | Pirates of the Caribbean | Treasure Island | Peter Pan | Moana
+pt: ☠️⛵🦜 | Piratas das Caraíbas | A Ilha do Tesouro | Peter Pan | Vaiana
+es: ☠️⛵🦜 | Piratas del Caribe | La isla del tesoro | Peter Pan | Vaiana
+
+en: 🎸🏫🎤 | School of Rock | Grease | Bohemian Rhapsody | Rocketman
+pt: 🎸🏫🎤 | Escola de Rock | Grease - Brilhantina | Bohemian Rhapsody | Rocketman
+es: 🎸🏫🎤 | Escuela de rock | Grease | Bohemian Rhapsody | Rocketman
+
+en: ❄️🐘🐿️ | Ice Age | Madagascar | Happy Feet | Dumbo
+pt: ❄️🐘🐿️ | A Idade do Gelo | Madagáscar | Happy Feet | Dumbo
+es: ❄️🐘🐿️ | Ice Age: La edad de hielo | Madagascar | Happy Feet | Dumbo
+
+en: 🌧️☔🕺 | Singin' in the Rain | La La Land | Footloose | Saturday Night Fever
+pt: 🌧️☔🕺 | Serenata à Chuva | La La Land | Footloose | Febre de Sábado à Noite
+es: 🌧️☔🕺 | Cantando bajo la lluvia | La La Land | Footloose | Fiebre del sábado noche
+
+en: 💤🏙️🌀 | Inception | Interstellar | Shutter Island | Tenet
+pt: 💤🏙️🌀 | A Origem | Interstellar | Shutter Island | Tenet
+es: 💤🏙️🌀 | Origen | Interstellar | Shutter Island | Tenet
+
+en: 🤠🐍🗿 | Indiana Jones | The Mummy | Tomb Raider | National Treasure
+pt: 🤠🐍🗿 | Indiana Jones | A Múmia | Tomb Raider | O Tesouro
+es: 🤠🐍🗿 | Indiana Jones | La momia | Tomb Raider | La búsqueda
+
+en: 🌪️🏠👠 | The Wizard of Oz | The NeverEnding Story | Mary Poppins | Pinocchio
+pt: 🌪️🏠👠 | O Feiticeiro de Oz | A História Interminável | Mary Poppins | Pinóquio
+es: 🌪️🏠👠 | El mago de Oz | La historia interminable | Mary Poppins | Pinocho
+
+en: 🐶🍝❤️ | Lady and the Tramp | 101 Dalmatians | The Aristocats | Bolt
+pt: 🐶🍝❤️ | A Dama e o Vagabundo | 101 Dálmatas | Os Aristogatos | Bolt
+es: 🐶🍝❤️ | La dama y el vagabundo | 101 dálmatas | Los Aristogatos | Bolt
+
+en: 👱‍♀️🏰🍳 | Tangled | Frozen | Brave | Sleeping Beauty
+pt: 👱‍♀️🏰🍳 | Entrelaçados | Frozen: O Reino do Gelo | Brave - Indomável | A Bela Adormecida
+es: 👱‍♀️🏰🍳 | Enredados | Frozen: El reino del hielo | Brave | La bella durmiente
+
+en: 👰🗡️🏍️ | Kill Bill | Pulp Fiction | Django Unchained | Mr. & Mrs. Smith
+pt: 👰🗡️🏍️ | Kill Bill | Pulp Fiction | Django Libertado | Mr. & Mrs. Smith
+es: 👰🗡️🏍️ | Kill Bill | Pulp Fiction | Django desencadenado | Sr. y Sra. Smith
+
+en: 🛡️⭐🇺🇸 | Captain America | Thor | Iron Man | Superman
+pt: 🛡️⭐🇺🇸 | Capitão América | Thor | Homem de Ferro | Super-Homem
+es: 🛡️⭐🇺🇸 | Capitán América | Thor | Iron Man | Superman
+
+en: 🐯🚣🌊 | Life of Pi | Cast Away | The Jungle Book | Jumanji
+pt: 🐯🚣🌊 | A Vida de Pi | O Náufrago | O Livro da Selva | Jumanji
+es: 🐯🚣🌊 | La vida de Pi | Náufrago | El libro de la selva | Jumanji
+
+en: 🍌👓💛 | Minions | Madagascar | The Smurfs | Monsters, Inc.
+pt: 🍌👓💛 | Minions | Madagáscar | Os Estrumpfes | Monstros e Companhia
+es: 🍌👓💛 | Minions | Madagascar | Los Pitufos | Monstruos, S.A.
+
+en: ✈️😎🏐 | Top Gun | Pearl Harbor | Independence Day | Mission: Impossible
+pt: ✈️😎🏐 | Top Gun - Ases Indomáveis | Pearl Harbor | O Dia da Independência | Missão Impossível
+es: ✈️😎🏐 | Top Gun (Ídolos del aire) | Pearl Harbor | Independence Day | Misión imposible
+
+en: 🏔️🎶👨‍👩‍👧‍👦 | The Sound of Music | Mary Poppins | Mamma Mia! | Heidi
+pt: 🏔️🎶👨‍👩‍👧‍👦 | Música no Coração | Mary Poppins | Mamma Mia! | Heidi
+es: 🏔️🎶👨‍👩‍👧‍👦 | Sonrisas y lágrimas | Mary Poppins | Mamma Mia! | Heidi
+
+en: 🍩🐷💛 | The Simpsons Movie | Babe | Toy Story | Ratatouille
+pt: 🍩🐷💛 | Os Simpsons: O Filme | Um Porquinho Chamado Babe | Toy Story | Ratatui
+es: 🍩🐷💛 | Los Simpson: la película | Babe, el cerdito valiente | Toy Story | Ratatouille
+
+en: 🐢🐢🍕🥋 | Ninja Turtles | Kung Fu Panda | The Karate Kid | Power Rangers
+pt: 🐢🐢🍕🥋 | As Tartarugas Ninja | O Panda do Kung Fu | Karate Kid | Power Rangers
+es: 🐢🐢🍕🥋 | Las Tortugas Ninja | Kung Fu Panda | Karate Kid | Power Rangers
+
+en: 👦🐻🐍🐯 | The Jungle Book | Tarzan | Brother Bear | Madagascar
+pt: 👦🐻🐍🐯 | O Livro da Selva | Tarzan | Kenai e Koda | Madagáscar
+es: 👦🐻🐍🐯 | El libro de la selva | Tarzán | Hermano oso | Madagascar

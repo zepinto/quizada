@@ -1,0 +1,159 @@
+en: Who invented the World Wide Web? | Tim Berners-Lee | Bill Gates | Steve Jobs | Vint Cerf
+pt: Quem inventou a World Wide Web? | Tim Berners-Lee | Bill Gates | Steve Jobs | Vint Cerf
+es: ¿Quién inventó la World Wide Web? | Tim Berners-Lee | Bill Gates | Steve Jobs | Vint Cerf
+
+en: Which Japanese company created the Tamagotchi virtual pet in 1996? | Bandai | Nintendo | Sega | Tomy
+pt: Que empresa japonesa criou o animal virtual Tamagotchi em 1996? | Bandai | Nintendo | Sega | Tomy
+es: ¿Qué empresa japonesa creó la mascota virtual Tamagotchi en 1996? | Bandai | Nintendo | Sega | Tomy
+
+en: What is the name of Nintendo's famous plumber with a red cap and a moustache? | Mario | Luigi | Wario | Yoshi
+pt: Como se chama o famoso canalizador da Nintendo, de boné vermelho e bigode? | Mario | Luigi | Wario | Yoshi
+es: ¿Cómo se llama el famoso fontanero de Nintendo con gorra roja y bigote? | Mario | Luigi | Wario | Yoshi
+
+en: In which country was the game Tetris created, in 1984? | Soviet Union | Japan | United States | Germany
+pt: Em que país foi criado o jogo Tetris, em 1984? | União Soviética | Japão | Estados Unidos | Alemanha
+es: ¿En qué país se creó el Tetris, en 1984? | Unión Soviética | Japón | Estados Unidos | Alemania
+
+en: In computing, what does the acronym CPU stand for? | Central Processing Unit | Computer Power Unit | Central Program Utility | Core Processing Unit
+pt: Em informática, o que significa a sigla inglesa CPU? | Central Processing Unit | Computer Power Unit | Central Program Utility | Core Processing Unit
+es: En informática, ¿qué significan las siglas inglesas CPU? | Central Processing Unit | Computer Power Unit | Central Program Utility | Core Processing Unit
+
+en: Via Verde, an electronic motorway toll system launched in 1991, comes from which country? | Portugal | Spain | France | Italy
+pt: A Via Verde, sistema eletrónico de portagens lançado em 1991, nasceu em que país? | Portugal | Espanha | França | Itália
+es: ¿De qué país es Via Verde, un sistema electrónico de peaje lanzado en 1991? | Portugal | España | Francia | Italia
+
+en: In which video game does a yellow character eat dots while avoiding ghosts? | Pac-Man | Space Invaders | Donkey Kong | Frogger
+pt: Em que videojogo uma personagem amarela come pontos enquanto foge de fantasmas? | Pac-Man | Space Invaders | Donkey Kong | Frogger
+es: ¿En qué videojuego un personaje amarillo come puntos mientras huye de fantasmas? | Pac-Man | Space Invaders | Donkey Kong | Frogger
+
+en: Who designed the "Analytical Engine", a mechanical computer, in the 1830s? | Charles Babbage | Alan Turing | John von Neumann | Konrad Zuse
+pt: Quem concebeu a "Máquina Analítica", um computador mecânico, na década de 1830? | Charles Babbage | Alan Turing | John von Neumann | Konrad Zuse
+es: ¿Quién diseñó la "máquina analítica", un ordenador mecánico, en la década de 1830? | Charles Babbage | Alan Turing | John von Neumann | Konrad Zuse
+
+en: How many bits are there in a byte? | 8 | 4 | 16 | 10
+pt: Quantos bits tem um byte? | 8 | 4 | 16 | 10
+es: ¿Cuántos bits tiene un byte? | 8 | 4 | 16 | 10
+
+en: What kind of animal is Sonic, Sega's famous blue mascot? | Hedgehog | Fox | Echidna | Armadillo
+pt: Que animal é o Sonic, a famosa mascote azul da Sega? | Ouriço | Raposa | Equidna | Tatu
+es: ¿Qué animal es Sonic, la famosa mascota azul de Sega? | Erizo | Zorro | Equidna | Armadillo
+
+en: In what year did Steve Jobs present the first iPhone? | 2007 | 2004 | 2009 | 2010
+pt: Em que ano apresentou Steve Jobs o primeiro iPhone? | 2007 | 2004 | 2009 | 2010
+es: ¿En qué año presentó Steve Jobs el primer iPhone? | 2007 | 2004 | 2009 | 2010
+
+en: Who is considered to have written the first computer program, in the 1840s? | Ada Lovelace | Grace Hopper | Marie Curie | Hedy Lamarr
+pt: Quem é considerada a autora do primeiro programa de computador, na década de 1840? | Ada Lovelace | Grace Hopper | Marie Curie | Hedy Lamarr
+es: ¿Quién es considerada la autora del primer programa informático, en la década de 1840? | Ada Lovelace | Grace Hopper | Marie Curie | Hedy Lamarr
+
+en: Which company launched the Walkman portable cassette player in 1979? | Sony | Panasonic | Philips | Toshiba
+pt: Que empresa lançou o leitor de cassetes portátil Walkman em 1979? | Sony | Panasonic | Philips | Toshiba
+es: ¿Qué empresa lanzó el reproductor de casetes portátil Walkman en 1979? | Sony | Panasonic | Philips | Toshiba
+
+en: Who founded Microsoft together with Paul Allen? | Bill Gates | Steve Jobs | Larry Page | Steve Wozniak
+pt: Quem fundou a Microsoft juntamente com Paul Allen? | Bill Gates | Steve Jobs | Larry Page | Steve Wozniak
+es: ¿Quién fundó Microsoft junto con Paul Allen? | Bill Gates | Steve Jobs | Larry Page | Steve Wozniak
+
+en: What was the last video game console made by Sega? | Dreamcast | Saturn | Mega Drive | Master System
+pt: Qual foi a última consola de videojogos fabricada pela Sega? | Dreamcast | Saturn | Mega Drive | Master System
+es: ¿Cuál fue la última videoconsola fabricada por Sega? | Dreamcast | Saturn | Mega Drive | Master System
+
+en: Which programming language shares its name with a large snake? | Python | Java | Ruby | Swift
+pt: Que linguagem de programação tem o nome de uma grande cobra? | Python | Java | Ruby | Swift
+es: ¿Qué lenguaje de programación se llama como una gran serpiente? | Python | Java | Ruby | Swift
+
+en: What was the name of the low-cost laptop given to Portuguese schoolchildren from 2008? | Magalhães | Camões | Vasco da Gama | Infante
+pt: Como se chamava o computador portátil barato entregue às crianças portuguesas a partir de 2008? | Magalhães | Camões | Vasco da Gama | Infante
+es: ¿Cómo se llamaba el portátil barato entregado a los escolares portugueses desde 2008? | Magalhães | Camões | Vasco da Gama | Infante
+
+en: Lara Croft is the heroine of which video game series? | Tomb Raider | Uncharted | Resident Evil | Prince of Persia
+pt: Lara Croft é a heroína de que série de videojogos? | Tomb Raider | Uncharted | Resident Evil | Prince of Persia
+es: ¿De qué saga de videojuegos es protagonista Lara Croft? | Tomb Raider | Uncharted | Resident Evil | Prince of Persia
+
+en: What does USB stand for? | Universal Serial Bus | Unified System Bus | Universal Signal Board | Ultra Speed Bus
+pt: O que significa a sigla inglesa USB? | Universal Serial Bus | Unified System Bus | Universal Signal Board | Ultra Speed Bus
+es: ¿Qué significan las siglas inglesas USB? | Universal Serial Bus | Unified System Bus | Universal Signal Board | Ultra Speed Bus
+
+en: Which simple tennis game, released in 1972, was Atari's first big arcade hit? | Pong | Asteroids | Breakout | Space Invaders
+pt: Que jogo simples de ténis, lançado em 1972, foi o primeiro grande êxito da Atari nas arcadas? | Pong | Asteroids | Breakout | Space Invaders
+es: ¿Qué sencillo juego de tenis, lanzado en 1972, fue el primer gran éxito de Atari en recreativas? | Pong | Asteroids | Breakout | Space Invaders
+
+en: Which symbol did Ray Tomlinson choose for email addresses in 1971? | @ | # | & | %
+pt: Que símbolo escolheu Ray Tomlinson para os endereços de email em 1971? | @ | # | & | %
+es: ¿Qué símbolo eligió Ray Tomlinson para las direcciones de correo electrónico en 1971? | @ | # | & | %
+
+en: Which Harvard student launched Facebook in 2004? | Mark Zuckerberg | Jack Dorsey | Elon Musk | Jeff Bezos
+pt: Que estudante de Harvard lançou o Facebook em 2004? | Mark Zuckerberg | Jack Dorsey | Elon Musk | Jeff Bezos
+es: ¿Qué estudiante de Harvard lanzó Facebook en 2004? | Mark Zuckerberg | Jack Dorsey | Elon Musk | Jeff Bezos
+
+en: What electric-powered vehicle did the Spanish naval officer Isaac Peral present in 1888? | Submarine | Aeroplane | Car | Locomotive
+pt: Que veículo elétrico apresentou o oficial da Marinha espanhola Isaac Peral em 1888? | Submarino | Avião | Automóvel | Locomotiva
+es: ¿Qué vehículo eléctrico presentó el marino español Isaac Peral en 1888? | Submarino | Avión | Automóvil | Locomotora
+
+en: What does Wi-Fi use to send data? | Radio waves | Infrared light | Ultrasound | Visible light
+pt: O que usa o Wi-Fi para transmitir dados? | Ondas de rádio | Luz infravermelha | Ultrassons | Luz visível
+es: ¿Qué utiliza el wifi para transmitir datos? | Ondas de radio | Luz infrarroja | Ultrasonidos | Luz visible
+
+en: Which block-building game was created by Markus "Notch" Persson? | Minecraft | Roblox | Terraria | Fortnite
+pt: Que jogo de construção com blocos foi criado por Markus "Notch" Persson? | Minecraft | Roblox | Terraria | Fortnite
+es: ¿Qué juego de construcción con bloques creó Markus "Notch" Persson? | Minecraft | Roblox | Terraria | Fortnite
+
+en: From which country is the mobile phone maker Nokia? | Finland | Sweden | Norway | Denmark
+pt: De que país é a Nokia, fabricante de telemóveis? | Finlândia | Suécia | Noruega | Dinamarca
+es: ¿De qué país es Nokia, el fabricante de móviles? | Finlandia | Suecia | Noruega | Dinamarca
+
+en: Which company launched the Game Boy handheld console in 1989? | Nintendo | Sega | Sony | Atari
+pt: Que empresa lançou a consola portátil Game Boy em 1989? | Nintendo | Sega | Sony | Atari
+es: ¿Qué empresa lanzó la consola portátil Game Boy en 1989? | Nintendo | Sega | Sony | Atari
+
+en: In World War II, Alan Turing helped break the codes of which German cipher machine? | Enigma | Colossus | Purple | Typex
+pt: Na Segunda Guerra Mundial, Alan Turing ajudou a decifrar os códigos de que máquina alemã? | Enigma | Colossus | Purple | Typex
+es: En la Segunda Guerra Mundial, ¿de qué máquina alemana ayudó Alan Turing a descifrar los códigos? | Enigma | Colossus | Purple | Typex
+
+en: Which company started in the mid-1990s as an online bookshop? | Amazon | eBay | Alibaba | Netflix
+pt: Que empresa começou, em meados dos anos 90, como uma livraria online? | Amazon | eBay | Alibaba | Netflix
+es: ¿Qué empresa empezó a mediados de los 90 como una librería online? | Amazon | eBay | Alibaba | Netflix
+
+en: In Pokémon, what type is Pikachu? | Electric | Fire | Psychic | Normal
+pt: Em Pokémon, de que tipo é o Pikachu? | Elétrico | Fogo | Psíquico | Normal
+es: En Pokémon, ¿de qué tipo es Pikachu? | Eléctrico | Fuego | Psíquico | Normal
+
+en: The QWERTY keyboard layout was first designed for what? | Typewriters | Telegraph machines | Early computers | Cash registers
+pt: A disposição de teclado QWERTY foi criada originalmente para quê? | Máquinas de escrever | Telégrafos | Primeiros computadores | Caixas registadoras
+es: ¿Para qué se diseñó originalmente la distribución de teclado QWERTY? | Máquinas de escribir | Telégrafos | Primeros ordenadores | Cajas registradoras
+
+en: Multibanco is the shared cash machine network of which country? | Portugal | Brazil | Spain | Angola
+pt: O Multibanco é a rede partilhada de caixas automáticas de que país? | Portugal | Brasil | Espanha | Angola
+es: ¿De qué país es Multibanco, la red compartida de cajeros automáticos? | Portugal | Brasil | España | Angola
+
+en: What is the name of the hero you play in "The Legend of Zelda"? | Link | Zelda | Ganon | Navi
+pt: Como se chama o herói que controlamos em "The Legend of Zelda"? | Link | Zelda | Ganon | Navi
+es: ¿Cómo se llama el héroe que manejas en "The Legend of Zelda"? | Link | Zelda | Ganon | Navi
+
+en: What was the name of the first artificial satellite, launched in 1957? | Sputnik 1 | Explorer 1 | Vostok 1 | Apollo 1
+pt: Como se chamava o primeiro satélite artificial, lançado em 1957? | Sputnik 1 | Explorer 1 | Vostok 1 | Apollo 1
+es: ¿Cómo se llamaba el primer satélite artificial, lanzado en 1957? | Sputnik 1 | Explorer 1 | Vostok 1 | Apollo 1
+
+en: Which game, with a line that keeps growing, came on many Nokia phones? | Snake | Tetris | Pong | Frogger
+pt: Que jogo, com uma linha que cresce sem parar, vinha em muitos telemóveis Nokia? | Snake | Tetris | Pong | Frogger
+es: ¿Qué juego, con una línea que crece sin parar, venía en muchos móviles Nokia? | Snake | Tetris | Pong | Frogger
+
+en: What does GPS stand for? | Global Positioning System | Geo Positioning Satellite | Global Pointing System | General Position Service
+pt: O que significa a sigla inglesa GPS? | Global Positioning System | Geo Positioning Satellite | Global Pointing System | General Position Service
+es: ¿Qué significan las siglas inglesas GPS? | Global Positioning System | Geo Positioning Satellite | Global Pointing System | General Position Service
+
+en: Who co-founded Apple with Steve Jobs in 1976? | Steve Wozniak | Bill Gates | Paul Allen | Larry Ellison
+pt: Quem fundou a Apple com Steve Jobs em 1976? | Steve Wozniak | Bill Gates | Paul Allen | Larry Ellison
+es: ¿Quién fundó Apple junto con Steve Jobs en 1976? | Steve Wozniak | Bill Gates | Paul Allen | Larry Ellison
+
+en: The "save" icon in many programs is a picture of what? | Floppy disk | CD-ROM | Cassette tape | Hard disk
+pt: O ícone de "guardar" em muitos programas é o desenho de quê? | Disquete | CD-ROM | Cassete | Disco rígido
+es: ¿Qué representa el icono de "guardar" en muchos programas? | Disquete | CD-ROM | Casete | Disco duro
+
+en: Which social network was famous for limiting messages to 140 characters? | Twitter | Facebook | MySpace | Instagram
+pt: Que rede social ficou famosa por limitar as mensagens a 140 caracteres? | Twitter | Facebook | MySpace | Instagram
+es: ¿Qué red social se hizo famosa por limitar los mensajes a 140 caracteres? | Twitter | Facebook | MySpace | Instagram
+
+en: What is the name of the voice assistant Apple launched on the iPhone in 2011? | Siri | Alexa | Cortana | Bixby
+pt: Como se chama a assistente de voz que a Apple lançou no iPhone em 2011? | Siri | Alexa | Cortana | Bixby
+es: ¿Cómo se llama el asistente de voz que Apple lanzó en el iPhone en 2011? | Siri | Alexa | Cortana | Bixby

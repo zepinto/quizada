@@ -1,0 +1,159 @@
+en: Who painted "The Birth of Venus"? | Sandro Botticelli | Raphael | Titian | Caravaggio
+pt: Quem pintou "O Nascimento de Vénus"? | Sandro Botticelli | Rafael | Ticiano | Caravaggio
+es: ¿Quién pintó "El nacimiento de Venus"? | Sandro Botticelli | Rafael | Tiziano | Caravaggio
+
+en: Who wrote the tragedy "Oedipus Rex"? | Sophocles | Euripides | Aeschylus | Aristophanes
+pt: Quem escreveu a tragédia "Rei Édipo"? | Sófocles | Eurípides | Ésquilo | Aristófanes
+es: ¿Quién escribió la tragedia "Edipo rey"? | Sófocles | Eurípides | Esquilo | Aristófanes
+
+en: Which band released the album "Abbey Road" in 1969? | The Beatles | The Rolling Stones | Pink Floyd | The Who
+pt: Que banda lançou o álbum "Abbey Road" em 1969? | The Beatles | The Rolling Stones | Pink Floyd | The Who
+es: ¿Qué grupo publicó el álbum "Abbey Road" en 1969? | The Beatles | The Rolling Stones | Pink Floyd | The Who
+
+en: Which Portuguese artist painted the famous 1954 portrait of Fernando Pessoa? | Almada Negreiros | Amadeo de Souza-Cardoso | Paula Rego | Columbano Bordalo Pinheiro
+pt: Que artista português pintou o famoso retrato de Fernando Pessoa de 1954? | Almada Negreiros | Amadeo de Souza-Cardoso | Paula Rego | Columbano Bordalo Pinheiro
+es: ¿Qué artista portugués pintó el famoso retrato de Fernando Pessoa de 1954? | Almada Negreiros | Amadeo de Souza-Cardoso | Paula Rego | Columbano Bordalo Pinheiro
+
+en: How many keys does a standard modern piano have? | 88 | 76 | 92 | 100
+pt: Quantas teclas tem um piano moderno normal? | 88 | 76 | 92 | 100
+es: ¿Cuántas teclas tiene un piano moderno estándar? | 88 | 76 | 92 | 100
+
+en: Fado is a traditional music genre from which country? | Portugal | Brazil | Spain | Cape Verde
+pt: O fado é um género musical tradicional de que país? | Portugal | Brasil | Espanha | Cabo Verde
+es: ¿De qué país es el fado, un género musical tradicional? | Portugal | Brasil | España | Cabo Verde
+
+en: In which Portuguese town is the Casa das Histórias, the museum of painter Paula Rego? | Cascais | Sintra | Óbidos | Évora
+pt: Em que localidade portuguesa fica a Casa das Histórias, museu da pintora Paula Rego? | Cascais | Sintra | Óbidos | Évora
+es: ¿En qué localidad portuguesa está la Casa das Histórias, museo de la pintora Paula Rego? | Cascais | Sintra | Óbidos | Évora
+
+en: Which architect designed Park Güell and Casa Batlló in Barcelona? | Antoni Gaudí | Lluís Domènech i Montaner | Josep Puig i Cadafalch | Ricardo Bofill
+pt: Que arquiteto projetou o Parque Güell e a Casa Batlló, em Barcelona? | Antoni Gaudí | Lluís Domènech i Montaner | Josep Puig i Cadafalch | Ricardo Bofill
+es: ¿Qué arquitecto diseñó el Park Güell y la Casa Batlló, en Barcelona? | Antoni Gaudí | Lluís Domènech i Montaner | Josep Puig i Cadafalch | Ricardo Bofill
+
+en: Which composer wrote the "Moonlight Sonata"? | Ludwig van Beethoven | Wolfgang Amadeus Mozart | Frédéric Chopin | Johann Sebastian Bach
+pt: Que compositor escreveu a "Sonata ao Luar"? | Ludwig van Beethoven | Wolfgang Amadeus Mozart | Frédéric Chopin | Johann Sebastian Bach
+es: ¿Qué compositor escribió la "Sonata Claro de luna"? | Ludwig van Beethoven | Wolfgang Amadeus Mozart | Frédéric Chopin | Johann Sebastian Bach
+
+en: Who was the first Portuguese architect to win the Pritzker Prize, in 1992? | Álvaro Siza Vieira | Fernando Távora | Tomás Taveira | Gonçalo Byrne
+pt: Quem foi o primeiro arquiteto português a ganhar o Prémio Pritzker, em 1992? | Álvaro Siza Vieira | Fernando Távora | Tomás Taveira | Gonçalo Byrne
+es: ¿Quién fue el primer arquitecto portugués en ganar el Premio Pritzker, en 1992? | Álvaro Siza Vieira | Fernando Távora | Tomás Taveira | Gonçalo Byrne
+
+en: Who wrote "Romeo and Juliet"? | William Shakespeare | Christopher Marlowe | Charles Dickens | Oscar Wilde
+pt: Quem escreveu "Romeu e Julieta"? | William Shakespeare | Christopher Marlowe | Charles Dickens | Oscar Wilde
+es: ¿Quién escribió "Romeo y Julieta"? | William Shakespeare | Christopher Marlowe | Charles Dickens | Oscar Wilde
+
+en: Who painted "Las Meninas"? | Diego Velázquez | Francisco de Goya | El Greco | Bartolomé Esteban Murillo
+pt: Quem pintou "As Meninas"? | Diego Velázquez | Francisco de Goya | El Greco | Bartolomé Esteban Murillo
+es: ¿Quién pintó "Las meninas"? | Diego Velázquez | Francisco de Goya | El Greco | Bartolomé Esteban Murillo
+
+en: Freddie Mercury was the lead singer of which band? | Queen | Genesis | Aerosmith | Kiss
+pt: Freddie Mercury era o vocalista de que banda? | Queen | Genesis | Aerosmith | Kiss
+es: ¿De qué grupo era vocalista Freddie Mercury? | Queen | Genesis | Aerosmith | Kiss
+
+en: With which song did ABBA win the Eurovision Song Contest in 1974? | Waterloo | Mamma Mia | Dancing Queen | Fernando
+pt: Com que canção ganharam os ABBA o Festival da Eurovisão em 1974? | Waterloo | Mamma Mia | Dancing Queen | Fernando
+es: ¿Con qué canción ganó ABBA el Festival de Eurovisión en 1974? | Waterloo | Mamma Mia | Dancing Queen | Fernando
+
+en: Who wrote "The Divine Comedy"? | Dante Alighieri | Petrarch | Giovanni Boccaccio | Virgil
+pt: Quem escreveu "A Divina Comédia"? | Dante Alighieri | Petrarca | Giovanni Boccaccio | Virgílio
+es: ¿Quién escribió "La Divina Comedia"? | Dante Alighieri | Petrarca | Giovanni Boccaccio | Virgilio
+
+en: Who painted "The Starry Night" (1889)? | Vincent van Gogh | Claude Monet | Paul Cézanne | Paul Gauguin
+pt: Quem pintou "A Noite Estrelada" (1889)? | Vincent van Gogh | Claude Monet | Paul Cézanne | Paul Gauguin
+es: ¿Quién pintó "La noche estrellada" (1889)? | Vincent van Gogh | Claude Monet | Paul Cézanne | Paul Gauguin
+
+en: Who wrote the play "Blood Wedding"? | Federico García Lorca | Antonio Machado | Miguel de Unamuno | Ramón del Valle-Inclán
+pt: Quem escreveu a peça "Bodas de Sangue"? | Federico García Lorca | Antonio Machado | Miguel de Unamuno | Ramón del Valle-Inclán
+es: ¿Quién escribió la obra de teatro "Bodas de sangre"? | Federico García Lorca | Antonio Machado | Miguel de Unamuno | Ramón del Valle-Inclán
+
+en: Which singer was nicknamed the "King of Pop"? | Michael Jackson | Elvis Presley | Prince | Stevie Wonder
+pt: Que cantor ficou conhecido como o "Rei da Pop"? | Michael Jackson | Elvis Presley | Prince | Stevie Wonder
+es: ¿Qué cantante era conocido como el "Rey del Pop"? | Michael Jackson | Elvis Presley | Prince | Stevie Wonder
+
+en: Which composer wrote "The Four Seasons"? | Antonio Vivaldi | Johann Sebastian Bach | George Frideric Handel | Joseph Haydn
+pt: Que compositor escreveu "As Quatro Estações"? | Antonio Vivaldi | Johann Sebastian Bach | Georg Friedrich Händel | Joseph Haydn
+es: ¿Qué compositor escribió "Las cuatro estaciones"? | Antonio Vivaldi | Johann Sebastian Bach | Georg Friedrich Händel | Joseph Haydn
+
+en: Which architect designed the Guggenheim Museum in Bilbao? | Frank Gehry | Norman Foster | Zaha Hadid | Renzo Piano
+pt: Que arquiteto projetou o Museu Guggenheim de Bilbau? | Frank Gehry | Norman Foster | Zaha Hadid | Renzo Piano
+es: ¿Qué arquitecto diseñó el Museo Guggenheim de Bilbao? | Frank Gehry | Norman Foster | Zaha Hadid | Renzo Piano
+
+en: Who wrote the novel "1984"? | George Orwell | Aldous Huxley | Ray Bradbury | H. G. Wells
+pt: Quem escreveu o romance "1984"? | George Orwell | Aldous Huxley | Ray Bradbury | H. G. Wells
+es: ¿Quién escribió la novela "1984"? | George Orwell | Aldous Huxley | Ray Bradbury | H. G. Wells
+
+en: Who painted "The Third of May 1808"? | Francisco de Goya | Diego Velázquez | El Greco | Joaquín Sorolla
+pt: Quem pintou "O Três de Maio de 1808"? | Francisco de Goya | Diego Velázquez | El Greco | Joaquín Sorolla
+es: ¿Quién pintó "Los fusilamientos del 3 de mayo"? | Francisco de Goya | Diego Velázquez | El Greco | Joaquín Sorolla
+
+en: In which city is the Alhambra palace? | Granada | Córdoba | Seville | Toledo
+pt: Em que cidade fica o palácio da Alhambra? | Granada | Córdova | Sevilha | Toledo
+es: ¿En qué ciudad está la Alhambra? | Granada | Córdoba | Sevilla | Toledo
+
+en: How many symphonies did Beethoven complete? | 9 | 7 | 12 | 5
+pt: Quantas sinfonias completou Beethoven? | 9 | 7 | 12 | 5
+es: ¿Cuántas sinfonías completó Beethoven? | 9 | 7 | 12 | 5
+
+en: Who wrote "One Hundred Years of Solitude"? | Gabriel García Márquez | Mario Vargas Llosa | Jorge Luis Borges | Julio Cortázar
+pt: Quem escreveu "Cem Anos de Solidão"? | Gabriel García Márquez | Mario Vargas Llosa | Jorge Luis Borges | Julio Cortázar
+es: ¿Quién escribió "Cien años de soledad"? | Gabriel García Márquez | Mario Vargas Llosa | Jorge Luis Borges | Julio Cortázar
+
+en: Who composed the ballet "Swan Lake"? | Pyotr Tchaikovsky | Igor Stravinsky | Sergei Prokofiev | Sergei Rachmaninoff
+pt: Quem compôs o bailado "O Lago dos Cisnes"? | Piotr Tchaikovsky | Igor Stravinsky | Sergei Prokofiev | Sergei Rachmaninov
+es: ¿Quién compuso el ballet "El lago de los cisnes"? | Piotr Chaikovski | Ígor Stravinski | Serguéi Prokófiev | Serguéi Rajmáninov
+
+en: Which art movement is Salvador Dalí most associated with? | Surrealism | Cubism | Impressionism | Pop Art
+pt: A que movimento artístico está Salvador Dalí mais associado? | Surrealismo | Cubismo | Impressionismo | Pop Art
+es: ¿A qué movimiento artístico se asocia sobre todo a Salvador Dalí? | Surrealismo | Cubismo | Impresionismo | Arte pop
+
+en: Who wrote the Portuguese novel "Os Maias"? | Eça de Queirós | Camilo Castelo Branco | Almeida Garrett | Júlio Dinis
+pt: Quem escreveu o romance "Os Maias"? | Eça de Queirós | Camilo Castelo Branco | Almeida Garrett | Júlio Dinis
+es: ¿Quién escribió la novela portuguesa "Los Maia"? | Eça de Queirós | Camilo Castelo Branco | Almeida Garrett | Júlio Dinis
+
+en: Who wrote the "Harry Potter" books? | J. K. Rowling | Roald Dahl | J. R. R. Tolkien | C. S. Lewis
+pt: Quem escreveu os livros de "Harry Potter"? | J. K. Rowling | Roald Dahl | J. R. R. Tolkien | C. S. Lewis
+es: ¿Quién escribió los libros de "Harry Potter"? | J. K. Rowling | Roald Dahl | J. R. R. Tolkien | C. S. Lewis
+
+en: Who sculpted the famous marble "David" in Florence, finished in 1504? | Michelangelo | Raphael | Sandro Botticelli | Antonio Canova
+pt: Quem esculpiu o famoso "David" de mármore de Florença, concluído em 1504? | Miguel Ângelo | Rafael | Sandro Botticelli | Antonio Canova
+es: ¿Quién esculpió el famoso "David" de mármol de Florencia, terminado en 1504? | Miguel Ángel | Rafael | Sandro Botticelli | Antonio Canova
+
+en: Which Spanish duo recorded the worldwide dance hit "Macarena"? | Los del Río | Estopa | Las Ketchup | Andy y Lucas
+pt: Que dupla espanhola gravou o êxito mundial de dança "Macarena"? | Los del Río | Estopa | Las Ketchup | Andy y Lucas
+es: ¿Qué dúo español grabó el éxito mundial de baile "Macarena"? | Los del Río | Estopa | Las Ketchup | Andy y Lucas
+
+en: Which instrument made Jimi Hendrix famous? | Electric guitar | Drums | Bass guitar | Saxophone
+pt: Que instrumento tornou Jimi Hendrix famoso? | Guitarra elétrica | Bateria | Baixo | Saxofone
+es: ¿Qué instrumento hizo famoso a Jimi Hendrix? | Guitarra eléctrica | Batería | Bajo | Saxofón
+
+en: Which opera, set in Seville, was composed by Georges Bizet? | Carmen | La Traviata | Tosca | The Magic Flute
+pt: Que ópera, passada em Sevilha, foi composta por Georges Bizet? | Carmen | La Traviata | Tosca | A Flauta Mágica
+es: ¿Qué ópera, ambientada en Sevilla, compuso Georges Bizet? | Carmen | La traviata | Tosca | La flauta mágica
+
+en: Who painted "The Scream"? | Edvard Munch | Gustav Klimt | Egon Schiele | Wassily Kandinsky
+pt: Quem pintou "O Grito"? | Edvard Munch | Gustav Klimt | Egon Schiele | Wassily Kandinsky
+es: ¿Quién pintó "El grito"? | Edvard Munch | Gustav Klimt | Egon Schiele | Vasili Kandinski
+
+en: The Manueline architectural style is named after a king of which country? | Portugal | Spain | Italy | France
+pt: O estilo arquitetónico manuelino deve o nome a um rei de que país? | Portugal | Espanha | Itália | França
+es: ¿De qué país era el rey que da nombre al estilo arquitectónico manuelino? | Portugal | España | Italia | Francia
+
+en: Who wrote "The Little Prince"? | Antoine de Saint-Exupéry | Jules Verne | Victor Hugo | Albert Camus
+pt: Quem escreveu "O Principezinho"? | Antoine de Saint-Exupéry | Jules Verne | Victor Hugo | Albert Camus
+es: ¿Quién escribió "El principito"? | Antoine de Saint-Exupéry | Julio Verne | Victor Hugo | Albert Camus
+
+en: Which novel begins with the line "Call me Ishmael"? | Moby Dick | Treasure Island | The Old Man and the Sea | Robinson Crusoe
+pt: Que romance começa com a frase "Chamem-me Ismael"? | Moby Dick | A Ilha do Tesouro | O Velho e o Mar | Robinson Crusoé
+es: ¿Qué novela empieza con la frase "Llamadme Ismael"? | Moby Dick | La isla del tesoro | El viejo y el mar | Robinson Crusoe
+
+en: Which painter is famous for his many paintings of water lilies? | Claude Monet | Édouard Manet | Pierre-Auguste Renoir | Edgar Degas
+pt: Que pintor é famoso pelos seus muitos quadros de nenúfares? | Claude Monet | Édouard Manet | Pierre-Auguste Renoir | Edgar Degas
+es: ¿Qué pintor es famoso por sus numerosos cuadros de nenúfares? | Claude Monet | Édouard Manet | Pierre-Auguste Renoir | Edgar Degas
+
+en: In "Don Quixote", what is the name of the knight's loyal squire? | Sancho Panza | Rocinante | Dulcinea | Sansón Carrasco
+pt: Em "Dom Quixote", como se chama o fiel escudeiro do cavaleiro? | Sancho Pança | Rocinante | Dulcineia | Sansão Carrasco
+es: En "Don Quijote de la Mancha", ¿cómo se llama el fiel escudero del caballero? | Sancho Panza | Rocinante | Dulcinea | Sansón Carrasco
+
+en: In which city can you see Leonardo da Vinci's "The Last Supper"? | Milan | Florence | Rome | Venice
+pt: Em que cidade se pode ver "A Última Ceia" de Leonardo da Vinci? | Milão | Florença | Roma | Veneza
+es: ¿En qué ciudad se puede ver "La última cena" de Leonardo da Vinci? | Milán | Florencia | Roma | Venecia
