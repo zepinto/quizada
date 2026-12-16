@@ -8,6 +8,7 @@ import android.os.Looper
 import android.os.SystemClock
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
+import com.zepinto.tvscreen.TvServer
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
@@ -58,6 +59,9 @@ data class UiState(
     val wifiAddresses: List<String> = emptyList(),
     val nearbyActive: Boolean = false,
     val nearbyProblem: Boolean = false,
+    /** The port of the TV page (0 when it is not served), and how many screens are showing it. */
+    val tvPort: Int = 0,
+    val tvScreens: Int = 0,
 
     // team phone
     val status: ClientStatus = ClientStatus.IDLE,
@@ -245,7 +249,41 @@ class QuizViewModel(app: Application) : AndroidViewModel(app) {
         val public = Engine.public(q)
         // this phone's own team sees its own pick, like every other phone does
         show(public, left)
-        hostSend(Protocol.view(public, left))
+        val message = Protocol.view(public, left)
+        hostSend(message)
+        // a TV sees what every team phone sees: no answer while a question is open
+        tv?.publish(message)
+    }
+
+    // ---------- the quiz on a TV
+
+    private var tv: TvServer? = null
+
+    private fun startTv() {
+        stopTv()
+        val server = TvServer(
+            files = ::tvFile,
+            preferredPort = TV_PORT,
+            onScreens = { n -> post { _state.update { it.copy(tvScreens = n) } } },
+        )
+        if (!server.start()) return
+        tv = server
+        _state.update { it.copy(tvPort = server.port, tvScreens = 0) }
+    }
+
+    private fun stopTv() {
+        tv?.stop()
+        tv = null
+        _state.update { it.copy(tvPort = 0, tvScreens = 0) }
+    }
+
+    /** The files of the TV page: assets/tv/, and the game's own sound effects. */
+    private fun tvFile(name: String): ByteArray? {
+        if (name.startsWith("sfx/")) {
+            val id = TV_SOUNDS[name.removePrefix("sfx/").removeSuffix(".ogg")] ?: return null
+            return appContext.resources.openRawResource(id).use { it.readBytes() }
+        }
+        return runCatching { appContext.assets.open("tv/" + name).use { it.readBytes() } }.getOrNull()
     }
 
     private val hostListener = object : HostListener {
@@ -327,6 +365,7 @@ class QuizViewModel(app: Application) : AndroidViewModel(app) {
         val link = LanHostLink(pin)
         lan = link
         link.start(hostListener)
+        startTv()
         _state.update {
             it.copy(
                 screen = Screen.PLAY, isHost = true, quiz = null, myPick = null, deadline = 0, pairing = null, pin = pin,
@@ -489,6 +528,7 @@ class QuizViewModel(app: Application) : AndroidViewModel(app) {
     }
 
     private fun stopHost() {
+        stopTv()
         main.removeCallbacks(timeUp)
         asking?.cancel()
         lan?.stop()
@@ -715,6 +755,12 @@ class QuizViewModel(app: Application) : AndroidViewModel(app) {
         const val RECONNECT_MS = 3_000L
         const val NEARBY_RESTART_MS = 20_000L
         const val MEDIA_GRACE_MS = 2_000L
+        /** The TV page's port when it is free (the Wi-Fi link uses 8770). */
+        const val TV_PORT = 8771
+        val TV_SOUNDS = mapOf(
+            "flip" to R.raw.sfx_flip, "tick" to R.raw.sfx_tick, "timeup" to R.raw.sfx_timeup, "correct" to R.raw.sfx_correct,
+            "drumroll" to R.raw.sfx_drumroll, "win" to R.raw.sfx_win, "pop" to R.raw.sfx_pop, "go" to R.raw.sfx_go, "select" to R.raw.sfx_select,
+        )
         const val CLIP_LOADING_MS = 1_500L
     }
 }

@@ -88,6 +88,8 @@ import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
+import com.zepinto.tvscreen.QrCode
+import com.zepinto.tvscreen.TvNetwork
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import kotlin.math.sin
@@ -532,6 +534,7 @@ private fun LobbyScreen(state: UiState, quiz: Quiz, vm: QuizViewModel, onAllowNe
         }
 
         if (host) ConnectPanel(state, onAllowNearby)
+        if (host && state.tvPort > 0) TvPanel(state)
 
         Text(t.teamsTitle(quiz.teams.size), fontWeight = FontWeight.Bold, fontSize = 18.sp)
         quiz.teams.forEachIndexed { i, team -> TeamRow(i, team, mine = team.id == state.myId) {} }
@@ -600,6 +603,45 @@ private fun ConnectPanel(state: UiState, onAllowNearby: () -> Unit) {
                 Text(t.connectHelpWifi, fontSize = 13.sp, color = Color.White.copy(alpha = 0.7f))
                 Text("${t.wifiAddress}: ${state.wifiAddresses.joinToString("  ")}", fontWeight = FontWeight.Bold, color = Palette.Aqua)
                 Text("${t.pinLabel}: ${state.pin}", fontWeight = FontWeight.Bold, fontSize = 20.sp, color = Palette.Sun)
+            }
+        }
+    }
+}
+
+/** How to show the quiz on a TV: the address of the page the host phone serves, and its QR code. */
+@Composable
+private fun TvPanel(state: UiState) {
+    val t = LocalStrings.current
+    var open by rememberSaveable { mutableStateOf(false) }
+    // read again when the panel opens: the phone may have joined another network since the quiz started
+    val urls = remember(state.tvPort, state.lang, open) { TvNetwork.urls(state.tvPort, "lang=${state.lang.code}") }
+    Panel(Modifier.fillMaxWidth().clip(Soft).clickable { open = !open }, tint = Palette.Aqua) {
+        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text("📺", fontSize = 26.sp)
+                Spacer(Modifier.width(12.dp))
+                Column(Modifier.weight(1f)) {
+                    Text(t.tvTitle, fontWeight = FontWeight.Bold, fontSize = 17.sp)
+                    if (state.tvScreens > 0) Text("🟢 " + t.tvShowing(state.tvScreens), fontSize = 13.sp, color = Palette.Mint)
+                    else Text(t.tvHint, fontSize = 13.sp, color = Color.White.copy(alpha = 0.7f))
+                }
+                Text(if (open) "▲" else "▼", color = Palette.Aqua, fontWeight = FontWeight.Bold)
+            }
+            if (open) {
+                if (urls.isEmpty()) {
+                    Text(t.tvNoWifi, fontSize = 14.sp, color = Palette.Sun)
+                } else {
+                    Text(t.tvHelp, fontSize = 14.sp, color = Color.White.copy(alpha = 0.85f))
+                    Text(urls.first().substringBefore("/?"), fontWeight = FontWeight.Bold, fontSize = 22.sp, color = Palette.Aqua)
+                    QrCode(
+                        urls.first(),
+                        Modifier
+                            .fillMaxWidth(0.62f)
+                            .align(Alignment.CenterHorizontally)
+                            .clip(RoundedCornerShape(14.dp)),
+                    )
+                    urls.drop(1).forEach { Text(it.substringBefore("/?"), fontSize = 13.sp, color = Color.White.copy(alpha = 0.6f)) }
+                }
             }
         }
     }
@@ -793,6 +835,7 @@ private fun ScoresScreen(state: UiState, quiz: Quiz, onNext: () -> Unit) {
         Text("📊 ${t.scoresTitle(quiz.round + 1)}", fontSize = 28.sp, fontWeight = FontWeight.Bold)
         quiz.topic?.let { Chip("${it.emoji} ${t.topicName(it)}", Palette.avatar(quiz.round)) }
         Standings(state, quiz, showRound = true)
+        if (state.isHost && state.tvPort > 0) TvPanel(state)
         quiz.nextTopic?.let { next ->
             if (state.isHost) PillButton(t.nextRound("${next.emoji} ${t.topicName(next)}"), onNext, Modifier.fillMaxWidth(), enabled = !state.preparing, color = Palette.Sun, fontSize = 17.sp)
             else {

@@ -1,0 +1,516 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quizada</title>
+<link rel="stylesheet" href="/tv/tv.css">
+<style>
+:root {
+  --ink: #140B2E; --violet: #2D1B69; --grape: #4B2A9B; --pink: #FF5C8A; --aqua: #5CE1E6; --sun: #FFD166; --mint: #6EE7B7;
+  --lilac: #B69CFF; --coral: #FF8A5C; --faded: #4A3F7A;
+  --tv-accent: var(--sun); --tv-accent-ink: var(--ink);
+}
+.screen { position: absolute; inset: 0; opacity: 0; transform: translateY(40px) scale(.98); transition: opacity .55s, transform .7s cubic-bezier(.3,1.4,.5,1); pointer-events: none; }
+.screen.on { opacity: 1; transform: none; }
+.chip { display: inline-flex; align-items: center; gap: 12px; padding: 12px 30px; border-radius: 999px; font-size: 34px; font-weight: 700; color: var(--ink); background: var(--c); box-shadow: 0 6px 0 rgba(0,0,0,.25); }
+.muted { color: var(--lilac); }
+
+/* the glossy tokens the teams are drawn as */
+.token { position: relative; flex: none; width: var(--s, 64px); height: var(--s, 64px); border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  font-weight: 700; font-size: calc(var(--s, 64px) * .5); color: var(--ink);
+  background: radial-gradient(circle at 32% 28%, var(--hi), var(--c) 46%, var(--lo)); box-shadow: 0 calc(var(--s, 64px) * .07) 0 var(--rim); }
+.token::after { content: ""; position: absolute; left: 18%; top: 9%; width: 31%; height: 17%; border-radius: 50%; background: rgba(255,255,255,.45); transform: rotate(-20deg); }
+.token.pop { animation: pop .6s cubic-bezier(.3,1.8,.5,1) both; }
+@keyframes pop { from { transform: scale(0); } }
+
+/* ---------- lobby */
+#lobby .left { position: absolute; left: 90px; top: 110px; width: 820px; display: flex; flex-direction: column; align-items: flex-start; }
+#lobby .left img { width: 260px; height: 260px; animation: bob 3.2s ease-in-out infinite; filter: drop-shadow(0 20px 30px rgba(0,0,0,.45)); }
+@keyframes bob { 50% { transform: translateY(-14px) rotate(-3deg); } }
+#lobby h1 { margin: 6px 0 0; font-size: 150px; line-height: 1; text-shadow: 0 8px 0 rgba(0,0,0,.3); }
+#lobby .tagline { font-size: 40px; color: var(--lilac); margin-top: 8px; }
+#lobby .how { margin-top: 44px; padding: 30px 40px; border-radius: 36px; background: rgba(255,255,255,.08); border: 3px solid rgba(255,92,138,.5); font-size: 36px; line-height: 1.45; }
+#lobby .how b { color: var(--sun); }
+#lobby .right { position: absolute; left: 990px; top: 110px; width: 840px; }
+#lobby h2 { margin: 0 0 22px; font-size: 52px; }
+#lobby .teams { display: flex; flex-wrap: wrap; gap: 26px 30px; min-height: 150px; }
+#lobby .team { display: flex; flex-direction: column; align-items: center; gap: 10px; width: 180px; font-size: 30px; font-weight: 600; text-align: center; }
+#lobby .team span { max-width: 180px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#lobby .team.off { opacity: .4; }
+#lobby .waiting { margin-top: 18px; font-size: 32px; color: var(--lilac); animation: tv-blink 2.2s ease-in-out infinite; }
+#lobby .rounds { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 50px; }
+#lobby .rounds .chip { font-size: 28px; padding: 10px 24px; }
+#lobby .summary { margin-top: 24px; font-size: 32px; color: var(--lilac); }
+
+/* ---------- a question */
+#question { display: flex; flex-direction: column; padding: 40px 70px 30px; box-sizing: border-box; }
+.top { display: flex; align-items: center; gap: 30px; height: 150px; flex: none; }
+.top .where { font-size: 30px; color: rgba(255,255,255,.7); margin-top: 12px; }
+.top .grow { flex: 1; }
+.timer { position: relative; width: 150px; height: 150px; flex: none; }
+.timer svg { width: 150px; height: 150px; transform: rotate(-90deg); }
+.timer .num { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 60px; font-weight: 700; }
+.timer.hurry .num { color: var(--pink); animation: beat 1s ease-in-out infinite; }
+@keyframes beat { 50% { transform: scale(1.18); } }
+.middle { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; min-height: 0; }
+.picture { font-size: 210px; line-height: 1.05; text-align: center; }
+.picture.long { font-size: 120px; }
+.photo { display: block; width: 240px; height: 240px; border-radius: 40px; object-fit: cover; box-shadow: 0 14px 40px rgba(0,0,0,.5); border: 6px solid rgba(255,255,255,.15); }
+.bars { display: flex; align-items: flex-end; justify-content: center; gap: 22px; height: 150px; }
+.bars i { width: 34px; height: 150px; border-radius: 17px; background: var(--c); transform-origin: 50% 100%; animation: bar var(--d) ease-in-out infinite alternate; }
+@keyframes bar { from { transform: scaleY(.25); } to { transform: scaleY(1); } }
+.listen { font-size: 34px; color: var(--lilac); }
+#media { text-align: center; }
+#media:empty, .note:empty { display: none; }
+.text { flex: none; width: 1700px; max-height: 170px; display: flex; align-items: center; justify-content: center; text-align: center; font-weight: 700; line-height: 1.18; text-shadow: 0 4px 0 rgba(0,0,0,.25); overflow: hidden; }
+.note { font-size: 34px; color: var(--lilac); }
+.options { display: grid; grid-template-columns: 1fr 1fr; gap: 22px 28px; flex: none; margin-top: 18px; }
+.option { position: relative; height: 128px; border-radius: 36px; display: flex; align-items: center; gap: 24px; padding: 0 30px; box-sizing: border-box;
+  background: var(--c); color: var(--ink); box-shadow: 0 9px 0 var(--rim); transition: background .5s, color .5s, transform .5s, box-shadow .5s; }
+.option .letter { flex: none; width: 76px; height: 76px; border-radius: 50%; background: rgba(0,0,0,.18); display: flex; align-items: center; justify-content: center; font-size: 42px; font-weight: 700; }
+.option .words { flex: 1; height: 112px; display: flex; align-items: center; font-weight: 600; line-height: 1.12; overflow: hidden; }
+.option .picks { display: flex; }
+.option .picks .token { margin-left: -12px; border: 3px solid rgba(0,0,0,.25); }
+.option.enter { animation: enter .55s cubic-bezier(.3,1.5,.5,1) both; }
+@keyframes enter { from { opacity: 0; transform: translateY(60px) scale(.9); } }
+.option.faded { background: var(--faded); color: rgba(255,255,255,.6); box-shadow: 0 9px 0 #2B2350; transform: scale(.97); }
+.option.right { background: var(--mint); box-shadow: 0 9px 0 #2F9E78, 0 0 70px rgba(110,231,183,.75); animation: right 1.2s ease-in-out 3; }
+@keyframes right { 50% { transform: scale(1.03); } }
+.crowd { flex: none; display: flex; align-items: center; justify-content: center; gap: 12px; height: 110px; margin-top: 14px; }
+.crowd .count { font-size: 30px; color: var(--lilac); margin-right: 10px; white-space: nowrap; }
+.who { display: flex; flex-direction: column; align-items: center; gap: 2px; width: 168px; }
+.who .name { font-size: 22px; font-weight: 600; max-width: 168px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; opacity: .85; }
+.who .token { --s: 56px; opacity: .35; filter: grayscale(.7); transition: opacity .3s, filter .3s, transform .4s cubic-bezier(.3,1.8,.5,1); }
+.who.in .token { opacity: 1; filter: none; transform: translateY(-6px); }
+.who.in .token::before { content: "🔒"; position: absolute; right: -10px; bottom: -6px; font-size: 24px; }
+.who .gain { font-size: 26px; font-weight: 700; height: 0; overflow: visible; }
+
+/* ---------- scores and the end */
+#scores, #final { display: flex; flex-direction: column; align-items: center; padding-top: 60px; box-sizing: border-box; }
+#final { padding-top: 34px; }
+#scores h1, #final h1 { margin: 0; font-size: 76px; }
+#scores .chip { margin-top: 18px; }
+.board { width: 1500px; margin-top: 40px; display: flex; flex-direction: column; gap: 18px; }
+.row { display: flex; align-items: center; gap: 24px; height: 92px; font-size: 40px; font-weight: 600; }
+.row .place { width: 90px; text-align: center; font-size: 46px; }
+.row .name { width: 360px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.row .track { flex: 1; height: 54px; border-radius: 27px; background: rgba(255,255,255,.08); overflow: hidden; }
+.row .fill { height: 100%; width: 0; border-radius: 27px; background: var(--c); transition: width 1.4s cubic-bezier(.3,1.1,.4,1); }
+.row .pts { width: 190px; text-align: right; color: var(--sun); font-weight: 700; }
+.row .delta { width: 110px; font-size: 32px; }
+.next { margin-top: 44px; font-size: 44px; font-weight: 700; }
+#final img { width: 170px; height: 170px; animation: bob 2.4s ease-in-out infinite; }
+#final .winner { font-size: 100px; font-weight: 700; color: var(--sun); text-shadow: 0 8px 0 rgba(0,0,0,.3); margin-top: 6px; text-align: center; max-width: 1700px; }
+.podium { display: flex; align-items: flex-end; gap: 40px; margin-top: 26px; }
+.step { width: 330px; display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.step .block { width: 100%; border-radius: 30px 30px 0 0; background: rgba(255,255,255,.1); border-top: 8px solid var(--c); display: flex; flex-direction: column; align-items: center; padding-top: 18px; box-sizing: border-box;
+  animation: grow 1s cubic-bezier(.3,1.3,.5,1) both; transform-origin: 50% 100%; }
+@keyframes grow { from { transform: scaleY(0); } }
+.step .medal { font-size: 70px; }
+.step .pts { font-size: 40px; color: var(--sun); font-weight: 700; }
+.step .name { font-size: 40px; font-weight: 700; max-width: 330px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rest { margin-top: 26px; font-size: 32px; color: var(--lilac); }
+
+#waiting { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 24px; }
+#waiting img { width: 320px; height: 320px; animation: bob 3s ease-in-out infinite; }
+#waiting h1 { margin: 0; font-size: 130px; }
+#waiting p { margin: 0; font-size: 40px; color: var(--aqua); animation: tv-blink 2s ease-in-out infinite; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div class="screen on" id="waiting"><img src="mascot.svg" alt=""><h1>Quizada</h1><p></p></div>
+
+  <div class="screen" id="lobby">
+    <div class="left"><img src="mascot.svg" alt=""><h1>Quizada</h1><div class="tagline"></div><div class="how"></div></div>
+    <div class="right"><h2></h2><div class="teams"></div><div class="waiting"></div><div class="rounds"></div><div class="summary"></div></div>
+  </div>
+
+  <div class="screen" id="question">
+    <div class="top">
+      <div><span class="chip" id="topic"></span><div class="where" id="where"></div></div>
+      <div class="grow"></div>
+      <div class="timer" id="timer"><svg viewBox="0 0 150 150"><circle cx="75" cy="75" r="62" fill="none" stroke="rgba(255,255,255,.14)" stroke-width="16"/>
+        <circle id="arc" cx="75" cy="75" r="62" fill="none" stroke="#FFD166" stroke-width="16" stroke-linecap="round" stroke-dasharray="389.6" stroke-dashoffset="0"/></svg><div class="num" id="secs"></div></div>
+    </div>
+    <div class="middle"><div id="media"></div><div class="text" id="text"></div><div class="note" id="note"></div></div>
+    <div class="options" id="options"></div>
+    <div class="crowd" id="crowd"></div>
+  </div>
+
+  <div class="screen" id="scores"><h1></h1><span class="chip"></span><div class="board"></div><div class="next"></div></div>
+  <div class="screen" id="final"><img src="mascot.svg" alt=""><h1 class="muted"></h1><div class="winner"></div><div class="podium"></div><div class="rest"></div></div>
+</div>
+<script src="/tv/tv.js"></script>
+<script>
+'use strict';
+var AVATARS = ['#FF5C8A', '#5CE1E6', '#FFD166', '#6EE7B7', '#B69CFF', '#FF8A5C'];
+var OPTION_COLOURS = ['#FF5C8A', '#5CE1E6', '#FFD166', '#6EE7B7'];
+var LETTERS = ['A', 'B', 'C', 'D'];
+var EMOJI = { music: '🎵', film: '🎬', history: '🏛️', science: '🔬', geo: '🌍', flags: '🚩', sport: '⚽', nature: '🐾', food: '🍕', emoji: '🤔', art: '🎨', tech: '💻', portugal: '🇵🇹', general: '🧠', maths: '🧮' };
+var HIDDEN = 9;
+
+var T = {
+  en: {
+    topics: { music: 'Name that tune', film: 'Films & TV', history: 'History', science: 'Science', geo: 'Geography', flags: 'Flags & capitals', sport: 'Sports', nature: 'Animals & nature', food: 'Food & drink', emoji: 'Emoji films', art: 'Art & books', tech: 'Tech & games', portugal: 'Portugal', general: 'General knowledge', maths: 'Mental maths' },
+    tagline: 'Every team a phone. Everybody at once.',
+    how: 'On one phone per team, open <b>Quizada</b>, give the team a name and tap <b>Join a quiz</b>.',
+    teams: function (n) { return 'Teams (' + n + ')'; }, waitingTeams: 'Waiting for the teams to connect…',
+    summary: function (r, q, s) { return r + ' rounds · ' + q + ' questions · ' + s + ' s each'; },
+    roundOf: function (a, b) { return 'Round ' + a + ' of ' + b; }, questionOf: function (a, b) { return 'Question ' + a + ' of ' + b; },
+    answered: function (a, b) { return a + ' of ' + b + ' answered'; },
+    listen: '🎧 Listen on your phones…', listenHost: "🔊 Listen to the host's phone", clip: function (s) { return '⚡ Only the first ' + s + ' seconds!'; },
+    scores: function (n) { return '📊 After round ' + n; }, next: function (s) { return 'Next round: ' + s; },
+    final: '🏆 Final result', wins: function (s) { return s + ' wins!'; }, tie: "It's a tie!", pts: function (n) { return n + ' pts'; },
+    waiting: 'Waiting for the quiz…', lost: '📡 Connection lost, trying again…',
+    startText: 'The questions and the scores, for everybody to see. Answers are tapped on each team\'s phone.',
+    sound: '🔊  Start with sound', quiet: 'Without sound',
+  },
+  pt: {
+    topics: { music: 'Que música é esta?', film: 'Cinema e TV', history: 'História', science: 'Ciência', geo: 'Geografia', flags: 'Bandeiras e capitais', sport: 'Desporto', nature: 'Animais e natureza', food: 'Comida e bebida', emoji: 'Filmes em emojis', art: 'Arte e livros', tech: 'Tecnologia e jogos', portugal: 'Portugal', general: 'Cultura geral', maths: 'Contas de cabeça' },
+    tagline: 'Cada equipa um telemóvel. Todos ao mesmo tempo.',
+    how: 'Num telemóvel por equipa, abram a <b>Quizada</b>, deem um nome à equipa e toquem em <b>Entrar num quiz</b>.',
+    teams: function (n) { return 'Equipas (' + n + ')'; }, waitingTeams: 'À espera que as equipas se liguem…',
+    summary: function (r, q, s) { return r + ' rondas · ' + q + ' perguntas · ' + s + ' s cada'; },
+    roundOf: function (a, b) { return 'Ronda ' + a + ' de ' + b; }, questionOf: function (a, b) { return 'Pergunta ' + a + ' de ' + b; },
+    answered: function (a, b) { return a + ' de ' + b + ' já responderam'; },
+    listen: '🎧 Ouçam nos telemóveis…', listenHost: '🔊 Ouçam o telemóvel do anfitrião', clip: function (s) { return '⚡ Só os primeiros ' + s + ' segundos!'; },
+    scores: function (n) { return '📊 Depois da ronda ' + n; }, next: function (s) { return 'Próxima ronda: ' + s; },
+    final: '🏆 Resultado final', wins: function (s) { return 'Ganha: ' + s + '!'; }, tie: 'Empate!', pts: function (n) { return n + ' pts'; },
+    waiting: 'À espera do quiz…', lost: '📡 Ligação perdida, a tentar de novo…',
+    startText: 'As perguntas e a pontuação, para todos verem. As respostas tocam-se no telemóvel de cada equipa.',
+    sound: '🔊  Começar com som', quiet: 'Sem som',
+  },
+  es: {
+    topics: { music: '¿Qué canción es?', film: 'Cine y TV', history: 'Historia', science: 'Ciencia', geo: 'Geografía', flags: 'Banderas y capitales', sport: 'Deportes', nature: 'Animales y naturaleza', food: 'Comida y bebida', emoji: 'Películas en emojis', art: 'Arte y libros', tech: 'Tecnología y juegos', portugal: 'Portugal', general: 'Cultura general', maths: 'Cálculo mental' },
+    tagline: 'Cada equipo un teléfono. Todos a la vez.',
+    how: 'En un teléfono por equipo, abrid <b>Quizada</b>, poned nombre al equipo y tocad <b>Unirse a un quiz</b>.',
+    teams: function (n) { return 'Equipos (' + n + ')'; }, waitingTeams: 'Esperando a que se conecten los equipos…',
+    summary: function (r, q, s) { return r + ' rondas · ' + q + ' preguntas · ' + s + ' s cada una'; },
+    roundOf: function (a, b) { return 'Ronda ' + a + ' de ' + b; }, questionOf: function (a, b) { return 'Pregunta ' + a + ' de ' + b; },
+    answered: function (a, b) { return a + ' de ' + b + ' han respondido'; },
+    listen: '🎧 Escuchad en los teléfonos…', listenHost: '🔊 Escuchad el teléfono del anfitrión', clip: function (s) { return '⚡ ¡Solo los primeros ' + s + ' segundos!'; },
+    scores: function (n) { return '📊 Después de la ronda ' + n; }, next: function (s) { return 'Siguiente ronda: ' + s; },
+    final: '🏆 Resultado final', wins: function (s) { return '¡Gana: ' + s + '!'; }, tie: '¡Empate!', pts: function (n) { return n + ' pts'; },
+    waiting: 'Esperando el quiz…', lost: '📡 Conexión perdida, reintentando…',
+    startText: 'Las preguntas y la puntuación, para que todos las vean. Las respuestas se tocan en el teléfono de cada equipo.',
+    sound: '🔊  Empezar con sonido', quiet: 'Sin sonido',
+  },
+};
+
+var lang = TV.lang(['en', 'pt', 'es'], 'en');
+var L = T[lang];
+var $ = function (id) { return document.getElementById(id); };
+TV.stage($('stage'));
+TV.backdrop({
+  top: '#140B2E', bottom: '#2D1B69', seed: 7,
+  lights: [
+    { colour: '#FF5C8A', x: 0.95, y: 0.06, r: 0.62, speed: 0.21, phase: 0.0 },
+    { colour: '#5CE1E6', x: 0.02, y: 0.97, r: 0.66, speed: 0.17, phase: 1.7 },
+    { colour: '#B69CFF', x: 0.10, y: 0.30, r: 0.34, speed: 0.26, phase: 3.1 },
+    { colour: '#FFD166', x: 0.92, y: 0.66, r: 0.26, speed: 0.31, phase: 4.4 },
+  ],
+});
+TV.sounds({ flip: 'sfx/flip.ogg', tick: 'sfx/tick.ogg', timeup: 'sfx/timeup.ogg', correct: 'sfx/correct.ogg', drumroll: 'sfx/drumroll.ogg', win: 'sfx/win.ogg', pop: 'sfx/pop.ogg', go: 'sfx/go.ogg', select: 'sfx/select.ogg' });
+TV.lostText = L.lost;
+$('waiting').querySelector('p').textContent = L.waiting;
+TV.start({ logo: 'icon.svg', title: 'Quizada', text: L.startText, sound: L.sound, quiet: L.quiet });
+
+function hex(c) { var n = parseInt(c.slice(1), 16); return [(n >> 16) & 255, (n >> 8) & 255, n & 255]; }
+function shade(c, f) { var t = f < 0 ? 0 : 255, p = Math.abs(f); return 'rgb(' + hex(c).map(function (v) { return Math.round(v + (t - v) * p); }).join(',') + ')'; }
+function paint(el, colour) {
+  el.style.setProperty('--c', colour);
+  el.style.setProperty('--hi', shade(colour, 0.55));
+  el.style.setProperty('--lo', shade(colour, -0.22));
+  el.style.setProperty('--rim', shade(colour, -0.45));
+}
+function token(team, index, size) {
+  var t = TV.el('div', 'token', (team.name || '?').trim().charAt(0).toUpperCase() || '?');
+  paint(t, AVATARS[index % AVATARS.length]);
+  if (size) t.style.setProperty('--s', size + 'px');
+  return t;
+}
+function topicLabel(key) { return (EMOJI[key] || '') + ' ' + (L.topics[key] || key); }
+function standings(teams) {
+  var sorted = teams.slice().sort(function (a, b) { return b.score - a.score || a.name.toLowerCase().localeCompare(b.name.toLowerCase()); });
+  return sorted.map(function (t) { return { place: 1 + sorted.filter(function (o) { return o.score > t.score; }).length, team: t }; });
+}
+function medal(place) { return ['🥇', '🥈', '🥉'][place - 1] || place + '.º'; }
+
+var screens = ['waiting', 'lobby', 'question', 'scores', 'final'];
+function only(id) { screens.forEach(function (s) { $(s).classList.toggle('on', s === id); }); }
+
+// ---------------------------------------------------------------- lobby
+
+var known = {};
+function lobby(q) {
+  only('lobby');
+  $('lobby').querySelector('.tagline').textContent = L.tagline;
+  $('lobby').querySelector('.how').innerHTML = L.how;
+  $('lobby').querySelector('h2').textContent = L.teams(q.teams.length);
+  var box = $('lobby').querySelector('.teams');
+  box.innerHTML = '';
+  q.teams.forEach(function (team, i) {
+    var t = TV.el('div', 'team' + (team.on ? '' : ' off'));
+    var tok = token(team, i, 120);
+    if (!known[team.id]) tok.classList.add('pop');
+    t.appendChild(tok);
+    t.appendChild(TV.el('span', null, team.name));
+    box.appendChild(t);
+  });
+  $('lobby').querySelector('.waiting').textContent = q.teams.length < 2 ? L.waitingTeams : '';
+  var rounds = $('lobby').querySelector('.rounds');
+  rounds.innerHTML = '';
+  q.settings.topics.forEach(function (key, i) {
+    var c = TV.el('span', 'chip', (i + 1) + '. ' + topicLabel(key));
+    c.style.setProperty('--c', AVATARS[i % AVATARS.length]);
+    rounds.appendChild(c);
+  });
+  $('lobby').querySelector('.summary').textContent = L.summary(q.settings.topics.length, q.settings.topics.length * q.settings.per, q.settings.seconds);
+}
+
+// ---------------------------------------------------------------- a question
+
+var deadline = 0, total = 20, shownSeq = -1, lastTick = -1, open = false;
+
+function ask(q, receivedAt, left) {
+  var a = q.asked;
+  var words = a.words[lang] || a.words.en;
+  only('question');
+  shownSeq = a.seq;
+  total = a.seconds;
+  deadline = receivedAt + left;
+  lastTick = -1;
+  var topic = $('topic');
+  topic.textContent = topicLabel(a.topic);
+  topic.style.setProperty('--c', AVATARS[q.round % AVATARS.length]);
+  $('where').textContent = L.roundOf(q.round + 1, q.settings.topics.length) + ' · ' + L.questionOf(q.number + 1, q.settings.per);
+
+  var media = $('media');
+  media.innerHTML = '';
+  if (a.image) {
+    var img = TV.el('img', 'photo');
+    img.src = a.image;
+    img.onerror = function () { img.remove(); };
+    media.appendChild(img);
+  } else if (a.audio) {
+    var bars = TV.el('div', 'bars');
+    for (var i = 0; i < 9; i++) {
+      var b = TV.el('i');
+      b.style.setProperty('--c', AVATARS[i % AVATARS.length]);
+      b.style.setProperty('--d', (0.32 + ((i * 37) % 11) / 30) + 's');
+      bars.appendChild(b);
+    }
+    media.appendChild(bars);
+    media.appendChild(TV.el('div', 'listen', a.clip > 0 ? L.clip(a.clip) : (q.settings.everywhere ? L.listen : L.listenHost)));
+  } else if (a.picture) {
+    media.appendChild(TV.el('div', 'picture' + (a.picture.length > 8 ? ' long' : ''), a.picture));
+  }
+  var text = $('text');
+  text.textContent = words.text;
+  fits = [];
+  var heavy = !!(a.image || a.audio || a.picture);
+  text.style.maxHeight = (heavy ? 170 : 360) + 'px';
+  fits.push([text, heavy ? 66 : 86, 34]);
+  $('note').textContent = '';
+
+  var options = $('options');
+  options.innerHTML = '';
+  words.options.forEach(function (o, i) {
+    var el = TV.el('div', 'option enter');
+    paint(el, OPTION_COLOURS[i]);
+    el.style.animationDelay = (250 + i * 110) + 'ms';
+    el.appendChild(TV.el('div', 'letter', LETTERS[i]));
+    var w = TV.el('div', 'words', o);
+    el.appendChild(w);
+    el.appendChild(TV.el('div', 'picks'));
+    options.appendChild(el);
+    fits.push([w, 46, 24]);
+  });
+  refit();
+  // measured again once the font has loaded: a fallback font has other widths
+  if (document.fonts) document.fonts.ready.then(refit);
+}
+
+var fits = [];
+function refit() { fits.forEach(function (f) { TV.fit(f[0], f[1], f[2]); }); }
+
+function crowd(q, reveal) {
+  var box = $('crowd');
+  box.innerHTML = '';
+  var answered = q.teams.filter(function (t) { return t.pick != null; }).length;
+  if (!reveal) box.appendChild(TV.el('div', 'count', L.answered(answered, q.teams.length)));
+  q.teams.forEach(function (team, i) {
+    var who = TV.el('div', 'who' + (team.pick != null || reveal ? ' in' : ''));
+    var tok = token(team, i);
+    who.appendChild(tok);
+    who.appendChild(TV.el('div', 'name', team.name));
+    if (reveal) {
+      var g = TV.el('div', 'gain', team.pick == null ? '—' : (team.gain > 0 ? '+' + team.gain : String(team.gain)));
+      g.style.color = team.gain > 0 ? '#6EE7B7' : team.pick == null ? 'rgba(255,255,255,.5)' : '#FF5C8A';
+      who.appendChild(g);
+      who.querySelector('.token').classList.remove('pop');
+      tok.style.setProperty('opacity', '1');
+    }
+    box.appendChild(who);
+  });
+  if (reveal) box.querySelectorAll('.who').forEach(function (w) { w.classList.remove('in'); w.querySelector('.token').style.filter = 'none'; });
+}
+
+function reveal(q) {
+  var options = $('options').children;
+  for (var i = 0; i < options.length; i++) {
+    var el = options[i];
+    el.classList.remove('enter');
+    el.classList.toggle('right', i === q.correct);
+    el.classList.toggle('faded', i !== q.correct);
+    var picks = el.querySelector('.picks');
+    picks.innerHTML = '';
+    q.teams.forEach(function (team, ti) {
+      if (team.pick === i) {
+        var t = token(team, ti, 58);
+        t.classList.add('pop');
+        t.style.animationDelay = (300 + ti * 120) + 'ms';
+        picks.appendChild(t);
+      }
+    });
+  }
+  $('note').textContent = q.note ? '🎵 ' + q.note : '';
+  crowd(q, true);
+}
+
+// the clock, drawn every frame while a question is open
+(function clock() {
+  requestAnimationFrame(clock);
+  if (!$('question').classList.contains('on')) return;
+  var left = open ? Math.max(0, deadline - performance.now()) : 0;
+  var f = Math.min(1, left / (total * 1000));
+  var arc = $('arc');
+  arc.setAttribute('stroke-dashoffset', String(389.6 * (1 - f)));
+  arc.setAttribute('stroke', f < 0.25 ? '#FF5C8A' : '#FFD166');
+  var secs = Math.ceil(left / 1000);
+  $('secs').textContent = open ? String(secs) : '✓';
+  $('timer').classList.toggle('hurry', open && secs <= 5 && secs > 0);
+  if (open && secs <= 5 && secs > 0 && secs !== lastTick) { lastTick = secs; TV.play('tick'); }
+})();
+
+// ---------------------------------------------------------------- scores and the end
+
+function scores(q) {
+  only('scores');
+  var s = $('scores');
+  s.querySelector('h1').textContent = L.scores(q.round + 1);
+  var chip = s.querySelector('.chip');
+  var key = q.settings.topics[q.round];
+  chip.textContent = topicLabel(key);
+  chip.style.setProperty('--c', AVATARS[q.round % AVATARS.length]);
+  var board = s.querySelector('.board');
+  board.innerHTML = '';
+  var rows = standings(q.teams);
+  var max = Math.max.apply(null, rows.map(function (r) { return r.team.score; }).concat([1]));
+  rows.forEach(function (r, k) {
+    var i = q.teams.indexOf(r.team);
+    var row = TV.el('div', 'row');
+    row.appendChild(TV.el('div', 'place', medal(r.place)));
+    row.appendChild(token(r.team, i, 72));
+    row.appendChild(TV.el('div', 'name', r.team.name));
+    var track = TV.el('div', 'track');
+    var fill = TV.el('div', 'fill');
+    fill.style.setProperty('--c', AVATARS[i % AVATARS.length]);
+    track.appendChild(fill);
+    row.appendChild(track);
+    row.appendChild(TV.el('div', 'pts', L.pts(r.team.score)));
+    var d = TV.el('div', 'delta', (r.team.round >= 0 ? '+' : '') + r.team.round);
+    d.style.color = r.team.round >= 0 ? '#6EE7B7' : '#FF5C8A';
+    row.appendChild(d);
+    board.appendChild(row);
+    setTimeout(function () { fill.style.width = Math.max(2, 100 * Math.max(0, r.team.score) / max) + '%'; }, 400 + k * 150);
+  });
+  var next = q.settings.topics[q.round + 1];
+  s.querySelector('.next').textContent = next ? L.next(topicLabel(next)) : '';
+}
+
+function finale(q, celebrate) {
+  only('final');
+  var f = $('final');
+  f.querySelector('h1').textContent = L.final;
+  var rows = standings(q.teams);
+  var winners = rows.filter(function (r) { return r.place === 1; });
+  f.querySelector('.winner').textContent = winners.length === 1 ? L.wins(winners[0].team.name) : L.tie;
+  var podium = f.querySelector('.podium');
+  podium.innerHTML = '';
+  var top = rows.slice(0, 3);
+  var order = top.length === 3 ? [top[1], top[0], top[2]] : top.length === 2 ? [top[1], top[0]] : top;
+  var heights = { 1: 270, 2: 210, 3: 170 };
+  order.forEach(function (r, k) {
+    var i = q.teams.indexOf(r.team);
+    var step = TV.el('div', 'step');
+    step.appendChild(token(r.team, i, 110));
+    step.appendChild(TV.el('div', 'name', r.team.name));
+    var block = TV.el('div', 'block');
+    block.style.height = (heights[r.place] || 140) + 'px';
+    block.style.setProperty('--c', AVATARS[i % AVATARS.length]);
+    block.style.animationDelay = (k * 200) + 'ms';
+    block.appendChild(TV.el('div', 'medal', medal(r.place)));
+    block.appendChild(TV.el('div', 'pts', L.pts(r.team.score)));
+    step.appendChild(block);
+    podium.appendChild(step);
+  });
+  f.querySelector('.rest').textContent = rows.slice(3).map(function (r) { return r.place + '. ' + r.team.name + ' · ' + L.pts(r.team.score); }).join('   ');
+  if (celebrate) {
+    TV.play('win');
+    setTimeout(function () { TV.confetti(AVATARS, 240, 7); }, 400);
+  }
+}
+
+// ---------------------------------------------------------------- following the quiz
+
+var prev = null;
+TV.connect(function (message, receivedAt) {
+  if (message.t !== 'view') return;
+  var q = message.quiz, left = message.left || 0;
+  var was = prev ? prev.phase : null;
+  if (prev && prev.id !== q.id) known = {};
+  switch (q.phase) {
+    case 'LOBBY':
+      if (was === 'LOBBY' && q.teams.length > prev.teams.length) TV.play('pop', 1 + q.teams.length * 0.05);
+      lobby(q);
+      break;
+    case 'QUESTION':
+      open = true;
+      if (!q.asked) break;
+      if (was !== 'QUESTION' || q.asked.seq !== shownSeq) {
+        TV.play(was === 'LOBBY' ? 'go' : 'flip');
+        ask(q, receivedAt, left);
+      } else if (Math.abs(receivedAt + left - deadline) > 1500) {
+        deadline = receivedAt + left;
+      }
+      var before = prev && prev.teams ? prev.teams.filter(function (t) { return t.pick != null; }).length : 0;
+      var now = q.teams.filter(function (t) { return t.pick != null; }).length;
+      if (was === 'QUESTION' && now > before) TV.play('select', 1 + now * 0.06);
+      crowd(q, false);
+      break;
+    case 'REVEAL':
+      open = false;
+      if (!q.asked) break;
+      if (q.asked.seq !== shownSeq || !$('question').classList.contains('on')) ask(q, receivedAt, 0);
+      if (was === 'QUESTION') TV.play(q.teams.some(function (t) { return t.pick === q.correct; }) ? 'correct' : 'timeup');
+      reveal(q);
+      break;
+    case 'SCORES':
+      open = false;
+      if (was !== 'SCORES') TV.play('drumroll');
+      scores(q);
+      break;
+    case 'FINAL':
+      open = false;
+      finale(q, was !== 'FINAL');
+      break;
+  }
+  q.teams.forEach(function (t) { known[t.id] = true; });
+  prev = q;
+});
+</script>
+</body>
+</html>

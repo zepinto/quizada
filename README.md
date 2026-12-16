@@ -61,8 +61,18 @@ message, see `Protocol.kt`), with the question in the three languages and how mu
 question is open, the phones are not told the answer nor what the other teams chose. The phones only send their
 team's name and its answers.
 
+## On a TV
+
+The host phone can also show the quiz on a TV, a laptop or a tablet: it serves a web page (port 8771) that any browser
+on the same Wi-Fi opens, from the address or the QR code shown in the lobby and on the scores. The page shows the
+teams joining, each question with its clock, the answer and who got it, the scores and a podium at the end, with the
+game's sounds. It follows the quiz live (Server-Sent Events) and needs nothing installed. The server is the
+[tvscreen](https://github.com/zepinto/tvscreen) library, a git submodule in `tvscreen/`; the page is
+`app/src/main/assets/tv/`.
+
 ## Build
 
+    git submodule update --init                        # the tvscreen library
     ./gradlew testDebugUnitTest assembleRelease     # app/build/outputs/apk/release/app-release.apk
 
 Android 8 (API 26) or later; Kotlin and Jetpack Compose. The release is signed with the debug key, for sharing

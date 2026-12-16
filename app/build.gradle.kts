@@ -12,8 +12,8 @@ android {
         applicationId = "com.zepinto.quizada"
         minSdk = 26
         targetSdk = 36
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 2
+        versionName = "1.1"
     }
 
     // Google Play build: `./gradlew bundleRelease -Pplay` signs the App Bundle with the upload key named by
@@ -61,6 +61,8 @@ dependencies {
     implementation("androidx.lifecycle:lifecycle-runtime-compose:2.8.7")
     implementation("androidx.core:core-ktx:1.15.0")
     implementation("com.google.android.gms:play-services-nearby:19.3.0")
+    // The quiz on a TV: a small web server on the host phone (shared with the other pass-the-phone games).
+    implementation(project(":tvscreen"))
 
 
     testImplementation("junit:junit:4.13.2")
