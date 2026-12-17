@@ -1,0 +1,159 @@
+en: Which planet is known as the Red Planet? | Mars | Venus | Jupiter | Mercury
+pt: Que planeta é conhecido como o Planeta Vermelho? | Marte | Vénus | Júpiter | Mercúrio
+es: ¿Qué planeta es conocido como el Planeta Rojo? | Marte | Venus | Júpiter | Mercurio
+
+en: Which is the hottest planet in the Solar System? | Venus | Mercury | Mars | Jupiter
+pt: Qual é o planeta mais quente do Sistema Solar? | Vénus | Mercúrio | Marte | Júpiter
+es: ¿Cuál es el planeta más caliente del sistema solar? | Venus | Mercurio | Marte | Júpiter
+
+en: What does a light-year measure? | Distance | Time | Brightness | Speed
+pt: O que mede um ano-luz? | Distância | Tempo | Brilho | Velocidade
+es: ¿Qué mide un año luz? | Distancia | Tiempo | Brillo | Velocidad
+
+en: Which dog became the first animal to orbit the Earth, in 1957? | Laika | Belka | Strelka | Zvezdochka
+pt: Que cadela foi o primeiro animal a orbitar a Terra, em 1957? | Laika | Belka | Strelka | Zvezdochka
+es: ¿Qué perra fue el primer animal en orbitar la Tierra, en 1957? | Laika | Belka | Strelka | Zvezdochka
+
+en: Which planet is famous for its wide, bright rings? | Saturn | Mars | Mercury | Venus
+pt: Que planeta é famoso pelos seus anéis largos e brilhantes? | Saturno | Marte | Mercúrio | Vénus
+es: ¿Qué planeta es famoso por sus anillos anchos y brillantes? | Saturno | Marte | Mercurio | Venus
+
+en: Which is the largest moon in the Solar System? | Ganymede | Titan | Callisto | Io
+pt: Qual é a maior lua do Sistema Solar? | Ganimedes | Titã | Calisto | Io
+es: ¿Cuál es la luna más grande del sistema solar? | Ganímedes | Titán | Calisto | Ío
+
+en: Who was the first woman to travel into space, in 1963? | Valentina Tereshkova | Sally Ride | Svetlana Savitskaya | Helen Sharman
+pt: Quem foi a primeira mulher a viajar até ao espaço, em 1963? | Valentina Tereshkova | Sally Ride | Svetlana Savitskaya | Helen Sharman
+es: ¿Quién fue la primera mujer en viajar al espacio, en 1963? | Valentina Tereshkova | Sally Ride | Svetlana Savitskaya | Helen Sharman
+
+en: Which famous space telescope, launched in 1990, is named after an American astronomer? | Hubble | Kepler | Spitzer | Herschel
+pt: Que famoso telescópio espacial, lançado em 1990, tem o nome de um astrónomo americano? | Hubble | Kepler | Spitzer | Herschel
+es: ¿Qué famoso telescopio espacial, lanzado en 1990, lleva el nombre de un astrónomo estadounidense? | Hubble | Kepler | Spitzer | Herschel
+
+en: Which is the largest moon of Saturn? | Titan | Europa | Enceladus | Phoebe
+pt: Qual é a maior lua de Saturno? | Titã | Europa | Encélado | Febe
+es: ¿Cuál es la luna más grande de Saturno? | Titán | Europa | Encélado | Febe
+
+en: Roughly how long does the Moon take to go once around the Earth? | About a month | About a week | About a year | About a day
+pt: Quanto tempo demora, mais ou menos, a Lua a dar uma volta à Terra? | Cerca de um mês | Cerca de uma semana | Cerca de um ano | Cerca de um dia
+es: ¿Cuánto tarda, más o menos, la Luna en dar una vuelta a la Tierra? | Cerca de un mes | Cerca de una semana | Cerca de un año | Cerca de un día
+
+en: On which Canary Island is the Gran Telescopio Canarias, one of the world's largest telescopes? | La Palma | Tenerife | Gran Canaria | Lanzarote
+pt: Em que ilha das Canárias fica o Gran Telescopio Canarias, um dos maiores telescópios do mundo? | La Palma | Tenerife | Gran Canária | Lanzarote
+es: ¿En qué isla canaria está el Gran Telescopio Canarias, uno de los mayores telescopios del mundo? | La Palma | Tenerife | Gran Canaria | Lanzarote
+
+en: What kind of object is the Sun? | A star | A planet | A comet | A nebula
+pt: Que tipo de astro é o Sol? | Uma estrela | Um planeta | Um cometa | Uma nebulosa
+es: ¿Qué tipo de astro es el Sol? | Una estrella | Un planeta | Un cometa | Una nebulosa
+
+en: Which comet returns close to the Sun roughly every 76 years? | Halley's Comet | Hale-Bopp | Hyakutake | Encke's Comet
+pt: Que cometa regressa para perto do Sol mais ou menos a cada 76 anos? | Cometa Halley | Hale-Bopp | Hyakutake | Cometa Encke
+es: ¿Qué cometa vuelve cerca del Sol más o menos cada 76 años? | Cometa Halley | Hale-Bopp | Hyakutake | Cometa Encke
+
+en: Which ESA spacecraft dropped the Philae lander onto a comet in 2014? | Rosetta | Giotto | Huygens | Gaia
+pt: Que sonda da ESA largou o módulo Philae sobre um cometa em 2014? | Rosetta | Giotto | Huygens | Gaia
+es: ¿Qué sonda de la ESA dejó caer el módulo Philae sobre un cometa en 2014? | Rosetta | Giotto | Huygens | Gaia
+
+en: In 2006, Pluto was reclassified as what? | A dwarf planet | An asteroid | A comet | A moon of Neptune
+pt: Em 2006, Plutão foi reclassificado como o quê? | Planeta anão | Asteroide | Cometa | Lua de Neptuno
+es: En 2006, ¿cómo se reclasificó Plutón? | Planeta enano | Asteroide | Cometa | Luna de Neptuno
+
+en: Which Spanish astronaut flew on the Space Shuttle in 1998 and later became a minister? | Pedro Duque | Pablo Álvarez | Sara García | Pedro Cavadas
+pt: Que astronauta espanhol voou no vaivém espacial em 1998 e mais tarde foi ministro? | Pedro Duque | Pablo Álvarez | Sara García | Pedro Cavadas
+es: ¿Qué astronauta español voló en el transbordador espacial en 1998 y luego fue ministro? | Pedro Duque | Pablo Álvarez | Sara García | Pedro Cavadas
+
+en: What happens in a solar eclipse? | The Moon hides the Sun | The Earth hides the Moon | The Sun hides the Moon | A comet hides the Sun
+pt: O que acontece num eclipse solar? | A Lua tapa o Sol | A Terra tapa a Lua | O Sol tapa a Lua | Um cometa tapa o Sol
+es: ¿Qué ocurre en un eclipse solar? | La Luna tapa el Sol | La Tierra tapa la Luna | El Sol tapa la Luna | Un cometa tapa el Sol
+
+en: Which Mars rover landed in 2021 carrying a small helicopter? | Perseverance | Curiosity | Opportunity | Spirit
+pt: Que rover marciano aterrou em 2021 a levar um pequeno helicóptero? | Perseverance | Curiosity | Opportunity | Spirit
+es: ¿Qué rover marciano aterrizó en 2021 llevando un pequeño helicóptero? | Perseverance | Curiosity | Opportunity | Spirit
+
+en: Which constellation has a "belt" of three bright stars in a row? | Orion | Ursa Major | Cassiopeia | Scorpius
+pt: Que constelação tem um "cinturão" de três estrelas brilhantes em linha? | Órion | Ursa Maior | Cassiopeia | Escorpião
+es: ¿Qué constelación tiene un "cinturón" de tres estrellas brillantes en línea? | Orión | Osa Mayor | Casiopea | Escorpio
+
+en: Roughly how old is the Solar System? | 4.6 billion years | 13.8 billion years | 460 million years | 46 billion years
+pt: Que idade tem, aproximadamente, o Sistema Solar? | 4,6 mil milhões de anos | 13,8 mil milhões de anos | 460 milhões de anos | 46 mil milhões de anos
+es: ¿Qué edad tiene, aproximadamente, el sistema solar? | 4600 millones de años | 13 800 millones de años | 460 millones de años | 46 000 millones de años
+
+en: What is a "shooting star", really? | A meteor | A comet | A falling star | A satellite
+pt: O que é, na realidade, uma "estrela cadente"? | Um meteoro | Um cometa | Uma estrela a cair | Um satélite
+es: ¿Qué es, en realidad, una "estrella fugaz"? | Un meteoro | Un cometa | Una estrella que cae | Un satélite
+
+en: Which space telescope, launched in 2021, observes mainly in infrared light? | James Webb | Hubble | Chandra | Kepler
+pt: Que telescópio espacial, lançado em 2021, observa sobretudo em luz infravermelha? | James Webb | Hubble | Chandra | Kepler
+es: ¿Qué telescopio espacial, lanzado en 2021, observa sobre todo en luz infrarroja? | James Webb | Hubble | Chandra | Kepler
+
+en: Which star stays almost still in the night sky and shows the way north? | Polaris | Sirius | Vega | Betelgeuse
+pt: Que estrela fica quase parada no céu noturno e indica o norte? | Estrela Polar | Sírius | Vega | Betelgeuse
+es: ¿Qué estrella queda casi quieta en el cielo nocturno e indica el norte? | Estrella Polar | Sirio | Vega | Betelgeuse
+
+en: What is the Sun's outer atmosphere, seen as a glow during a total eclipse? | Corona | Photosphere | Core | Ionosphere
+pt: Como se chama a atmosfera exterior do Sol, visível num eclipse total? | Coroa | Fotosfera | Núcleo | Ionosfera
+es: ¿Cómo se llama la atmósfera exterior del Sol, visible en un eclipse total? | Corona | Fotosfera | Núcleo | Ionosfera
+
+en: Which planet has the Great Red Spot, a giant storm? | Jupiter | Mars | Saturn | Neptune
+pt: Que planeta tem a Grande Mancha Vermelha, uma tempestade gigante? | Júpiter | Marte | Saturno | Neptuno
+es: ¿Qué planeta tiene la Gran Mancha Roja, una tormenta gigante? | Júpiter | Marte | Saturno | Neptuno
+
+en: What colour are the hottest stars? | Blue | Red | Yellow | Orange
+pt: De que cor são as estrelas mais quentes? | Azul | Vermelha | Amarela | Laranja
+es: ¿De qué color son las estrellas más calientes? | Azul | Roja | Amarilla | Naranja
+
+en: Which comet broke into pieces that crashed into Jupiter in 1994? | Shoemaker-Levy 9 | Halley | Hale-Bopp | Swift-Tuttle
+pt: Que cometa se partiu em pedaços que colidiram com Júpiter em 1994? | Shoemaker-Levy 9 | Halley | Hale-Bopp | Swift-Tuttle
+es: ¿Qué cometa se partió en pedazos que chocaron contra Júpiter en 1994? | Shoemaker-Levy 9 | Halley | Hale-Bopp | Swift-Tuttle
+
+en: Which mission first landed people on the Moon, in 1969? | Apollo 11 | Apollo 13 | Gemini 4 | Vostok 1
+pt: Que missão levou pela primeira vez pessoas à Lua, em 1969? | Apollo 11 | Apollo 13 | Gemini 4 | Vostok 1
+es: ¿Qué misión llevó por primera vez personas a la Luna, en 1969? | Apolo 11 | Apolo 13 | Gemini 4 | Vostok 1
+
+en: What is the name of the giant volcano on Mars? | Olympus Mons | Valles Marineris | Mauna Loa | Mount Sharp
+pt: Como se chama o vulcão gigante de Marte? | Olympus Mons | Valles Marineris | Mauna Loa | Monte Sharp
+es: ¿Cómo se llama el volcán gigante de Marte? | Olympus Mons | Valles Marineris | Mauna Loa | Monte Sharp
+
+en: Which planet is called the "Morning Star" when it shines at dawn? | Venus | Mars | Jupiter | Saturn
+pt: Que planeta é chamado "Estrela da Manhã" quando brilha ao amanhecer? | Vénus | Marte | Júpiter | Saturno
+es: ¿Qué planeta es llamado "lucero del alba" cuando brilla al amanecer? | Venus | Marte | Júpiter | Saturno
+
+en: What are the names of the two moons of Mars? | Phobos and Deimos | Io and Europa | Titan and Rhea | Castor and Pollux
+pt: Como se chamam as duas luas de Marte? | Fobos e Deimos | Io e Europa | Titã e Reia | Castor e Pólux
+es: ¿Cómo se llaman las dos lunas de Marte? | Fobos y Deimos | Ío y Europa | Titán y Rea | Cástor y Pólux
+
+en: Which planet was found in 1846 after mathematicians predicted where it would be? | Neptune | Uranus | Saturn | Mars
+pt: Que planeta foi encontrado em 1846 depois de matemáticos preverem onde estaria? | Neptuno | Úrano | Saturno | Marte
+es: ¿Qué planeta se encontró en 1846 después de que unos matemáticos predijeran dónde estaría? | Neptuno | Urano | Saturno | Marte
+
+en: Which astronomer argued, in a book of 1543, that the Earth goes around the Sun? | Nicolaus Copernicus | Ptolemy | Tycho Brahe | Galileo Galilei
+pt: Que astrónomo defendeu, num livro de 1543, que a Terra gira à volta do Sol? | Nicolau Copérnico | Ptolomeu | Tycho Brahe | Galileu Galilei
+es: ¿Qué astrónomo defendió, en un libro de 1543, que la Tierra gira alrededor del Sol? | Nicolás Copérnico | Ptolomeo | Tycho Brahe | Galileo Galilei
+
+en: In which phase of the Moon can we not see it at all from Earth? | New moon | Full moon | First quarter | Last quarter
+pt: Em que fase da Lua não a conseguimos ver da Terra? | Lua nova | Lua cheia | Quarto crescente | Quarto minguante
+es: ¿En qué fase de la Luna no podemos verla desde la Tierra? | Luna nueva | Luna llena | Cuarto creciente | Cuarto menguante
+
+en: Which is the brightest star in the night sky? | Sirius | Polaris | Betelgeuse | Rigel
+pt: Qual é a estrela mais brilhante do céu noturno? | Sírius | Estrela Polar | Betelgeuse | Rigel
+es: ¿Cuál es la estrella más brillante del cielo nocturno? | Sirio | Estrella Polar | Betelgeuse | Rigel
+
+en: What is the name for the stretching of light from distant galaxies that shows the universe is expanding? | Redshift | Blueshift | Parallax | Refraction
+pt: Como se chama o estiramento da luz de galáxias distantes que mostra que o universo se expande? | Desvio para o vermelho | Desvio para o azul | Paralaxe | Refração
+es: ¿Cómo se llama el estiramiento de la luz de galaxias lejanas que muestra que el universo se expande? | Corrimiento al rojo | Corrimiento al azul | Paralaje | Refracción
+
+en: Where is the main asteroid belt? | Between Mars and Jupiter | Between Earth and Mars | Between Jupiter and Saturn | Beyond Neptune
+pt: Onde fica a principal cintura de asteroides? | Entre Marte e Júpiter | Entre a Terra e Marte | Entre Júpiter e Saturno | Para lá de Neptuno
+es: ¿Dónde está el principal cinturón de asteroides? | Entre Marte y Júpiter | Entre la Tierra y Marte | Entre Júpiter y Saturno | Más allá de Neptuno
+
+en: Which is the nearest large spiral galaxy to the Milky Way? | Andromeda | Triangulum | Whirlpool | Sombrero
+pt: Qual é a grande galáxia espiral mais próxima da Via Láctea? | Andrómeda | Triângulo | Redemoinho | Sombrero
+es: ¿Cuál es la gran galaxia espiral más cercana a la Vía Láctea? | Andrómeda | Triángulo | Remolino | Sombrero
+
+en: Roughly how long does light from the Moon take to reach the Earth? | About 1 second | About 1 minute | About 8 minutes | About 1 hour
+pt: Quanto tempo demora, mais ou menos, a luz da Lua a chegar à Terra? | Cerca de 1 segundo | Cerca de 1 minuto | Cerca de 8 minutos | Cerca de 1 hora
+es: ¿Cuánto tarda, más o menos, la luz de la Luna en llegar a la Tierra? | Cerca de 1 segundo | Cerca de 1 minuto | Cerca de 8 minutos | Cerca de 1 hora
+
+en: What process makes the Sun shine? | Nuclear fusion | Nuclear fission | Combustion | Radioactive decay
+pt: Que processo faz o Sol brilhar? | Fusão nuclear | Fissão nuclear | Combustão | Decaimento radioativo
+es: ¿Qué proceso hace brillar al Sol? | Fusión nuclear | Fisión nuclear | Combustión | Desintegración radiactiva

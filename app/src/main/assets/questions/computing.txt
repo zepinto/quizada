@@ -1,0 +1,159 @@
+en: In the binary system, which two digits are used? | 0 and 1 | 1 and 2 | 0 and 9 | 1 and 10
+pt: Que dois algarismos se usam no sistema binário? | 0 e 1 | 1 e 2 | 0 e 9 | 1 e 10
+es: ¿Qué dos cifras se usan en el sistema binario? | 0 y 1 | 1 y 2 | 0 y 9 | 1 y 10
+
+en: Which operating system has a penguin called Tux as its mascot? | Linux | Windows | macOS | Android
+pt: Que sistema operativo tem como mascote um pinguim chamado Tux? | Linux | Windows | macOS | Android
+es: ¿Qué sistema operativo tiene como mascota a un pingüino llamado Tux? | Linux | Windows | macOS | Android
+
+en: In Windows, which keyboard shortcut pastes what you have copied? | Ctrl+V | Ctrl+C | Ctrl+X | Ctrl+P
+pt: No Windows, que atalho de teclado cola o que copiámos? | Ctrl+V | Ctrl+C | Ctrl+X | Ctrl+P
+es: En Windows, ¿qué atajo de teclado pega lo que hemos copiado? | Ctrl+V | Ctrl+C | Ctrl+X | Ctrl+P
+
+en: What does a "phishing" attack try to do? | Steal passwords or data | Speed up your computer | Block advertising | Back up your files
+pt: O que tenta fazer um ataque de "phishing"? | Roubar palavras-passe ou dados | Acelerar o computador | Bloquear a publicidade | Fazer cópias de segurança
+es: ¿Qué intenta hacer un ataque de "phishing"? | Robar contraseñas o datos | Acelerar el ordenador | Bloquear la publicidad | Hacer copias de seguridad
+
+en: Which mobile operating system is developed by Google? | Android | iOS | Symbian | BlackBerry OS
+pt: Que sistema operativo para telemóveis é desenvolvido pela Google? | Android | iOS | Symbian | BlackBerry OS
+es: ¿Qué sistema operativo para móviles desarrolla Google? | Android | iOS | Symbian | BlackBerry OS
+
+en: What do you call a malicious program that copies itself into other files to spread? | Virus | Driver | Codec | Pixel
+pt: Como se chama um programa malicioso que se copia para outros ficheiros para se espalhar? | Vírus | Driver | Codec | Píxel
+es: ¿Cómo se llama un programa malicioso que se copia en otros archivos para propagarse? | Virus | Driver | Códec | Píxel
+
+en: What happens to the data in RAM when you switch the computer off? | It is lost | It goes to the cloud | It is compressed | It stays there
+pt: O que acontece aos dados da memória RAM quando se desliga o computador? | Perdem-se | Vão para a nuvem | São comprimidos | Ficam lá guardados
+es: ¿Qué pasa con los datos de la memoria RAM al apagar el ordenador? | Se pierden | Se van a la nube | Se comprimen | Se quedan guardados
+
+en: Which of these file formats is used for photographs? | JPEG | MP3 | ZIP | TXT
+pt: Qual destes formatos de ficheiro se usa para fotografias? | JPEG | MP3 | ZIP | TXT
+es: ¿Cuál de estos formatos de archivo se usa para fotografías? | JPEG | MP3 | ZIP | TXT
+
+en: In 1997, which IBM computer beat world chess champion Garry Kasparov? | Deep Blue | Watson | Big Blue | HAL 9000
+pt: Em 1997, que computador da IBM venceu o campeão mundial de xadrez Garry Kasparov? | Deep Blue | Watson | Big Blue | HAL 9000
+es: En 1997, ¿qué ordenador de IBM venció al campeón mundial de ajedrez Garri Kaspárov? | Deep Blue | Watson | Big Blue | HAL 9000
+
+en: Which company created the chatbot ChatGPT? | OpenAI | Google | Meta | IBM
+pt: Que empresa criou o chatbot ChatGPT? | OpenAI | Google | Meta | IBM
+es: ¿Qué empresa creó el chatbot ChatGPT? | OpenAI | Google | Meta | IBM
+
+en: In Windows, where do deleted files usually go first? | Recycle Bin | Clipboard | Control Panel | Task Manager
+pt: No Windows, para onde vão primeiro, normalmente, os ficheiros apagados? | Reciclagem | Área de transferência | Painel de Controlo | Gestor de Tarefas
+es: En Windows, ¿adónde van primero, normalmente, los archivos borrados? | Papelera de reciclaje | Portapapeles | Panel de control | Administrador de tareas
+
+en: What is the smallest dot of colour that makes up an image on a screen? | Pixel | Bit | Byte | Chip
+pt: Como se chama o mais pequeno ponto de cor que forma uma imagem no ecrã? | Píxel | Bit | Byte | Chip
+es: ¿Cómo se llama el punto de color más pequeño que forma una imagen en la pantalla? | Píxel | Bit | Byte | Chip
+
+en: Roughly how many megabytes are there in a gigabyte? | 1000 | 10 | 100 | A million
+pt: Aproximadamente, quantos megabytes tem um gigabyte? | 1000 | 10 | 100 | Um milhão
+es: Aproximadamente, ¿cuántos megabytes tiene un gigabyte? | 1000 | 10 | 100 | Un millón
+
+en: In web addresses starting with "https", what does the final "s" stand for? | Secure | Server | Site | Speed
+pt: Nos endereços web que começam por "https", o que significa o "s" final? | Secure (seguro) | Server (servidor) | Site (sítio) | Speed (velocidade)
+es: En las direcciones web que empiezan por "https", ¿qué significa la "s" final? | Secure (seguro) | Server (servidor) | Site (sitio) | Speed (velocidad)
+
+en: The internet domain ".es" belongs to which country? | Spain | Estonia | El Salvador | Ethiopia
+pt: O domínio de internet ".es" pertence a que país? | Espanha | Estónia | El Salvador | Etiópia
+es: ¿A qué país pertenece el dominio de internet ".es"? | España | Estonia | El Salvador | Etiopía
+
+en: What was a GPU, or graphics card, originally made for? | Drawing images on screen | Storing files | Connecting to Wi-Fi | Cooling the processor
+pt: Para que foi criada, originalmente, uma GPU ou placa gráfica? | Gerar as imagens no ecrã | Guardar ficheiros | Ligar à rede Wi-Fi | Arrefecer o processador
+es: ¿Para qué se creó, originalmente, una GPU o tarjeta gráfica? | Generar las imágenes en pantalla | Guardar archivos | Conectarse al wifi | Refrigerar el procesador
+
+en: What does PDF stand for? | Portable Document Format | Printable Data File | Public Document Form | Personal Digital File
+pt: O que significa a sigla PDF? | Portable Document Format | Printable Data File | Public Document Form | Personal Digital File
+es: ¿Qué significa la sigla PDF? | Portable Document Format | Printable Data File | Public Document Form | Personal Digital File
+
+en: What is the small file a website stores in your browser to remember you called? | Cookie | Widget | Applet | Plug-in
+pt: Como se chama o pequeno ficheiro que um site guarda no browser para se lembrar de nós? | Cookie | Widget | Applet | Plug-in
+es: ¿Cómo se llama el pequeño archivo que una web guarda en el navegador para recordarnos? | Cookie | Widget | Applet | Plugin
+
+en: Which Finnish student created the Linux kernel in 1991? | Linus Torvalds | Richard Stallman | Dennis Ritchie | Ken Thompson
+pt: Que estudante finlandês criou o núcleo do Linux em 1991? | Linus Torvalds | Richard Stallman | Dennis Ritchie | Ken Thompson
+es: ¿Qué estudiante finlandés creó el núcleo de Linux en 1991? | Linus Torvalds | Richard Stallman | Dennis Ritchie | Ken Thompson
+
+en: In 1947, which insect was found stuck in the Harvard Mark II computer, a famous "bug"? | A moth | A cockroach | A fly | A beetle
+pt: Em 1947, que inseto foi encontrado preso no computador Harvard Mark II, um famoso "bug"? | Uma traça | Uma barata | Uma mosca | Um escaravelho
+es: En 1947, ¿qué insecto se encontró atrapado en el ordenador Harvard Mark II, un famoso "bug"? | Una polilla | Una cucaracha | Una mosca | Un escarabajo
+
+en: What was ENIAC, unveiled in the United States in 1946? | An electronic computer | A radar system | A space rocket | A nuclear reactor
+pt: O que era o ENIAC, apresentado nos Estados Unidos em 1946? | Um computador eletrónico | Um sistema de radar | Um foguetão espacial | Um reator nuclear
+es: ¿Qué era el ENIAC, presentado en Estados Unidos en 1946? | Un ordenador electrónico | Un sistema de radar | Un cohete espacial | Un reactor nuclear
+
+en: Moore's law says the number of transistors on a chip doubles roughly every how many years? | 2 | 10 | 20 | 50
+pt: A lei de Moore diz que o número de transístores num chip duplica mais ou menos a cada quantos anos? | 2 | 10 | 20 | 50
+es: Según la ley de Moore, ¿cada cuántos años, más o menos, se duplica el número de transistores de un chip? | 2 | 10 | 20 | 50
+
+en: What does DNS do on the internet? | Turns names into IP addresses | Encrypts emails | Blocks viruses | Speeds up downloads
+pt: O que faz o DNS na internet? | Converte nomes em endereços IP | Cifra os emails | Bloqueia vírus | Acelera os downloads
+es: ¿Qué hace el DNS en internet? | Pasa nombres a direcciones IP | Cifra los correos | Bloquea virus | Acelera las descargas
+
+en: In HTML, the language of web pages, what does the "M" stand for? | Markup | Machine | Media | Module
+pt: Em HTML, a linguagem das páginas web, o que significa o "M"? | Markup | Machine | Media | Module
+es: En HTML, el lenguaje de las páginas web, ¿qué significa la "M"? | Markup | Machine | Media | Module
+
+en: What does the Turing test try to find out? | If a machine can pass as human | How fast a computer is | If a code can be broken | If a program has bugs
+pt: O que tenta descobrir o teste de Turing? | Se uma máquina passa por humana | A velocidade de um computador | Se um código se pode decifrar | Se um programa tem erros
+es: ¿Qué intenta averiguar el test de Turing? | Si una máquina pasa por humana | La velocidad de un ordenador | Si un código se puede descifrar | Si un programa tiene errores
+
+en: How many different digits does the hexadecimal system use? | 16 | 6 | 8 | 12
+pt: Quantos algarismos diferentes usa o sistema hexadecimal? | 16 | 6 | 8 | 12
+es: ¿Cuántas cifras distintas usa el sistema hexadecimal? | 16 | 6 | 8 | 12
+
+en: The word "spam" for junk email comes from a sketch by which comedy group? | Monty Python | The Marx Brothers | The Three Stooges | Laurel and Hardy
+pt: A palavra "spam", para o correio eletrónico indesejado, vem de um sketch de que grupo cómico? | Monty Python | Irmãos Marx | Os Três Estarolas | O Bucha e o Estica
+es: La palabra "spam", para el correo basura, viene de un sketch de ¿qué grupo cómico? | Monty Python | Hermanos Marx | Los Tres Chiflados | El Gordo y el Flaco
+
+en: In Windows, what does the shortcut Alt+F4 do? | Closes the window | Opens Task Manager | Takes a screenshot | Locks the computer
+pt: No Windows, o que faz o atalho Alt+F4? | Fecha a janela | Abre o Gestor de Tarefas | Tira uma captura de ecrã | Bloqueia o computador
+es: En Windows, ¿qué hace el atajo Alt+F4? | Cierra la ventana | Abre el Administrador de tareas | Hace una captura de pantalla | Bloquea el ordenador
+
+en: What does ransomware do? | Locks your files for money | Shows unwanted adverts | Spies through your webcam | Slows down the internet
+pt: O que faz um ransomware? | Bloqueia ficheiros por dinheiro | Mostra anúncios indesejados | Espia pela câmara do computador | Torna a internet mais lenta
+es: ¿Qué hace un ransomware? | Bloquea archivos por dinero | Muestra anuncios no deseados | Espía por la cámara web | Hace internet más lenta
+
+en: What was the name of the network, launched in the USA in 1969, that led to the internet? | ARPANET | Minitel | Usenet | Ethernet
+pt: Como se chamava a rede, lançada nos EUA em 1969, que deu origem à internet? | ARPANET | Minitel | Usenet | Ethernet
+es: ¿Cómo se llamaba la red, lanzada en EE. UU. en 1969, que dio origen a internet? | ARPANET | Minitel | Usenet | Ethernet
+
+en: What does a CAPTCHA try to tell apart? | Humans and bots | Viruses and files | Adults and children | Photos and drawings
+pt: O que tenta distinguir um CAPTCHA? | Pessoas e robôs | Vírus e ficheiros | Adultos e crianças | Fotos e desenhos
+es: ¿Qué intenta distinguir un CAPTCHA? | Personas y robots | Virus y archivos | Adultos y niños | Fotos y dibujos
+
+en: Grace Hopper helped create which business programming language in 1959? | COBOL | Fortran | BASIC | Pascal
+pt: Grace Hopper ajudou a criar que linguagem de programação para empresas, em 1959? | COBOL | Fortran | BASIC | Pascal
+es: Grace Hopper ayudó a crear ¿qué lenguaje de programación para empresas, en 1959? | COBOL | Fortran | BASIC | Pascal
+
+en: Which programming language did Dennis Ritchie create at Bell Labs in the early 1970s? | C | Java | Ruby | Fortran
+pt: Que linguagem de programação criou Dennis Ritchie nos Bell Labs no início dos anos 70? | C | Java | Ruby | Fortran
+es: ¿Qué lenguaje de programación creó Dennis Ritchie en los Bell Labs a principios de los años 70? | C | Java | Ruby | Fortran
+
+en: Which operating system, born at Bell Labs in 1969, inspired Linux? | Unix | MS-DOS | CP/M | OS/2
+pt: Que sistema operativo, nascido nos Bell Labs em 1969, inspirou o Linux? | Unix | MS-DOS | CP/M | OS/2
+es: ¿Qué sistema operativo, nacido en los Bell Labs en 1969, inspiró Linux? | Unix | MS-DOS | CP/M | OS/2
+
+en: How many different values can a single byte hold? | 256 | 8 | 100 | 1024
+pt: Quantos valores diferentes pode guardar um único byte? | 256 | 8 | 100 | 1024
+es: ¿Cuántos valores distintos puede guardar un solo byte? | 256 | 8 | 100 | 1024
+
+en: What name is usually given to 127.0.0.1, the address a computer uses for itself? | localhost | homepage | gateway | root
+pt: Que nome se dá habitualmente a 127.0.0.1, o endereço que um computador usa para si próprio? | localhost | homepage | gateway | root
+es: ¿Qué nombre se da habitualmente a 127.0.0.1, la dirección que un ordenador usa para sí mismo? | localhost | homepage | gateway | root
+
+en: The word "algorithm" comes from the name of which Persian mathematician? | Al-Khwarizmi | Avicenna | Omar Khayyam | Al-Biruni
+pt: A palavra "algoritmo" vem do nome de que matemático persa? | Al-Khwarizmi | Avicena | Omar Khayyam | Al-Biruni
+es: La palabra "algoritmo" viene del nombre de ¿qué matemático persa? | Al-Juarismi | Avicena | Omar Jayam | Al-Biruni
+
+en: Which Spanish engineer built El Ajedrecista, a chess-playing machine, in 1912? | Leonardo Torres Quevedo | Isaac Peral | Juan de la Cierva | Narcís Monturiol
+pt: Que engenheiro espanhol construiu El Ajedrecista, uma máquina que jogava xadrez, em 1912? | Leonardo Torres Quevedo | Isaac Peral | Juan de la Cierva | Narcís Monturiol
+es: ¿Qué ingeniero español construyó El Ajedrecista, una máquina que jugaba al ajedrez, en 1912? | Leonardo Torres Quevedo | Isaac Peral | Juan de la Cierva | Narciso Monturiol
+
+en: Which programming language is named after a French mathematician of the 1600s? | Pascal | Ada | Haskell | Fortran
+pt: Que linguagem de programação tem o nome de um matemático francês do século XVII? | Pascal | Ada | Haskell | Fortran
+es: ¿Qué lenguaje de programación lleva el nombre de un matemático francés del siglo XVII? | Pascal | Ada | Haskell | Fortran
+
+en: Which mathematician described a "universal machine" in 1936, a model for every computer? | Alan Turing | John von Neumann | Kurt Gödel | Claude Shannon
+pt: Que matemático descreveu, em 1936, uma "máquina universal", modelo de todos os computadores? | Alan Turing | John von Neumann | Kurt Gödel | Claude Shannon
+es: ¿Qué matemático describió, en 1936, una "máquina universal", modelo de todos los ordenadores? | Alan Turing | John von Neumann | Kurt Gödel | Claude Shannon

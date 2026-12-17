@@ -39,8 +39,10 @@ class QuizTest {
     }
 
     @Test fun everyWrittenTopicHasQuestionsAndNoBrokenOnes() {
-        for (topic in Topic.entries) {
-            val file = topic.file ?: continue
+        val files = Topic.entries.filter { it.file != null }.flatMap { topic ->
+            if (topic.local) Lang.entries.map { topic to "${topic.file}-${it.code}" } else listOf(topic to topic.file!!)
+        }
+        for ((topic, file) in files) {
             val text = File(assets, "questions/$file.txt").readText()
             val blocks = text.trim().split(Regex("\n\\s*\n")).size
             val parsed = Bank.parseQuestions(topic, text)
@@ -144,5 +146,16 @@ class QuizTest {
         val again = Engine.again(q, 2)
         assertEquals(Phase.LOBBY, again.phase)
         assertEquals(listOf(0, 0), again.teams.map { it.score })
+    }
+
+    @Test fun traditionsAreAboutTheHostsCountry() {
+        fun read(lang: Lang) = Bank.parseQuestions(Topic.TRADITIONS, File(assets, "questions/traditions-${lang.code}.txt").readText())
+        val local = Lang.entries.associateWith { mapOf(Topic.TRADITIONS to read(it)) }
+        val src = QuestionSource(emptyMap(), emptyList(), emptyList(), rng = Random(5), local = local)
+        for (lang in Lang.entries) {
+            src.lang = lang
+            val keys = local.getValue(lang).getValue(Topic.TRADITIONS).map { it.key }.toSet()
+            repeat(10) { assertTrue(src.draw(Topic.TRADITIONS)!!.key in keys) }
+        }
     }
 }

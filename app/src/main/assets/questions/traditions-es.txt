@@ -1,0 +1,159 @@
+en: In Spain, how many grapes do people eat at midnight on New Year's Eve? | 12 | 7 | 10 | 24
+pt: Em Espanha, quantas uvas se comem à meia-noite na passagem de ano? | 12 | 7 | 10 | 24
+es: En España, ¿cuántas uvas se comen a medianoche en Nochevieja? | 12 | 7 | 10 | 24
+
+en: From the clock of which Madrid square are the New Year chimes broadcast on TV? | Puerta del Sol | Plaza Mayor | Plaza de España | Plaza de Cibeles
+pt: De que praça de Madrid são transmitidas na TV as badaladas do Ano Novo? | Puerta del Sol | Plaza Mayor | Plaza de España | Plaza de Cibeles
+es: ¿Desde el reloj de qué plaza de Madrid se retransmiten las campanadas de Año Nuevo? | Puerta del Sol | Plaza Mayor | Plaza de España | Plaza de Cibeles
+
+en: What do Spaniards call Christmas Eve? | Nochebuena | Nochevieja | Noche de Reyes | Noche de San Juan
+pt: Como chamam os espanhóis à véspera de Natal? | Nochebuena | Nochevieja | Noche de Reyes | Noche de San Juan
+es: ¿Cómo se llama en España la noche del 24 de diciembre? | Nochebuena | Nochevieja | Noche de Reyes | Noche de San Juan
+
+en: In Spain, which day is considered unlucky, instead of Friday the 13th? | Tuesday the 13th | Monday the 13th | Wednesday the 13th | Friday the 17th
+pt: Em Espanha, que dia dá azar, em vez da sexta-feira 13? | Terça-feira 13 | Segunda-feira 13 | Quarta-feira 13 | Sexta-feira 17
+es: En España, ¿qué día trae mala suerte, en lugar del viernes 13? | Martes 13 | Lunes 13 | Miércoles 13 | Viernes 17
+
+en: In which city is the San Fermín festival, with its running of the bulls? | Pamplona | Bilbao | Burgos | Logroño
+pt: Em que cidade se realizam as festas de San Fermín, com as largadas de touros? | Pamplona | Bilbau | Burgos | Logroño
+es: ¿En qué ciudad se celebran los Sanfermines, con sus encierros? | Pamplona | Bilbao | Burgos | Logroño
+
+en: What colours do people traditionally wear at San Fermín? | White and red | Black and yellow | Blue and white | Green and white
+pt: Que cores se vestem tradicionalmente nas festas de San Fermín? | Branco e vermelho | Preto e amarelo | Azul e branco | Verde e branco
+es: ¿De qué colores se viste tradicionalmente la gente en San Fermín? | Blanco y rojo | Negro y amarillo | Azul y blanco | Verde y blanco
+
+en: Las Fallas, with giant figures burned in the streets, is the great festival of which city? | Valencia | Alicante | Murcia | Zaragoza
+pt: As Fallas, com figuras gigantes queimadas na rua, são a grande festa de que cidade? | Valência | Alicante | Múrcia | Saragoça
+es: ¿De qué ciudad son la gran fiesta las Fallas, con figuras gigantes quemadas en la calle? | Valencia | Alicante | Murcia | Zaragoza
+
+en: What are the figures that make up a falla, burned at the end of the Fallas, called? | Ninots | Gegants | Pasos | Cabezudos
+pt: Como se chamam as figuras que formam uma falla, queimadas no fim das Fallas? | Ninots | Gegants | Pasos | Cabezudos
+es: ¿Cómo se llaman las figuras que forman una falla y que se queman al final de las Fallas? | Ninots | Gegants | Pasos | Cabezudos
+
+en: The Fallas end on 19 March with the burning of the fallas. Which saint's day is it? | Saint Joseph | Saint John | Saint James | Saint Anthony
+pt: As Fallas acabam a 19 de março com a queima das fallas. É o dia de que santo? | São José | São João | São Tiago | Santo António
+es: Las Fallas terminan el 19 de marzo con la cremà. ¿De qué santo es ese día? | San José | San Juan | Santiago | San Antonio
+
+en: The Feria de Abril, with its casetas and horses, is held in which city? | Seville | Málaga | Granada | Córdoba
+pt: A Feria de Abril, com as suas casetas e cavalos, realiza-se em que cidade? | Sevilha | Málaga | Granada | Córdova
+es: ¿En qué ciudad se celebra la Feria de Abril, con sus casetas y caballos? | Sevilla | Málaga | Granada | Córdoba
+
+en: Which folk dance, danced in pairs, fills the casetas of the Seville April Fair? | Sevillanas | Sardana | Muñeira | Chotis
+pt: Que dança popular, dançada aos pares, enche as casetas da Feria de Abril de Sevilha? | Sevilhanas | Sardana | Muñeira | Chotis
+es: ¿Qué baile popular, bailado en pareja, llena las casetas de la Feria de Abril? | Sevillanas | Sardana | Muñeira | Chotis
+
+en: Which mix of sherry and lemon soda is the typical drink of the Seville April Fair? | Rebujito | Calimocho | Tinto de verano | Agua de Valencia
+pt: Que mistura de vinho de Jerez com gasosa é a bebida típica da Feria de Abril de Sevilha? | Rebujito | Calimocho | Tinto de verano | Agua de Valencia
+es: ¿Qué mezcla de manzanilla y gaseosa es la bebida típica de la Feria de Abril de Sevilla? | Rebujito | Calimocho | Tinto de verano | Agua de Valencia
+
+en: On Sant Jordi's day, 23 April, what do people in Catalonia traditionally give each other? | A book and a rose | A cake and a candle | A fan and a scarf | A ring and a lily
+pt: No dia de Sant Jordi, 23 de abril, o que se oferece tradicionalmente na Catalunha? | Um livro e uma rosa | Um bolo e uma vela | Um leque e um lenço | Um anel e um lírio
+es: El día de Sant Jordi, 23 de abril, ¿qué se regala tradicionalmente en Cataluña? | Un libro y una rosa | Una tarta y una vela | Un abanico y un pañuelo | Un anillo y un lirio
+
+en: What do the Three Wise Men leave for children who have been naughty? | Coal | Onions | Socks | Stones
+pt: O que deixam os Reis Magos às crianças que se portaram mal? | Carvão | Cebolas | Meias | Pedras
+es: ¿Qué dejan los Reyes Magos a los niños que se han portado mal? | Carbón | Cebollas | Calcetines | Piedras
+
+en: What must the person who finds the bean in the roscón de Reyes do? | Pay for the roscón | Wear the crown | Make a wish | Sing a carol
+pt: O que tem de fazer quem encontra a fava no roscón de Reyes? | Pagar o roscón | Usar a coroa | Pedir um desejo | Cantar uma canção
+es: ¿Qué tiene que hacer quien encuentra el haba en el roscón de Reyes? | Pagar el roscón | Llevar la corona | Pedir un deseo | Cantar un villancico
+
+en: Which Spanish Christmas sweet, hard or soft, is a nougat of almonds and honey? | Turrón | Polvorón | Mazapán | Mantecado
+pt: Que doce de Natal espanhol, duro ou mole, é um nogado de amêndoa e mel? | Turrón | Polvorón | Mazapán | Mantecado
+es: ¿Qué dulce navideño, duro o blando, se hace con almendra y miel? | Turrón | Polvorón | Mazapán | Mantecado
+
+en: What is the popular name of the big prize of Spain's Christmas lottery? | El Gordo | El Grande | La Primitiva | El Bote
+pt: Qual é o nome popular do grande prémio da lotaria de Natal espanhola? | El Gordo | El Grande | La Primitiva | El Bote
+es: ¿Cómo se llama popularmente el primer premio de la Lotería de Navidad? | El Gordo | El Grande | La Primitiva | El Bote
+
+en: Who sings out the numbers and prizes in the draw of Spain's Christmas lottery? | Schoolchildren | Nuns | Soldiers | Opera singers
+pt: Quem canta os números e os prémios no sorteio da lotaria de Natal espanhola? | Crianças de um colégio | Freiras | Soldados | Cantores de ópera
+es: ¿Quién canta los números y los premios en el sorteo de la Lotería de Navidad? | Niños de un colegio | Monjas | Soldados | Cantantes de ópera
+
+en: On which date do Spaniards play pranks, as others do on April Fools' Day? | 28 December | 1 April | 1 November | 6 January
+pt: Em que data se pregam partidas em Espanha, como noutros países no 1 de abril? | 28 de dezembro | 1 de abril | 1 de novembro | 6 de janeiro
+es: ¿En qué fecha se gastan inocentadas en España? | 28 de diciembre | 1 de abril | 1 de noviembre | 6 de enero
+
+en: Which Catalan Christmas log is beaten with sticks so that it "poops" presents? | Caga tió | Caganer | Olentzero | Apalpador
+pt: Que tronco de Natal catalão leva pauladas para "fazer cocó" de presentes? | Caga tió | Caganer | Olentzero | Apalpador
+es: ¿Qué tronco navideño catalán recibe palos para que "cague" regalos? | Caga tió | Caganer | Olentzero | Apalpador
+
+en: Which charcoal burner brings Christmas presents to children in the Basque Country? | Olentzero | Trasgo | Busgosu | Nuberu
+pt: Que carvoeiro traz os presentes de Natal às crianças do País Basco? | Olentzero | Trasgo | Busgosu | Nuberu
+es: ¿Qué carbonero trae los regalos de Navidad a los niños del País Vasco? | Olentzero | Trasgo | Busgosu | Nuberu
+
+en: In Spanish Holy Week, what are the hooded penitents in the processions called? | Nazarenos | Costaleros | Monaguillos | Romeros
+pt: Na Semana Santa espanhola, como se chamam os penitentes encapuzados das procissões? | Nazarenos | Costaleros | Monaguillos | Romeros
+es: En la Semana Santa, ¿cómo se llaman los penitentes con capirote de las procesiones? | Nazarenos | Costaleros | Monaguillos | Romeros
+
+en: What is the song sung from a balcony to a passing Holy Week procession in Andalusia? | Saeta | Jota | Nana | Habanera
+pt: Que canto se entoa de uma varanda à passagem de uma procissão da Semana Santa na Andaluzia? | Saeta | Jota | Nana | Habanera
+es: ¿Qué cante se dedica desde un balcón al paso de una procesión de Semana Santa en Andalucía? | Saeta | Jota | Nana | Habanera
+
+en: Which sweet of bread soaked in milk and fried is typical of Holy Week in Spain? | Torrijas | Ensaimadas | Magdalenas | Churros
+pt: Que doce de pão embebido em leite e frito é típico da Semana Santa em Espanha? | Torrijas | Ensaimadas | Magdalenas | Churros
+es: ¿Qué dulce de pan empapado en leche y frito es típico de la Semana Santa? | Torrijas | Ensaimadas | Magdalenas | Churros
+
+en: What are the human towers built at festivals in Catalonia called? | Castells | Sardanas | Correfocs | Gegants
+pt: Como se chamam as torres humanas que se fazem nas festas da Catalunha? | Castells | Sardanas | Correfocs | Gegants
+es: ¿Cómo se llaman las torres humanas de las fiestas de Cataluña? | Castells | Sardanas | Correfocs | Gegants
+
+en: Which circle dance, with dancers holding hands, is the emblem of Catalonia? | Sardana | Jota | Fandango | Pasodoble
+pt: Que dança de roda, com os bailarinos de mãos dadas, é o símbolo da Catalunha? | Sardana | Jota | Fandango | Pasodoble
+es: ¿Qué baile en corro, con los bailarines cogidos de la mano, es símbolo de Cataluña? | Sardana | Jota | Fandango | Pasodoble
+
+en: Which folk dance of Galicia is played with bagpipes? | Muñeira | Sevillana | Sardana | Chotis
+pt: Que dança popular da Galiza é tocada com gaitas de foles? | Muñeira | Sevilhana | Sardana | Chotis
+es: ¿Qué baile popular de Galicia se toca con gaitas? | Muñeira | Sevillana | Sardana | Chotis
+
+en: Which dance, typical of Madrid, is said to be danced on a single brick? | Chotis | Bolero | Fandango | Seguidilla
+pt: Que dança, típica de Madrid, se diz que se dança em cima de um só tijolo? | Chotis | Bolero | Fandango | Seguidilha
+es: ¿Qué baile típico de Madrid se dice que se baila sobre un solo ladrillo? | Chotis | Bolero | Fandango | Seguidilla
+
+en: Flamenco was born in which Spanish region? | Andalusia | Catalonia | Galicia | Basque Country
+pt: O flamenco nasceu em que região de Espanha? | Andaluzia | Catalunha | Galiza | País Basco
+es: ¿En qué región de España nació el flamenco? | Andalucía | Cataluña | Galicia | País Vasco
+
+en: Which Galician drink is set on fire while a spell against witches is recited? | Queimada | Sangría | Calimocho | Sidra
+pt: Que bebida galega se incendeia enquanto se recita um esconjuro contra as bruxas? | Queimada | Sangria | Calimocho | Sidra
+es: ¿Qué bebida gallega se quema mientras se recita un conjuro contra las meigas? | Queimada | Sangría | Calimocho | Sidra
+
+en: Which shell do pilgrims on the Way of St James carry as their symbol? | Scallop | Oyster | Cockle | Conch
+pt: Que concha levam os peregrinos do Caminho de Santiago como símbolo? | Vieira | Ostra | Berbigão | Búzio
+es: ¿Qué concha llevan los peregrinos del Camino de Santiago como símbolo? | Vieira | Ostra | Berberecho | Caracola
+
+en: What is the botafumeiro of the cathedral of Santiago de Compostela? | A giant swinging censer | A huge bronze bell | A pipe organ | A silver altar
+pt: O que é o botafumeiro da catedral de Santiago de Compostela? | Um turíbulo gigante | Um grande sino de bronze | Um órgão de tubos | Um altar de prata
+es: ¿Qué es el botafumeiro de la catedral de Santiago de Compostela? | Un incensario gigante | Una gran campana | Un órgano de tubos | Un altar de plata
+
+en: In which town of La Rioja do people soak each other in the Batalla del Vino? | Haro | Jerez | Valdepeñas | Toro
+pt: Em que localidade de La Rioja as pessoas se encharcam na Batalla del Vino? | Haro | Jerez | Valdepeñas | Toro
+es: ¿En qué localidad de La Rioja se celebra la Batalla del Vino? | Haro | Jerez | Valdepeñas | Toro
+
+en: In Alcoy's famous festival, which two sides parade and fight in costume? | Moors and Christians | Romans and Greeks | Vikings and Celts | Pirates and Knights
+pt: Na famosa festa de Alcoy, que dois lados desfilam e combatem fantasiados? | Mouros e Cristãos | Romanos e Gregos | Vikings e Celtas | Piratas e Cavaleiros
+es: En la famosa fiesta de Alcoy, ¿qué dos bandos desfilan y combaten disfrazados? | Moros y Cristianos | Romanos y Griegos | Vikingos y Celtas | Piratas y Caballeros
+
+en: The Rocío pilgrimage goes to a shrine in which Andalusian province? | Huelva | Cádiz | Córdoba | Jaén
+pt: A romaria do Rocío vai a um santuário de que província andaluza? | Huelva | Cádis | Córdova | Jaén
+es: ¿En qué provincia andaluza está la ermita a la que va la romería del Rocío? | Huelva | Cádiz | Córdoba | Jaén
+
+en: In which city do thousands of people drum for 24 hours in the Tamborrada on 20 January? | San Sebastián | Bilbao | Pamplona | Vitoria
+pt: Em que cidade milhares de pessoas tocam tambor durante 24 horas na Tamborrada de 20 de janeiro? | San Sebastián | Bilbau | Pamplona | Vitória
+es: ¿En qué ciudad miles de personas tocan el tambor 24 horas en la Tamborrada del 20 de enero? | San Sebastián | Bilbao | Pamplona | Vitoria
+
+en: Which Andalusian city opens its flower-filled courtyards to visitors in a famous May festival? | Córdoba | Málaga | Almería | Jaén
+pt: Que cidade andaluza abre os seus pátios floridos aos visitantes numa famosa festa de maio? | Córdova | Málaga | Almería | Jaén
+es: ¿Qué ciudad andaluza abre sus patios llenos de flores en una famosa fiesta de mayo? | Córdoba | Málaga | Almería | Jaén
+
+en: Spanish festivals parade "gigantes" alongside which big-headed figures? | Cabezudos | Barrigudos | Narigudos | Orejudos
+pt: Nas festas espanholas desfilam os "gigantes" ao lado de que figuras de cabeça enorme? | Cabezudos | Barrigudos | Narigudos | Orejudos
+es: En las fiestas, ¿con qué figuras de cabeza enorme desfilan los gigantes? | Cabezudos | Barrigudos | Narigudos | Orejudos
+
+en: On which saint's night, 23 June, do Spaniards light bonfires on beaches and squares? | Saint John | Saint Peter | Saint Joseph | Saint James
+pt: Em que noite de santo, a 23 de junho, se acendem fogueiras nas praias e praças de Espanha? | São João | São Pedro | São José | São Tiago
+es: ¿En qué noche, la del 23 de junio, se encienden hogueras en playas y plazas de España? | San Juan | San Pedro | San José | Santiago
+
+en: What are the funny satirical singing groups of the Cádiz Carnival called? | Chirigotas | Tunas | Rondallas | Charangas
+pt: Como se chamam os grupos que cantam letras satíricas e cómicas no Carnaval de Cádis? | Chirigotas | Tunas | Rondallas | Charangas
+es: ¿Cómo se llaman las agrupaciones de letras cómicas y satíricas del Carnaval de Cádiz? | Chirigotas | Tunas | Rondallas | Charangas

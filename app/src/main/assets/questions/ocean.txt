@@ -1,0 +1,159 @@
+en: What mainly causes the tides? | The Moon's gravity | The wind | Undersea volcanoes | River water
+pt: O que causa principalmente as marés? | A gravidade da Lua | O vento | Vulcões submarinos | A água dos rios
+es: ¿Qué causa principalmente las mareas? | La gravedad de la Luna | El viento | Volcanes submarinos | El agua de los ríos
+
+en: Roughly what share of the Earth's surface is covered by the oceans? | About 70% | About 50% | About 90% | About 30%
+pt: Que parte da superfície da Terra está, aproximadamente, coberta pelos oceanos? | Cerca de 70% | Cerca de 50% | Cerca de 90% | Cerca de 30%
+es: ¿Qué parte de la superficie de la Tierra está, aproximadamente, cubierta por los océanos? | Cerca del 70 % | Cerca del 50 % | Cerca del 90 % | Cerca del 30 %
+
+en: Which French explorer co-invented the Aqua-Lung diving apparatus in 1943? | Jacques Cousteau | Auguste Piccard | Paul-Émile Victor | Éric Tabarly
+pt: Que explorador francês foi coinventor do escafandro autónomo Aqua-Lung, em 1943? | Jacques Cousteau | Auguste Piccard | Paul-Émile Victor | Éric Tabarly
+es: ¿Qué explorador francés coinventó la escafandra autónoma Aqua-Lung en 1943? | Jacques Cousteau | Auguste Piccard | Paul-Émile Victor | Éric Tabarly
+
+en: What was the name of Jacques Cousteau's famous research ship? | Calypso | Nautilus | Beagle | Endurance
+pt: Como se chamava o famoso navio de investigação de Jacques Cousteau? | Calypso | Nautilus | Beagle | Endurance
+es: ¿Cómo se llamaba el famoso barco de investigación de Jacques Cousteau? | Calypso | Nautilus | Beagle | Endurance
+
+en: Which warm current flows up the east coast of the United States and across the Atlantic? | Gulf Stream | Humboldt Current | Kuroshio Current | Labrador Current
+pt: Que corrente quente sobe a costa leste dos Estados Unidos e atravessa o Atlântico? | Corrente do Golfo | Corrente de Humboldt | Corrente de Kuroshio | Corrente do Labrador
+es: ¿Qué corriente cálida sube por la costa este de Estados Unidos y cruza el Atlántico? | Corriente del Golfo | Corriente de Humboldt | Corriente de Kuroshio | Corriente del Labrador
+
+en: What is a giant sea wave set off by an undersea earthquake called? | Tsunami | Typhoon | Monsoon | Maelstrom
+pt: Como se chama uma onda gigante provocada por um sismo submarino? | Tsunami | Tufão | Monção | Sorvedouro
+es: ¿Cómo se llama una ola gigante provocada por un terremoto submarino? | Tsunami | Tifón | Monzón | Remolino
+
+en: What does a sonar send out to find things underwater? | Sound pulses | Light beams | Radio waves | Magnetic fields
+pt: O que emite um sonar para detetar objetos debaixo de água? | Impulsos de som | Feixes de luz | Ondas rádio | Campos magnéticos
+es: ¿Qué emite un sonar para detectar objetos bajo el agua? | Pulsos de sonido | Haces de luz | Ondas de radio | Campos magnéticos
+
+en: What are corals? | Animals | Plants | Algae | Rocks
+pt: O que são os corais? | Animais | Plantas | Algas | Rochas
+es: ¿Qué son los corales? | Animales | Plantas | Algas | Rocas
+
+en: What is the highest point of a wave called? | Crest | Trough | Swell | Foam
+pt: Como se chama o ponto mais alto de uma onda? | Crista | Cava | Ondulação | Espuma
+es: ¿Cómo se llama el punto más alto de una ola? | Cresta | Valle | Oleaje | Espuma
+
+en: El Niño is an unusual warming of the surface waters of which ocean? | Pacific | Atlantic | Indian | Arctic
+pt: O El Niño é um aquecimento anormal das águas à superfície de que oceano? | Pacífico | Atlântico | Índico | Ártico
+es: El Niño es un calentamiento anómalo de las aguas superficiales ¿de qué océano? | Pacífico | Atlántico | Índico | Ártico
+
+en: Lisbon's Oceanário, one of the largest aquariums in Europe, was built for which event? | Expo 98 | Euro 2004 | Rock in Rio Lisboa | Web Summit
+pt: O Oceanário de Lisboa, um dos maiores aquários da Europa, foi construído para que evento? | Expo 98 | Euro 2004 | Rock in Rio Lisboa | Web Summit
+es: El Oceanário de Lisboa, uno de los mayores acuarios de Europa, ¿para qué evento se construyó? | Expo 98 | Euro 2004 | Rock in Rio Lisboa | Web Summit
+
+en: What tiny crustacean is the main food of the blue whale? | Krill | Sardines | Squid | Jellyfish
+pt: Que pequeno crustáceo é o principal alimento da baleia-azul? | Krill | Sardinhas | Lulas | Medusas
+es: ¿Qué pequeño crustáceo es el alimento principal de la ballena azul? | Kril | Sardinas | Calamares | Medusas
+
+en: What is the ability of many deep-sea animals to make their own light called? | Bioluminescence | Photosynthesis | Fluorescence | Incandescence
+pt: Como se chama a capacidade de muitos animais do mar profundo de produzir a sua própria luz? | Bioluminescência | Fotossíntese | Fluorescência | Incandescência
+es: ¿Cómo se llama la capacidad de muchos animales de las profundidades de producir su propia luz? | Bioluminiscencia | Fotosíntesis | Fluorescencia | Incandescencia
+
+en: Which is the smallest of the Earth's five oceans? | Arctic | Southern | Indian | Atlantic
+pt: Qual é o mais pequeno dos cinco oceanos da Terra? | Ártico | Antártico | Índico | Atlântico
+es: ¿Cuál es el más pequeño de los cinco océanos de la Tierra? | Ártico | Antártico | Índico | Atlántico
+
+en: In 2012, which film director made a solo dive to the deepest point of the ocean? | James Cameron | Steven Spielberg | Ridley Scott | Christopher Nolan
+pt: Em 2012, que realizador de cinema mergulhou sozinho até ao ponto mais fundo do oceano? | James Cameron | Steven Spielberg | Ridley Scott | Christopher Nolan
+es: En 2012, ¿qué director de cine descendió en solitario al punto más profundo del océano? | James Cameron | Steven Spielberg | Ridley Scott | Christopher Nolan
+
+en: Which compound makes up most of the salt dissolved in seawater? | Sodium chloride | Calcium carbonate | Potassium nitrate | Magnesium sulphate
+pt: Que composto forma a maior parte do sal dissolvido na água do mar? | Cloreto de sódio | Carbonato de cálcio | Nitrato de potássio | Sulfato de magnésio
+es: ¿Qué compuesto forma la mayor parte de la sal disuelta en el agua de mar? | Cloruro de sodio | Carbonato de calcio | Nitrato de potasio | Sulfato de magnesio
+
+en: On average, how much salt is dissolved in a litre of seawater? | About 35 g | About 3.5 g | About 350 g | About 0.5 g
+pt: Em média, quanto sal está dissolvido num litro de água do mar? | Cerca de 35 g | Cerca de 3,5 g | Cerca de 350 g | Cerca de 0,5 g
+es: De media, ¿cuánta sal hay disuelta en un litro de agua de mar? | Unos 35 g | Unos 3,5 g | Unos 350 g | Unos 0,5 g
+
+en: On the coast of Portugal, roughly how long is it from one high tide to the next? | About 12 hours | About 24 hours | About 6 hours | About 3 hours
+pt: Na costa portuguesa, quanto tempo passa, aproximadamente, entre duas marés-cheias? | Cerca de 12 horas | Cerca de 24 horas | Cerca de 6 horas | Cerca de 3 horas
+es: En la costa portuguesa, ¿cuánto tiempo pasa, aproximadamente, entre dos pleamares? | Unas 12 horas | Unas 24 horas | Unas 6 horas | Unas 3 horas
+
+en: Peruvian fishermen named El Niño after whom? | The Christ Child | A fisherman's son | A Spanish prince | An Inca god
+pt: Os pescadores peruanos deram ao El Niño o nome de quem? | O Menino Jesus | O filho de um pescador | Um príncipe espanhol | Um deus inca
+es: ¿En honor a quién pusieron los pescadores peruanos el nombre de El Niño? | El Niño Jesús | El hijo de un pescador | Un príncipe español | Un dios inca
+
+en: What are the tides with the biggest range, around full and new moon, called? | Spring tides | Neap tides | Ebb tides | Flood tides
+pt: Como se chamam as marés de maior amplitude, por volta da lua cheia e da lua nova? | Marés-vivas | Marés-mortas | Marés vazantes | Marés enchentes
+es: ¿Cómo se llaman las mareas de mayor amplitud, en torno a la luna llena y la luna nueva? | Mareas vivas | Mareas muertas | Mareas vaciantes | Mareas llenantes
+
+en: Which sea is the only one with no coastline, bounded only by ocean currents? | Sargasso Sea | Coral Sea | Weddell Sea | Ross Sea
+pt: Que mar é o único sem costa, delimitado apenas por correntes oceânicas? | Mar dos Sargaços | Mar de Coral | Mar de Weddell | Mar de Ross
+es: ¿Qué mar es el único sin costa, delimitado solo por corrientes oceánicas? | Mar de los Sargazos | Mar del Coral | Mar de Weddell | Mar de Ross
+
+en: Diving in the sea, the pressure rises by about one atmosphere every how many metres? | 10 m | 1 m | 100 m | 50 m
+pt: A mergulhar no mar, a pressão aumenta cerca de uma atmosfera a cada quantos metros? | 10 m | 1 m | 100 m | 50 m
+es: Al bucear en el mar, la presión aumenta cerca de una atmósfera ¿cada cuántos metros? | 10 m | 1 m | 100 m | 50 m
+
+en: What links an ROV, a remotely operated underwater vehicle, to its ship? | A cable | A radio link | A satellite link | A Wi-Fi network
+pt: O que liga um ROV, um veículo submarino operado remotamente, ao seu navio? | Um cabo | Uma ligação rádio | Uma ligação por satélite | Uma rede Wi-Fi
+es: ¿Qué une un ROV, un vehículo submarino operado a distancia, a su barco? | Un cable | Un enlace de radio | Un enlace por satélite | Una red wifi
+
+en: In the deep open ocean, a tsunami travels about as fast as what? | A jet airliner | A person walking | A bicycle | A sailing boat
+pt: Em pleno oceano, um tsunami desloca-se mais ou menos tão depressa como o quê? | Um avião a jato | Uma pessoa a pé | Uma bicicleta | Um veleiro
+es: En mar abierto, un tsunami viaja más o menos tan rápido ¿como qué? | Un avión a reacción | Una persona andando | Una bicicleta | Un velero
+
+en: Which feature of the seabed helps make the giant waves of Nazaré? | A submarine canyon | A coral reef | A sunken volcano | A shipwreck
+pt: Que acidente do fundo do mar ajuda a formar as ondas gigantes da Nazaré? | Um canhão submarino | Um recife de coral | Um vulcão submerso | Um navio afundado
+es: ¿Qué accidente del fondo marino ayuda a formar las olas gigantes de Nazaré? | Un cañón submarino | Un arrecife de coral | Un volcán sumergido | Un pecio
+
+en: In underwater robotics, what does AUV stand for? | Autonomous Underwater Vehicle | Automatic Undersea Vessel | Advanced Underwater Viewer | Aquatic Utility Vehicle
+pt: Em robótica submarina, o que significa a sigla inglesa AUV? | Autonomous Underwater Vehicle | Automatic Undersea Vessel | Advanced Underwater Viewer | Aquatic Utility Vehicle
+es: En robótica submarina, ¿qué significan las siglas inglesas AUV? | Autonomous Underwater Vehicle | Automatic Undersea Vessel | Advanced Underwater Viewer | Aquatic Utility Vehicle
+
+en: Why can't an underwater robot use GPS while submerged? | Water blocks radio waves | Satellites don't cover the sea | GPS fails when moving | The antenna would rust
+pt: Porque é que um robô submarino não pode usar o GPS quando está submerso? | A água bloqueia as ondas rádio | Os satélites não cobrem o mar | O GPS falha em movimento | A antena enferrujaria
+es: ¿Por qué un robot submarino no puede usar el GPS cuando está sumergido? | El agua bloquea la radio | Los satélites no cubren el mar | El GPS falla en movimiento | La antena se oxidaría
+
+en: Which sonar paints picture-like images of the seabed on both sides of its track? | Side-scan sonar | Echo sounder | Doppler radar | Lidar
+pt: Que sonar desenha imagens quase fotográficas do fundo do mar dos dois lados da sua rota? | Sonar de varrimento lateral | Ecossonda | Radar Doppler | Lidar
+es: ¿Qué sonar dibuja imágenes casi fotográficas del fondo marino a ambos lados de su ruta? | Sonar de barrido lateral | Ecosonda | Radar Doppler | Lidar
+
+en: Which Portuguese king was a pioneering oceanographer, studying the sea aboard his yachts? | Carlos I | Manuel II | Luís I | Pedro V
+pt: Que rei português foi um pioneiro da oceanografia, estudando o mar a bordo dos seus iates? | D. Carlos I | D. Manuel II | D. Luís I | D. Pedro V
+es: ¿Qué rey portugués fue un pionero de la oceanografía, estudiando el mar a bordo de sus yates? | Carlos I | Manuel II | Luis I | Pedro V
+
+en: Prince Albert I, who founded a famous Oceanographic Museum, ruled which country? | Monaco | Belgium | Denmark | Liechtenstein
+pt: O príncipe Alberto I, fundador de um famoso Museu Oceanográfico, governou que país? | Mónaco | Bélgica | Dinamarca | Listenstaine
+es: El príncipe Alberto I, fundador de un famoso Museo Oceanográfico, ¿qué país gobernó? | Mónaco | Bélgica | Dinamarca | Liechtenstein
+
+en: The Challenger expedition (1872–1876), the birth of modern oceanography, sailed for which country? | United Kingdom | France | United States | Germany
+pt: A expedição Challenger (1872–1876), berço da oceanografia moderna, navegou por que país? | Reino Unido | França | Estados Unidos | Alemanha
+es: La expedición Challenger (1872–1876), cuna de la oceanografía moderna, ¿por qué país navegó? | Reino Unido | Francia | Estados Unidos | Alemania
+
+en: In 1960, which bathyscaphe first took two men to the bottom of the Mariana Trench? | Trieste | Alvin | Nautile | Mir
+pt: Em 1960, que batiscafo levou pela primeira vez dois homens ao fundo da Fossa das Marianas? | Trieste | Alvin | Nautile | Mir
+es: En 1960, ¿qué batiscafo llevó por primera vez a dos hombres al fondo de la fosa de las Marianas? | Trieste | Alvin | Nautile | Mir
+
+en: Which bay, off northern Spain and western France, is famous for its rough seas? | Bay of Biscay | Gulf of Cádiz | Gulf of Lion | Gulf of Genoa
+pt: Que golfo, entre o norte de Espanha e o oeste de França, é famoso pelo mar agitado? | Golfo da Biscaia | Golfo de Cádis | Golfo de Leão | Golfo de Génova
+es: ¿Qué golfo, entre el norte de España y el oeste de Francia, es famoso por su mar bravo? | Golfo de Vizcaya | Golfo de Cádiz | Golfo de León | Golfo de Génova
+
+en: On an oceanographic CTD probe, what does the "C" stand for? | Conductivity | Current | Carbon | Chlorophyll
+pt: Numa sonda oceanográfica CTD, o que significa o "C"? | Condutividade | Corrente | Carbono | Clorofila
+es: En una sonda oceanográfica CTD, ¿qué significa la "C"? | Conductividad | Corriente | Carbono | Clorofila
+
+en: Life around deep-sea hydrothermal vents relies on which process instead of photosynthesis? | Chemosynthesis | Fermentation | Bioluminescence | Photolysis
+pt: A vida junto às fontes hidrotermais do mar profundo depende de que processo, em vez da fotossíntese? | Quimiossíntese | Fermentação | Bioluminescência | Fotólise
+es: ¿De qué proceso depende la vida junto a las fuentes hidrotermales profundas, en vez de la fotosíntesis? | Quimiosíntesis | Fermentación | Bioluminiscencia | Fotólisis
+
+en: How does an underwater glider move forward without a propeller? | By changing its buoyancy | By flapping its fins | With water jets | Towed by a boat
+pt: Como avança um planador submarino (glider) sem hélice? | Variando a flutuabilidade | Batendo as barbatanas | Com jatos de água | Rebocado por um barco
+es: ¿Cómo avanza un planeador submarino (glider) sin hélice? | Cambiando su flotabilidad | Moviendo las aletas | Con chorros de agua | Remolcado por un barco
+
+en: Which AUV instrument measures its speed over the seabed using the Doppler effect? | DVL | USBL | Altimeter | Magnetometer
+pt: Que instrumento de um AUV mede a sua velocidade em relação ao fundo com o efeito Doppler? | DVL | USBL | Altímetro | Magnetómetro
+es: ¿Qué instrumento de un AUV mide su velocidad respecto al fondo con el efecto Doppler? | DVL | USBL | Altímetro | Magnetómetro
+
+en: Roughly how fast does sound travel in seawater? | 1,500 m/s | 340 m/s | 150 m/s | 15,000 m/s
+pt: A que velocidade, aproximadamente, se propaga o som na água do mar? | 1500 m/s | 340 m/s | 150 m/s | 15 000 m/s
+es: ¿A qué velocidad, aproximadamente, se propaga el sonido en el agua de mar? | 1500 m/s | 340 m/s | 150 m/s | 15 000 m/s
+
+en: Which Catalan inventor launched the Ictíneo, a pioneering submarine, in 1859? | Narciso Monturiol | Isaac Peral | Juan de la Cierva | Leonardo Torres Quevedo
+pt: Que inventor catalão lançou à água o Ictíneo, um submarino pioneiro, em 1859? | Narciso Monturiol | Isaac Peral | Juan de la Cierva | Leonardo Torres Quevedo
+es: ¿Qué inventor catalán botó el Ictíneo, un submarino pionero, en 1859? | Narciso Monturiol | Isaac Peral | Juan de la Cierva | Leonardo Torres Quevedo
+
+en: What do oceanographers call the constant shower of organic particles sinking to the deep? | Marine snow | Sea dust | Deep rain | Ocean ash
+pt: Como chamam os oceanógrafos à chuva constante de partículas orgânicas que descem para o fundo? | Neve marinha | Poeira marinha | Chuva profunda | Cinza oceânica
+es: ¿Cómo llaman los oceanógrafos a la lluvia constante de partículas orgánicas que bajan al fondo? | Nieve marina | Polvo marino | Lluvia profunda | Ceniza oceánica

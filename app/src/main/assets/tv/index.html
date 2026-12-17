@@ -148,12 +148,12 @@
 var AVATARS = ['#FF5C8A', '#5CE1E6', '#FFD166', '#6EE7B7', '#B69CFF', '#FF8A5C'];
 var OPTION_COLOURS = ['#FF5C8A', '#5CE1E6', '#FFD166', '#6EE7B7'];
 var LETTERS = ['A', 'B', 'C', 'D'];
-var EMOJI = { music: '🎵', film: '🎬', history: '🏛️', science: '🔬', geo: '🌍', flags: '🚩', sport: '⚽', nature: '🐾', food: '🍕', emoji: '🤔', art: '🎨', tech: '💻', portugal: '🇵🇹', general: '🧠', maths: '🧮' };
+var EMOJI = { music: '🎵', film: '🎬', history: '🏛️', science: '🔬', geo: '🌍', flags: '🚩', sport: '⚽', nature: '🐾', food: '🍕', emoji: '🤔', art: '🎨', tech: '💻', portugal: '🇵🇹', brazil: '🇧🇷', astronomy: '🔭', ocean: '🌊', weather: '⛅', geology: '🌋', computing: '🖥️', mechanics: '⚙️', electronics: '🔌', traditions: '🎉', general: '🧠', maths: '🧮' };
 var HIDDEN = 9;
 
 var T = {
   en: {
-    topics: { music: 'Name that tune', film: 'Films & TV', history: 'History', science: 'Science', geo: 'Geography', flags: 'Flags & capitals', sport: 'Sports', nature: 'Animals & nature', food: 'Food & drink', emoji: 'Emoji films', art: 'Art & books', tech: 'Tech & games', portugal: 'Portugal', general: 'General knowledge', maths: 'Mental maths' },
+    topics: { music: 'Name that tune', film: 'Films & TV', history: 'History', science: 'Science', geo: 'Geography', flags: 'Flags & capitals', sport: 'Sports', nature: 'Animals & nature', food: 'Food & drink', emoji: 'Emoji films', art: 'Art & books', tech: 'Tech & games', portugal: 'Portugal', brazil: 'Brazil', astronomy: 'Astronomy', ocean: 'Oceanography', weather: 'Weather', geology: 'Geology', computing: 'Computing', mechanics: 'Mechanics', electronics: 'Electronics', traditions: 'Traditions', general: 'General knowledge', maths: 'Mental maths' },
     tagline: 'Every team a phone. Everybody at once.',
     how: 'On one phone per team, open <b>Quizada</b>, give the team a name and tap <b>Join a quiz</b>.',
     teams: function (n) { return 'Teams (' + n + ')'; }, waitingTeams: 'Waiting for the teams to connect…',
@@ -168,7 +168,7 @@ var T = {
     sound: '🔊  Start with sound', quiet: 'Without sound',
   },
   pt: {
-    topics: { music: 'Que música é esta?', film: 'Cinema e TV', history: 'História', science: 'Ciência', geo: 'Geografia', flags: 'Bandeiras e capitais', sport: 'Desporto', nature: 'Animais e natureza', food: 'Comida e bebida', emoji: 'Filmes em emojis', art: 'Arte e livros', tech: 'Tecnologia e jogos', portugal: 'Portugal', general: 'Cultura geral', maths: 'Contas de cabeça' },
+    topics: { music: 'Que música é esta?', film: 'Cinema e TV', history: 'História', science: 'Ciência', geo: 'Geografia', flags: 'Bandeiras e capitais', sport: 'Desporto', nature: 'Animais e natureza', food: 'Comida e bebida', emoji: 'Filmes em emojis', art: 'Arte e livros', tech: 'Tecnologia e jogos', portugal: 'Portugal', brazil: 'Brasil', astronomy: 'Astronomia', ocean: 'Oceanografia', weather: 'Meteorologia', geology: 'Geologia', computing: 'Informática', mechanics: 'Mecânica', electronics: 'Eletrónica', traditions: 'Tradições', general: 'Cultura geral', maths: 'Contas de cabeça' },
     tagline: 'Cada equipa um telemóvel. Todos ao mesmo tempo.',
     how: 'Num telemóvel por equipa, abram a <b>Quizada</b>, deem um nome à equipa e toquem em <b>Entrar num quiz</b>.',
     teams: function (n) { return 'Equipas (' + n + ')'; }, waitingTeams: 'À espera que as equipas se liguem…',
@@ -183,7 +183,7 @@ var T = {
     sound: '🔊  Começar com som', quiet: 'Sem som',
   },
   es: {
-    topics: { music: '¿Qué canción es?', film: 'Cine y TV', history: 'Historia', science: 'Ciencia', geo: 'Geografía', flags: 'Banderas y capitales', sport: 'Deportes', nature: 'Animales y naturaleza', food: 'Comida y bebida', emoji: 'Películas en emojis', art: 'Arte y libros', tech: 'Tecnología y juegos', portugal: 'Portugal', general: 'Cultura general', maths: 'Cálculo mental' },
+    topics: { music: '¿Qué canción es?', film: 'Cine y TV', history: 'Historia', science: 'Ciencia', geo: 'Geografía', flags: 'Banderas y capitales', sport: 'Deportes', nature: 'Animales y naturaleza', food: 'Comida y bebida', emoji: 'Películas en emojis', art: 'Arte y libros', tech: 'Tecnología y juegos', portugal: 'Portugal', brazil: 'Brasil', astronomy: 'Astronomía', ocean: 'Oceanografía', weather: 'Meteorología', geology: 'Geología', computing: 'Informática', mechanics: 'Mecánica', electronics: 'Electrónica', traditions: 'Tradiciones', general: 'Cultura general', maths: 'Cálculo mental' },
     tagline: 'Cada equipo un teléfono. Todos a la vez.',
     how: 'En un teléfono por equipo, abrid <b>Quizada</b>, poned nombre al equipo y tocad <b>Unirse a un quiz</b>.',
     teams: function (n) { return 'Equipos (' + n + ')'; }, waitingTeams: 'Esperando a que se conecten los equipos…',
@@ -199,8 +199,16 @@ var T = {
   },
 };
 
+// the address may give a language; once connected, the page follows the language of the phone that serves it
 var lang = TV.lang(['en', 'pt', 'es'], 'en');
 var L = T[lang];
+function setLang(code) {
+  lang = code;
+  L = T[lang];
+  document.documentElement.lang = lang;
+  TV.lostText = L.lost;
+  $('waiting').querySelector('p').textContent = L.waiting;
+}
 var $ = function (id) { return document.getElementById(id); };
 TV.stage($('stage'));
 TV.backdrop({
@@ -471,6 +479,8 @@ TV.connect(function (message, receivedAt) {
   if (message.t !== 'view') return;
   var q = message.quiz, left = message.left || 0;
   var was = prev ? prev.phase : null;
+  var relang = !!(message.lang && T[message.lang] && message.lang !== lang);
+  if (relang) setLang(message.lang);
   if (prev && prev.id !== q.id) known = {};
   switch (q.phase) {
     case 'LOBBY':
@@ -480,8 +490,8 @@ TV.connect(function (message, receivedAt) {
     case 'QUESTION':
       open = true;
       if (!q.asked) break;
-      if (was !== 'QUESTION' || q.asked.seq !== shownSeq) {
-        TV.play(was === 'LOBBY' ? 'go' : 'flip');
+      if (was !== 'QUESTION' || q.asked.seq !== shownSeq || relang) {
+        if (!relang) TV.play(was === 'LOBBY' ? 'go' : 'flip');
         ask(q, receivedAt, left);
       } else if (Math.abs(receivedAt + left - deadline) > 1500) {
         deadline = receivedAt + left;
@@ -494,7 +504,7 @@ TV.connect(function (message, receivedAt) {
     case 'REVEAL':
       open = false;
       if (!q.asked) break;
-      if (q.asked.seq !== shownSeq || !$('question').classList.contains('on')) ask(q, receivedAt, 0);
+      if (q.asked.seq !== shownSeq || relang || !$('question').classList.contains('on')) ask(q, receivedAt, 0);
       if (was === 'QUESTION') TV.play(q.teams.some(function (t) { return t.pick === q.correct; }) ? 'correct' : 'timeup');
       reveal(q);
       break;

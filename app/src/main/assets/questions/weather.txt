@@ -1,0 +1,159 @@
+en: What does an anemometer measure? | Wind speed | Air pressure | Humidity | Rainfall
+pt: O que mede um anemómetro? | Velocidade do vento | Pressão do ar | Humidade | Precipitação
+es: ¿Qué mide un anemómetro? | Velocidad del viento | Presión del aire | Humedad | Precipitación
+
+en: How many colours are traditionally counted in a rainbow? | 7 | 5 | 6 | 9
+pt: Quantas cores se contam tradicionalmente num arco-íris? | 7 | 5 | 6 | 9
+es: ¿Cuántos colores se cuentan tradicionalmente en un arcoíris? | 7 | 5 | 6 | 9
+
+en: What is the calm area at the centre of a hurricane called? | The eye | The heart | The core | The navel
+pt: Como se chama a zona calma no centro de um furacão? | O olho | O coração | O núcleo | O umbigo
+es: ¿Cómo se llama la zona en calma en el centro de un huracán? | El ojo | El corazón | El núcleo | El ombligo
+
+en: How many points or sides does a typical snowflake have? | 6 | 4 | 5 | 8
+pt: Quantas pontas ou lados tem um floco de neve típico? | 6 | 4 | 5 | 8
+es: ¿Cuántas puntas o lados tiene un copo de nieve típico? | 6 | 4 | 5 | 8
+
+en: What do we call the ice crystals that form on grass on cold, clear nights? | Frost | Hail | Sleet | Snow
+pt: Como se chamam os cristais de gelo que se formam na relva em noites frias e limpas? | Geada | Granizo | Água-neve | Neve
+es: ¿Cómo se llaman los cristales de hielo que se forman en la hierba en noches frías y despejadas? | Escarcha | Granizo | Aguanieve | Nieve
+
+en: In weather forecasts, an anticyclone is an area of what? | High pressure | Low pressure | Strong winds | Heavy rain
+pt: Na meteorologia, um anticiclone é uma zona de quê? | Altas pressões | Baixas pressões | Ventos fortes | Chuva intensa
+es: En meteorología, ¿qué caracteriza a un anticiclón? | Altas presiones | Bajas presiones | Vientos fuertes | Lluvias intensas
+
+en: Which American famously flew a kite in a thunderstorm to show that lightning is electricity? | Benjamin Franklin | Thomas Edison | Nikola Tesla | Alexander Graham Bell
+pt: Que americano ficou famoso por lançar um papagaio numa trovoada para provar que o raio é eletricidade? | Benjamin Franklin | Thomas Edison | Nikola Tesla | Alexander Graham Bell
+es: ¿Qué estadounidense es famoso por volar una cometa en una tormenta para probar que el rayo es electricidad? | Benjamin Franklin | Thomas Edison | Nikola Tesla | Alexander Graham Bell
+
+en: What is the seasonal wind that brings heavy summer rains to India? | Monsoon | Mistral | Sirocco | Chinook
+pt: Como se chama o vento sazonal que traz chuvas fortes à Índia no verão? | Monção | Mistral | Siroco | Chinook
+es: ¿Cómo se llama el viento estacional que trae lluvias intensas a la India en verano? | Monzón | Mistral | Siroco | Chinook
+
+en: Which hurricane flooded the city of New Orleans in 2005? | Katrina | Sandy | Andrew | Harvey
+pt: Que furacão inundou a cidade de Nova Orleães em 2005? | Katrina | Sandy | Andrew | Harvey
+es: ¿Qué huracán inundó la ciudad de Nueva Orleans en 2005? | Katrina | Sandy | Andrew | Harvey
+
+en: What are summers like in a Mediterranean climate? | Hot and dry | Cool and wet | Hot and rainy | Mild and foggy
+pt: Como são os verões num clima mediterrânico? | Quentes e secos | Frescos e húmidos | Quentes e chuvosos | Amenos e com nevoeiro
+es: ¿Cómo son los veranos en un clima mediterráneo? | Calurosos y secos | Frescos y húmedos | Calurosos y lluviosos | Suaves y con niebla
+
+en: What does a weather vane show? | Wind direction | Wind speed | Air pressure | Temperature
+pt: O que indica um cata-vento? | Direção do vento | Velocidade do vento | Pressão do ar | Temperatura
+es: ¿Qué indica una veleta? | Dirección del viento | Velocidad del viento | Presión del aire | Temperatura
+
+en: A spell of warm, sunny days around 11 November is called the "summer" of which saint? | Saint Martin | Saint John | Saint Anthony | Saint Peter
+pt: Os dias quentes e soalheiros por volta de 11 de novembro são o "verão" de que santo? | São Martinho | São João | Santo António | São Pedro
+es: ¿De qué santo es el "veranillo" de días cálidos y soleados en torno al 11 de noviembre? | San Martín | San Juan | San Antonio | San Pedro
+
+en: Can lightning strike the same place twice? | Yes, often | No, never | Only at sea | Only in summer
+pt: Um raio pode cair duas vezes no mesmo sítio? | Sim, muitas vezes | Não, nunca | Só no mar | Só no verão
+es: ¿Puede caer un rayo dos veces en el mismo sitio? | Sí, a menudo | No, nunca | Solo en el mar | Solo en verano
+
+en: IPMA in Portugal and AEMET in Spain are best known for what? | Weather forecasts | Road safety | Tax collection | Water supply
+pt: O IPMA em Portugal e a AEMET em Espanha são conhecidos por quê? | Previsão do tempo | Segurança rodoviária | Cobrança de impostos | Abastecimento de água
+es: ¿Por qué son conocidos el IPMA en Portugal y la AEMET en España? | Previsión del tiempo | Seguridad vial | Recaudación de impuestos | Abastecimiento de agua
+
+en: Which puffy, cotton-wool clouds are typical of fine weather? | Cumulus | Nimbostratus | Cirrostratus | Stratus
+pt: Que nuvens fofas, como algodão, são típicas do bom tempo? | Cúmulos | Nimbostratos | Cirrostratos | Estratos
+es: ¿Qué nubes esponjosas, como de algodón, son típicas del buen tiempo? | Cúmulos | Nimbostratos | Cirrostratos | Estratos
+
+en: In a rain gauge, 1 mm of rain is the same as how much water per square metre? | 1 litre | 10 litres | 100 millilitres | 10 millilitres
+pt: Num pluviómetro, 1 mm de chuva equivale a quanta água por metro quadrado? | 1 litro | 10 litros | 100 mililitros | 10 mililitros
+es: En un pluviómetro, ¿a cuánta agua por metro cuadrado equivale 1 mm de lluvia? | 1 litro | 10 litros | 100 mililitros | 10 mililitros
+
+en: What is a hurricane called when it forms in the northwest Pacific, near Japan? | Typhoon | Monsoon | Tornado | Blizzard
+pt: Como se chama um furacão que se forma no noroeste do Pacífico, perto do Japão? | Tufão | Monção | Tornado | Nevão
+es: ¿Cómo se llama un huracán que se forma en el noroeste del Pacífico, cerca de Japón? | Tifón | Monzón | Tornado | Ventisca
+
+en: You hear thunder 3 seconds after the flash. Roughly how far away is the lightning? | 1 km | 3 km | 300 m | 10 km
+pt: Ouve-se o trovão 3 segundos depois do relâmpago. A que distância, mais ou menos, caiu o raio? | 1 km | 3 km | 300 m | 10 km
+es: Se oye el trueno 3 segundos después del relámpago. ¿A qué distancia, más o menos, cayó el rayo? | 1 km | 3 km | 300 m | 10 km
+
+en: Which number on the Beaufort scale means hurricane-force wind? | 12 | 10 | 15 | 20
+pt: Que número da escala de Beaufort corresponde a vento com força de furacão? | 12 | 10 | 15 | 20
+es: ¿Qué número de la escala de Beaufort corresponde a viento con fuerza de huracán? | 12 | 10 | 15 | 20
+
+en: Which pressure system usually keeps Portuguese summers dry and sunny? | Azores High | Icelandic Low | Siberian High | Aleutian Low
+pt: Que sistema de pressão costuma manter os verões portugueses secos e soalheiros? | Anticiclone dos Açores | Depressão da Islândia | Anticiclone da Sibéria | Depressão das Aleutas
+es: ¿Qué sistema de presión suele mantener secos y soleados los veranos portugueses? | Anticiclón de las Azores | Baja de Islandia | Anticiclón siberiano | Baja de las Aleutianas
+
+en: In the Northern Hemisphere, which way does the wind turn around a low-pressure area? | Anticlockwise | Clockwise | Straight inwards | Straight outwards
+pt: No hemisfério norte, em que sentido roda o vento à volta de uma depressão? | Sentido anti-horário | Sentido horário | Em linha reta para dentro | Em linha reta para fora
+es: En el hemisferio norte, ¿en qué sentido gira el viento alrededor de una borrasca? | Sentido antihorario | Sentido horario | En línea recta hacia dentro | En línea recta hacia fuera
+
+en: Which effect of the Earth's rotation makes large-scale winds curve? | Coriolis effect | Doppler effect | Greenhouse effect | Venturi effect
+pt: Que efeito da rotação da Terra faz curvar os ventos em grande escala? | Efeito de Coriolis | Efeito Doppler | Efeito de estufa | Efeito Venturi
+es: ¿Qué efecto de la rotación de la Tierra hace que los vientos a gran escala se curven? | Efecto Coriolis | Efecto Doppler | Efecto invernadero | Efecto Venturi
+
+en: On a weather map, what does a line with blue triangles mark? | A cold front | A warm front | A coastline | A storm track
+pt: Num mapa do tempo, o que assinala uma linha com triângulos azuis? | Uma frente fria | Uma frente quente | Uma linha de costa | O trajeto de uma tempestade
+es: En un mapa del tiempo, ¿qué señala una línea con triángulos azules? | Un frente frío | Un frente cálido | Una línea de costa | La trayectoria de una tormenta
+
+en: On weather maps, what are the lines joining places of equal air pressure called? | Isobars | Isotherms | Isohyets | Contour lines
+pt: Nos mapas do tempo, como se chamam as linhas que unem pontos com a mesma pressão? | Isóbaras | Isotérmicas | Isoietas | Curvas de nível
+es: En los mapas del tiempo, ¿cómo se llaman las líneas que unen puntos con la misma presión? | Isobaras | Isotermas | Isoyetas | Curvas de nivel
+
+en: Which high, wispy clouds are made of ice crystals? | Cirrus | Cumulus | Stratus | Nimbostratus
+pt: Que nuvens altas e finas, como fiapos, são feitas de cristais de gelo? | Cirros | Cúmulos | Estratos | Nimbostratos
+es: ¿Qué nubes altas y finas, como hilachas, están formadas por cristales de hielo? | Cirros | Cúmulos | Estratos | Nimbostratos
+
+en: In cloud names such as nimbostratus, what does "nimbus" tell you? | It brings rain | It is very high | It is made of ice | It is very windy
+pt: Em nomes de nuvens como nimbostrato, o que indica "nimbo"? | Que traz chuva | Que é muito alta | Que é feita de gelo | Que traz muito vento
+es: En nombres de nubes como nimbostrato, ¿qué indica "nimbo"? | Que trae lluvia | Que es muy alta | Que es de hielo | Que trae mucho viento
+
+en: What is the main cause of the seasons on Earth? | Tilt of Earth's axis | Distance from the Sun | Sunspot cycle | Phases of the Moon
+pt: Qual é a principal causa das estações do ano na Terra? | Inclinação do eixo da Terra | Distância ao Sol | Ciclo das manchas solares | Fases da Lua
+es: ¿Cuál es la causa principal de las estaciones del año en la Tierra? | Inclinación del eje terrestre | Distancia al Sol | Ciclo de manchas solares | Fases de la Luna
+
+en: In Spain, the winds called "levante" and "poniente" blow from which directions? | East and west | North and south | South and east | North and west
+pt: Em Espanha, os ventos chamados "levante" e "poniente" sopram de que direções? | Leste e oeste | Norte e sul | Sul e leste | Norte e oeste
+es: En España, ¿de qué direcciones soplan los vientos llamados levante y poniente? | Este y oeste | Norte y sur | Sur y este | Norte y oeste
+
+en: Which storm buried Madrid under its heaviest snowfall in decades, in January 2021? | Filomena | Gloria | Ciarán | Daniel
+pt: Que tempestade cobriu Madrid com o maior nevão em décadas, em janeiro de 2021? | Filomena | Gloria | Ciarán | Daniel
+es: ¿Qué borrasca cubrió Madrid con la mayor nevada en décadas, en enero de 2021? | Filomena | Gloria | Ciarán | Daniel
+
+en: For a meteorologist, fog is simply what, at ground level? | A cloud | Smoke | Water vapour | Dust
+pt: Para um meteorologista, o nevoeiro é simplesmente o quê, ao nível do solo? | Uma nuvem | Fumo | Vapor de água | Poeira
+es: Para un meteorólogo, ¿qué es la niebla, simplemente, a ras de suelo? | Una nube | Humo | Vapor de agua | Polvo
+
+en: In which layer of the atmosphere does almost all our weather happen? | Troposphere | Stratosphere | Mesosphere | Thermosphere
+pt: Em que camada da atmosfera acontece quase todo o estado do tempo? | Troposfera | Estratosfera | Mesosfera | Termosfera
+es: ¿En qué capa de la atmósfera ocurre casi todo el tiempo meteorológico? | Troposfera | Estratosfera | Mesosfera | Termosfera
+
+en: In a double rainbow, how are the colours of the second, outer bow arranged? | In reverse order | In the same order | All the same colour | Only red and blue
+pt: Num arco-íris duplo, como estão dispostas as cores do segundo arco, o exterior? | Por ordem inversa | Pela mesma ordem | Todas da mesma cor | Só vermelho e azul
+es: En un arcoíris doble, ¿cómo están ordenados los colores del segundo arco, el exterior? | En orden inverso | En el mismo orden | Todos del mismo color | Solo rojo y azul
+
+en: What do we call a tornado that forms over the sea or a lake? | Waterspout | Whirlpool | Tsunami | Squall
+pt: Como se chama um tornado que se forma sobre o mar ou um lago? | Tromba marítima | Remoinho | Tsunami | Rajada
+es: ¿Cómo se llama un tornado que se forma sobre el mar o un lago? | Tromba marina | Remolino | Tsunami | Ráfaga
+
+en: How many main cloud types (genera) does the international cloud classification have? | 10 | 4 | 7 | 15
+pt: Quantos tipos principais de nuvens (géneros) tem a classificação internacional? | 10 | 4 | 7 | 15
+es: ¿Cuántos tipos principales de nubes (géneros) tiene la clasificación internacional? | 10 | 4 | 7 | 15
+
+en: Which captain of Darwin's ship, the Beagle, later founded what became the British Met Office? | Robert FitzRoy | James Cook | Francis Beaufort | William Bligh
+pt: Que comandante do navio de Darwin, o Beagle, fundou depois o que viria a ser o Met Office britânico? | Robert FitzRoy | James Cook | Francis Beaufort | William Bligh
+es: ¿Qué capitán del barco de Darwin, el Beagle, fundó después lo que sería el Met Office británico? | Robert FitzRoy | James Cook | Francis Beaufort | William Bligh
+
+en: About how hot can the air in a lightning bolt get? | 30,000 °C | 3,000 °C | 300 °C | 3,000,000 °C
+pt: Mais ou menos, a que temperatura pode chegar o ar de um raio? | 30 000 °C | 3000 °C | 300 °C | 3 000 000 °C
+es: Más o menos, ¿qué temperatura puede alcanzar el aire de un rayo? | 30 000 °C | 3000 °C | 300 °C | 3 000 000 °C
+
+en: In October 2018, which storm, a former hurricane, hit Figueira da Foz with violent winds? | Leslie | Ophelia | Lorenzo | Katrina
+pt: Em outubro de 2018, que tempestade, antes furacão, atingiu a Figueira da Foz com ventos violentos? | Leslie | Ophelia | Lorenzo | Katrina
+es: En octubre de 2018, ¿qué tormenta, antes huracán, azotó Figueira da Foz con vientos violentos? | Leslie | Ophelia | Lorenzo | Katrina
+
+en: The eruption of which volcano caused the "Year Without a Summer" in 1816? | Tambora | Krakatoa | Vesuvius | Pinatubo
+pt: A erupção de que vulcão causou o "Ano sem verão" de 1816? | Tambora | Krakatoa | Vesúvio | Pinatubo
+es: ¿La erupción de qué volcán causó el "Año sin verano" de 1816? | Tambora | Krakatoa | Vesubio | Pinatubo
+
+en: Which lens-shaped clouds, formed over mountains, are often mistaken for UFOs? | Lenticular | Mammatus | Cirrocumulus | Noctilucent
+pt: Que nuvens em forma de lente, formadas sobre montanhas, são muitas vezes confundidas com OVNIs? | Lenticulares | Mammatus | Cirrocúmulos | Noctilucentes
+es: ¿Qué nubes con forma de lente, formadas sobre montañas, se confunden a menudo con ovnis? | Lenticulares | Mammatus | Cirrocúmulos | Noctilucentes
+
+en: A bright ring around the Sun or the Moon is caused by light passing through what? | Ice crystals | Raindrops | Dust | Smoke
+pt: Um anel brilhante à volta do Sol ou da Lua é causado pela luz a atravessar o quê? | Cristais de gelo | Gotas de chuva | Poeira | Fumo
+es: ¿Qué atraviesa la luz para formar un anillo brillante alrededor del Sol o de la Luna? | Cristales de hielo | Gotas de lluvia | Polvo | Humo

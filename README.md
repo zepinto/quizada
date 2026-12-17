@@ -29,14 +29,18 @@ its team keeps its points. A team can also join a quiz that has already started.
 | 🤔 Emoji films | A film told in emojis |
 | 🚩 Flags & capitals | Made by the game from `countries.txt` |
 | 🧮 Mental maths | Made by the game |
-| 🏛️ History, 🔬 Science, 🌍 Geography, ⚽ Sports, 🐾 Animals & nature, 🍕 Food & drink, 🎨 Art & books, 💻 Tech & games, 🇵🇹 Portugal, 🧠 General knowledge | Written |
+| 🏛️ History, 🔬 Science, 🌍 Geography, ⚽ Sports, 🐾 Animals & nature, 🍕 Food & drink, 🎨 Art & books, 💻 Tech & games, 🇵🇹 Portugal, 🇧🇷 Brazil, 🔭 Astronomy, 🌊 Oceanography, ⛅ Weather, 🌋 Geology, 🖥️ Computing, ⚙️ Mechanics, 🔌 Electronics, 🎉 Traditions, 🧠 General knowledge | Written |
 
-There are 663 written questions, each in the three languages, in `app/src/main/assets/questions/<topic>.txt`. A
+There are 1100 written questions, each in the three languages, in `app/src/main/assets/questions/<topic>.txt`. A
 question is three lines and an empty line; the first answer is the right one (the game shuffles them):
 
     en: Which planet is known as the Red Planet? | Mars | Venus | Jupiter | Mercury
     pt: Que planeta é conhecido como o Planeta Vermelho? | Marte | Vénus | Júpiter | Mercúrio
     es: ¿Qué planeta es conocido como el Planeta Rojo? | Marte | Venus | Júpiter | Mercurio
+
+🎉 Traditions is about the country of the host's language: `traditions-pt.txt` (Portugal), `traditions-es.txt`
+(Spain) and `traditions-en.txt` (the UK, Ireland and the US), each still written in the three languages so that a
+team playing in another language can read it.
 
 To add questions, add blocks to a file; the unit tests check that every block is well formed. A written question is
 not asked again until all the others of its topic have been.

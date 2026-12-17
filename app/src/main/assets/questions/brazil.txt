@@ -1,0 +1,159 @@
+en: What is the capital of Brazil? | Brasília | Rio de Janeiro | São Paulo | Salvador
+pt: Qual é a capital do Brasil? | Brasília | Rio de Janeiro | São Paulo | Salvador
+es: ¿Cuál es la capital de Brasil? | Brasilia | Río de Janeiro | São Paulo | Salvador
+
+en: In which year did Brazil declare its independence from Portugal? | 1822 | 1808 | 1889 | 1840
+pt: Em que ano declarou o Brasil a independência de Portugal? | 1822 | 1808 | 1889 | 1840
+es: ¿En qué año declaró Brasil su independencia de Portugal? | 1822 | 1808 | 1889 | 1840
+
+en: What is the name of Brazil's currency? | Real | Peso | Escudo | Bolívar
+pt: Como se chama a moeda do Brasil? | Real | Peso | Escudo | Bolívar
+es: ¿Cómo se llama la moneda de Brasil? | Real | Peso | Escudo | Bolívar
+
+en: Which Brazilian snack is shaped like a chicken drumstick? | Coxinha | Pastel | Esfiha | Kibe
+pt: Que salgado brasileiro tem a forma de uma coxa de frango? | Coxinha | Pastel | Esfiha | Kibe
+es: ¿Qué aperitivo brasileño tiene forma de muslo de pollo? | Coxinha | Pastel | Esfiha | Kibe
+
+en: Which mountain in Rio de Janeiro does the Christ the Redeemer statue stand on? | Corcovado | Sugarloaf | Pedra da Gávea | Dois Irmãos
+pt: Em que monte do Rio de Janeiro está a estátua do Cristo Redentor? | Corcovado | Pão de Açúcar | Pedra da Gávea | Dois Irmãos
+es: ¿En qué monte de Río de Janeiro está la estatua del Cristo Redentor? | Corcovado | Pan de Azúcar | Pedra da Gávea | Dois Irmãos
+
+en: Which Brazilian art mixes martial arts, dance and music? | Capoeira | Samba | Forró | Frevo
+pt: Que arte brasileira junta luta, dança e música? | Capoeira | Samba | Forró | Frevo
+es: ¿Qué arte brasileño mezcla lucha, baile y música? | Capoeira | Samba | Forró | Frevo
+
+en: Which Brazilian author wrote "The Alchemist"? | Paulo Coelho | Jorge Amado | Machado de Assis | Érico Veríssimo
+pt: Que autor brasileiro escreveu "O Alquimista"? | Paulo Coelho | Jorge Amado | Machado de Assis | Érico Veríssimo
+es: ¿Qué autor brasileño escribió "El alquimista"? | Paulo Coelho | Jorge Amado | Machado de Assis | Érico Veríssimo
+
+en: By the Ipiranga stream, what did Prince Pedro famously shout? | Independence or Death! | Liberty or Death! | Long live the Republic! | Land ahoy!
+pt: Junto ao riacho do Ipiranga, o que gritou o príncipe D. Pedro? | Independência ou Morte! | Liberdade ou Morte! | Viva a República! | Terra à vista!
+es: Junto al arroyo Ipiranga, ¿qué gritó el príncipe Pedro? | ¡Independencia o Muerte! | ¡Libertad o Muerte! | ¡Viva la República! | ¡Tierra a la vista!
+
+en: Which motto is written on Brazil's flag? | Ordem e Progresso | Deus, Pátria e Família | Paz e Progresso | Ordem e Liberdade
+pt: Que lema está escrito na bandeira do Brasil? | Ordem e Progresso | Deus, Pátria e Família | Paz e Progresso | Ordem e Liberdade
+es: ¿Qué lema está escrito en la bandera de Brasil? | Ordem e Progresso | Deus, Pátria e Família | Paz e Progresso | Ordem e Liberdade
+
+en: Which city was Brazil's capital until 1960? | Rio de Janeiro | São Paulo | Belo Horizonte | Recife
+pt: Que cidade foi a capital do Brasil até 1960? | Rio de Janeiro | São Paulo | Belo Horizonte | Recife
+es: ¿Qué ciudad fue la capital de Brasil hasta 1960? | Río de Janeiro | São Paulo | Belo Horizonte | Recife
+
+en: Brazilian feijoada is a stew of meat and which beans? | Black beans | White beans | Broad beans | Red kidney beans
+pt: A feijoada brasileira é um guisado de carne e de que feijão? | Feijão-preto | Feijão-branco | Favas | Feijão-encarnado
+es: La feijoada brasileña es un guiso de carne y ¿qué alubias? | Alubias negras | Alubias blancas | Habas | Alubias rojas
+
+en: Which country does NOT share a border with Brazil? | Chile | Peru | Bolivia | Colombia
+pt: Qual destes países NÃO faz fronteira com o Brasil? | Chile | Peru | Bolívia | Colômbia
+es: ¿Qué país NO tiene frontera con Brasil? | Chile | Perú | Bolivia | Colombia
+
+en: What was Pelé's real first name? | Edson | Ronaldo | Arthur | Manuel
+pt: Qual era o verdadeiro nome próprio de Pelé? | Edson | Ronaldo | Arthur | Manuel
+es: ¿Cuál era el nombre de pila real de Pelé? | Edson | Ronaldo | Arthur | Manuel
+
+en: What is an "ônibus" in Brazil? | Bus | Train | Tram | Lorry
+pt: O que é um "ônibus" no Brasil? | Autocarro | Comboio | Elétrico | Camião
+es: ¿Qué es un "ônibus" en Brasil? | Autobús | Tren | Tranvía | Camión
+
+en: Which architect designed the main buildings of Brasília? | Oscar Niemeyer | Le Corbusier | Álvaro Siza | Frank Lloyd Wright
+pt: Que arquiteto desenhou os principais edifícios de Brasília? | Oscar Niemeyer | Le Corbusier | Álvaro Siza | Frank Lloyd Wright
+es: ¿Qué arquitecto diseñó los principales edificios de Brasilia? | Oscar Niemeyer | Le Corbusier | Álvaro Siza | Frank Lloyd Wright
+
+en: Which is Brazil's most populous city? | São Paulo | Rio de Janeiro | Brasília | Salvador
+pt: Qual é a cidade mais populosa do Brasil? | São Paulo | Rio de Janeiro | Brasília | Salvador
+es: ¿Cuál es la ciudad más poblada de Brasil? | São Paulo | Río de Janeiro | Brasilia | Salvador
+
+en: Which princess signed the 1888 "Golden Law" that ended slavery in Brazil? | Isabel | Leopoldina | Maria Amélia | Teresa Cristina
+pt: Que princesa assinou a Lei Áurea, que aboliu a escravatura no Brasil em 1888? | Isabel | Leopoldina | Maria Amélia | Teresa Cristina
+es: ¿Qué princesa firmó la "Ley Áurea" que abolió la esclavitud en Brasil en 1888? | Isabel | Leopoldina | María Amelia | Teresa Cristina
+
+en: Which city was the first capital of colonial Brazil? | Salvador | Recife | São Paulo | Belém
+pt: Qual foi a primeira capital do Brasil colonial? | Salvador | Recife | São Paulo | Belém
+es: ¿Cuál fue la primera capital del Brasil colonial? | Salvador | Recife | São Paulo | Belém
+
+en: By what score did Germany beat Brazil in the 2014 World Cup semi-final? | 7-1 | 4-0 | 5-2 | 3-1
+pt: Por quanto ganhou a Alemanha ao Brasil na meia-final do Mundial de 2014? | 7-1 | 4-0 | 5-2 | 3-1
+es: ¿Por cuánto ganó Alemania a Brasil en la semifinal del Mundial de 2014? | 7-1 | 4-0 | 5-2 | 3-1
+
+en: Brigadeiro, a Brazilian party sweet, is made of condensed milk and what? | Cocoa | Coconut | Peanuts | Guava
+pt: O brigadeiro, doce de festa brasileiro, faz-se com leite condensado e quê? | Cacau | Coco | Amendoim | Goiaba
+es: El brigadeiro, un dulce de fiesta brasileño, se hace con leche condensada y ¿qué? | Cacao | Coco | Cacahuete | Guayaba
+
+en: Who wrote the music of "The Girl from Ipanema" with Vinicius de Moraes? | Tom Jobim | João Gilberto | Caetano Veloso | Chico Buarque
+pt: Quem compôs "Garota de Ipanema" com Vinicius de Moraes? | Tom Jobim | João Gilberto | Caetano Veloso | Chico Buarque
+es: ¿Quién compuso "La chica de Ipanema" con Vinicius de Moraes? | Tom Jobim | João Gilberto | Caetano Veloso | Chico Buarque
+
+en: Under which name was Emperor Pedro I of Brazil also King of Portugal? | Pedro IV | Pedro V | João VI | Miguel I
+pt: Com que nome foi o imperador D. Pedro I do Brasil também rei de Portugal? | D. Pedro IV | D. Pedro V | D. João VI | D. Miguel I
+es: ¿Con qué nombre fue el emperador Pedro I de Brasil también rey de Portugal? | Pedro IV | Pedro V | Juan VI | Miguel I
+
+en: What is the Pantanal, in western Brazil? | A vast tropical wetland | A desert | A coral reef | A mountain range
+pt: O que é o Pantanal, no oeste do Brasil? | Uma imensa zona húmida | Um deserto | Um recife de coral | Uma cordilheira
+es: ¿Qué es el Pantanal, en el oeste de Brasil? | Un inmenso humedal | Un desierto | Un arrecife de coral | Una cordillera
+
+en: Which team beat Brazil at the Maracanã in the deciding game of the 1950 World Cup? | Uruguay | Argentina | Italy | Sweden
+pt: Que seleção venceu o Brasil no Maracanã no jogo decisivo do Mundial de 1950? | Uruguai | Argentina | Itália | Suécia
+es: ¿Qué selección venció a Brasil en Maracaná en el partido decisivo del Mundial de 1950? | Uruguay | Argentina | Italia | Suecia
+
+en: Brazil's name comes from what? | A tree | A river | A saint | A mountain
+pt: De onde vem o nome do Brasil? | De uma árvore | De um rio | De um santo | De uma montanha
+es: ¿De dónde viene el nombre de Brasil? | De un árbol | De un río | De un santo | De una montaña
+
+en: Rebeca Andrade won Olympic gold medals in which sport? | Gymnastics | Swimming | Judo | Athletics
+pt: Em que modalidade ganhou Rebeca Andrade medalhas de ouro olímpicas? | Ginástica | Natação | Judo | Atletismo
+es: ¿En qué deporte ganó Rebeca Andrade medallas de oro olímpicas? | Gimnasia | Natación | Judo | Atletismo
+
+en: Who wrote "Dom Casmurro"? | Machado de Assis | Jorge Amado | Clarice Lispector | Graciliano Ramos
+pt: Quem escreveu "Dom Casmurro"? | Machado de Assis | Jorge Amado | Clarice Lispector | Graciliano Ramos
+es: ¿Quién escribió "Dom Casmurro"? | Machado de Assis | Jorge Amado | Clarice Lispector | Graciliano Ramos
+
+en: Near Manaus, the dark waters of the Rio Negro meet which river? | Solimões | Tocantins | São Francisco | Xingu
+pt: Perto de Manaus, as águas escuras do rio Negro encontram que rio? | Solimões | Tocantins | São Francisco | Xingu
+es: Cerca de Manaos, las aguas oscuras del río Negro se juntan con ¿qué río? | Solimões | Tocantins | São Francisco | Xingu
+
+en: In Brazil, "café da manhã" is which meal? | Breakfast | Lunch | Afternoon snack | Dinner
+pt: No Brasil, o "café da manhã" é que refeição? | Pequeno-almoço | Almoço | Lanche | Jantar
+es: En Brasil, el "café da manhã" es ¿qué comida? | Desayuno | Comida | Merienda | Cena
+
+en: In which year did Brazil become a republic? | 1889 | 1822 | 1910 | 1930
+pt: Em que ano se tornou o Brasil uma república? | 1889 | 1822 | 1910 | 1930
+es: ¿En qué año se convirtió Brasil en república? | 1889 | 1822 | 1910 | 1930
+
+en: The telenovela "Gabriela", a big hit in Portugal in 1977, was based on whose novel? | Jorge Amado | Paulo Coelho | Machado de Assis | Rubem Fonseca
+pt: A novela "Gabriela", grande sucesso em Portugal em 1977, adaptou um romance de quem? | Jorge Amado | Paulo Coelho | Machado de Assis | Rubem Fonseca
+es: La telenovela "Gabriela", un gran éxito en Portugal en 1977, adaptó una novela de ¿quién? | Jorge Amado | Paulo Coelho | Machado de Assis | Rubem Fonseca
+
+en: Which Brazilian singer had a worldwide hit with "Envolver" in 2022? | Anitta | Ludmilla | Pabllo Vittar | Marília Mendonça
+pt: Que cantora brasileira teve um êxito mundial com "Envolver" em 2022? | Anitta | Ludmilla | Pabllo Vittar | Marília Mendonça
+es: ¿Qué cantante brasileña tuvo un éxito mundial con "Envolver" en 2022? | Anitta | Ludmilla | Pabllo Vittar | Marília Mendonça
+
+en: Tiradentes, hero of the fight against Portuguese rule, got his nickname from which trade? | Dentist | Barber | Blacksmith | Tailor
+pt: Tiradentes, herói da luta contra o domínio português, ganhou a alcunha com que ofício? | Dentista | Barbeiro | Ferreiro | Alfaiate
+es: Tiradentes, héroe de la lucha contra el dominio portugués, debe su apodo a ¿qué oficio? | Dentista | Barbero | Herrero | Sastre
+
+en: Brazil shares the giant Itaipu hydroelectric dam with which country? | Paraguay | Argentina | Uruguay | Bolivia
+pt: O Brasil partilha a enorme barragem de Itaipu com que país? | Paraguai | Argentina | Uruguai | Bolívia
+es: ¿Con qué país comparte Brasil la enorme presa de Itaipú? | Paraguay | Argentina | Uruguay | Bolivia
+
+en: What do Brazilians call a mobile phone? | Celular | Telemóvel | Portátil | Móvel
+pt: Como se chama ao telemóvel no Brasil? | Celular | Telemóvel | Portátil | Móvel
+es: ¿Cómo llaman los brasileños al teléfono móvil? | Celular | Telemóvel | Portátil | Móvel
+
+en: Which poet wrote "In the middle of the road there was a stone"? | Carlos Drummond de Andrade | Vinicius de Moraes | Manuel Bandeira | Cecília Meireles
+pt: Que poeta escreveu "No meio do caminho tinha uma pedra"? | Carlos Drummond de Andrade | Vinicius de Moraes | Manuel Bandeira | Cecília Meireles
+es: ¿Qué poeta escribió "En medio del camino había una piedra"? | Carlos Drummond de Andrade | Vinicius de Moraes | Manuel Bandeira | Cecília Meireles
+
+en: With which club did Ronaldinho win the Ballon d'Or in 2005? | Barcelona | Real Madrid | AC Milan | Paris Saint-Germain
+pt: Por que clube jogava Ronaldinho quando ganhou a Bola de Ouro em 2005? | Barcelona | Real Madrid | AC Milan | Paris Saint-Germain
+es: ¿En qué club jugaba Ronaldinho cuando ganó el Balón de Oro en 2005? | Barcelona | Real Madrid | AC Milan | Paris Saint-Germain
+
+en: Pão de queijo, the Brazilian cheese bread, is made with what? | Cassava starch | Wheat flour | Cornflour | Rice flour
+pt: O pão de queijo brasileiro faz-se com quê? | Polvilho de mandioca | Farinha de trigo | Farinha de milho | Farinha de arroz
+es: El pão de queijo, el pan de queso brasileño, se hace con ¿qué? | Almidón de yuca | Harina de trigo | Harina de maíz | Harina de arroz
+
+en: Which singer led the Tropicália movement with Caetano Veloso and later became Minister of Culture? | Gilberto Gil | Chico Buarque | Milton Nascimento | Jorge Ben
+pt: Que cantor liderou a Tropicália com Caetano Veloso e foi depois ministro da Cultura? | Gilberto Gil | Chico Buarque | Milton Nascimento | Jorge Ben
+es: ¿Qué cantante lideró la Tropicália con Caetano Veloso y luego fue ministro de Cultura? | Gilberto Gil | Chico Buarque | Milton Nascimento | Jorge Ben
+
+en: Which Brazilian woman was FIFA World Player of the Year five years in a row, 2006 to 2010? | Marta | Formiga | Cristiane | Sissi
+pt: Que brasileira foi eleita a melhor jogadora do mundo da FIFA cinco anos seguidos, de 2006 a 2010? | Marta | Formiga | Cristiane | Sissi
+es: ¿Qué brasileña fue elegida mejor jugadora del mundo de la FIFA cinco años seguidos, de 2006 a 2010? | Marta | Formiga | Cristiane | Sissi

@@ -1,0 +1,155 @@
+en: What does the abbreviation LED stand for? | Light-Emitting Diode | Low-Energy Device | Light Electric Display | Linear Emission Diode
+pt: O que significa a sigla inglesa LED? | Light-Emitting Diode | Low-Energy Device | Light Electric Display | Linear Emission Diode
+es: ¿Qué significan las siglas inglesas LED? | Light-Emitting Diode | Low-Energy Device | Light Electric Display | Linear Emission Diode
+
+en: In which unit is electric current measured? | Ampere | Volt | Watt | Joule
+pt: Em que unidade se mede a corrente elétrica? | Ampere | Volt | Watt | Joule
+es: ¿En qué unidad se mide la corriente eléctrica? | Amperio | Voltio | Vatio | Julio
+
+en: Which component protects a circuit by melting when the current gets too high? | Fuse | Relay | Capacitor | Diode
+pt: Que componente protege um circuito derretendo quando a corrente é demasiado alta? | Fusível | Relé | Condensador | Díodo
+es: ¿Qué componente protege un circuito fundiéndose cuando la corriente es demasiado alta? | Fusible | Relé | Condensador | Diodo
+
+en: Which instrument measures voltage, current and resistance? | Multimeter | Spectrometer | Odometer | Hygrometer
+pt: Que instrumento mede tensão, corrente e resistência? | Multímetro | Espectrómetro | Conta-quilómetros | Higrómetro
+es: ¿Qué instrumento mide tensión, corriente y resistencia? | Multímetro | Espectrómetro | Cuentakilómetros | Higrómetro
+
+en: What kind of current comes out of a household wall socket? | Alternating current | Direct current | Static current | Pulsed current
+pt: Que tipo de corrente sai de uma tomada de casa? | Corrente alternada | Corrente contínua | Corrente estática | Corrente pulsada
+es: ¿Qué tipo de corriente sale de un enchufe de casa? | Corriente alterna | Corriente continua | Corriente estática | Corriente pulsada
+
+en: What is the voltage of a standard AA alkaline battery? | 1.5 V | 9 V | 3 V | 12 V
+pt: Qual é a tensão de uma pilha alcalina AA normal? | 1,5 V | 9 V | 3 V | 12 V
+es: ¿Cuál es el voltaje de una pila alcalina AA normal? | 1,5 V | 9 V | 3 V | 12 V
+
+en: What do we call a material, like rubber, that does not let electricity flow? | Insulator | Conductor | Semiconductor | Resistor
+pt: Como se chama um material, como a borracha, que não deixa passar a eletricidade? | Isolador | Condutor | Semicondutor | Resistência
+es: ¿Cómo se llama un material, como el caucho, que no deja pasar la electricidad? | Aislante | Conductor | Semiconductor | Resistencia
+
+en: Which component lets current flow in only one direction? | Diode | Resistor | Capacitor | Inductor
+pt: Que componente só deixa a corrente passar num sentido? | Díodo | Resistência | Condensador | Bobina
+es: ¿Qué componente solo deja pasar la corriente en un sentido? | Diodo | Resistencia | Condensador | Bobina
+
+en: Which type of rechargeable battery is used in most mobile phones? | Lithium-ion | Nickel-cadmium | Lead-acid | Alkaline
+pt: Que tipo de bateria recarregável é usado na maioria dos telemóveis? | Iões de lítio | Níquel-cádmio | Chumbo-ácido | Alcalina
+es: ¿Qué tipo de batería recargable usan la mayoría de los teléfonos móviles? | Iones de litio | Níquel-cadmio | Plomo-ácido | Alcalina
+
+en: What is the nominal voltage of a typical car battery? | 12 V | 6 V | 24 V | 48 V
+pt: Qual é a tensão nominal de uma bateria de automóvel típica? | 12 V | 6 V | 24 V | 48 V
+es: ¿Cuál es el voltaje nominal de una batería de coche típica? | 12 V | 6 V | 24 V | 48 V
+
+en: What is the standard voltage of household sockets in Portugal and Spain? | 230 V | 110 V | 180 V | 300 V
+pt: Qual é a tensão normal das tomadas de casa em Portugal e Espanha? | 230 V | 110 V | 180 V | 300 V
+es: ¿Cuál es el voltaje normal de los enchufes de casa en España y Portugal? | 230 V | 110 V | 180 V | 300 V
+
+en: What is an accidental low-resistance path that lets far too much current flow? | Short circuit | Open circuit | Feedback loop | Power surge
+pt: Como se chama um caminho acidental de baixa resistência que deixa passar corrente a mais? | Curto-circuito | Circuito aberto | Retroação | Sobretensão
+es: ¿Cómo se llama un camino accidental de baja resistencia que deja pasar demasiada corriente? | Cortocircuito | Circuito abierto | Realimentación | Sobretensión
+
+en: In electronics, what is a breadboard used for? | Prototyping circuits | Cutting wires | Cooling chips | Storing components
+pt: Em eletrónica, para que serve uma breadboard (placa de ensaio)? | Montar protótipos de circuitos | Cortar fios | Arrefecer chips | Guardar componentes
+es: En electrónica, ¿para qué sirve una protoboard? | Montar prototipos de circuitos | Cortar cables | Enfriar chips | Guardar componentes
+
+en: Which chemical element are most microchips made from? | Silicon | Carbon | Copper | Lithium
+pt: De que elemento químico é feita a maioria dos microchips? | Silício | Carbono | Cobre | Lítio
+es: ¿De qué elemento químico está hecha la mayoría de los microchips? | Silicio | Carbono | Cobre | Litio
+
+en: Which component turns an electrical signal into sound? | Loudspeaker | Microphone | Antenna | Transformer
+pt: Que componente transforma um sinal elétrico em som? | Altifalante | Microfone | Antena | Transformador
+es: ¿Qué componente transforma una señal eléctrica en sonido? | Altavoz | Micrófono | Antena | Transformador
+
+en: Which Italian physicist built the first electric battery, in 1800? | Alessandro Volta | Luigi Galvani | Guglielmo Marconi | Enrico Fermi
+pt: Que físico italiano construiu a primeira pilha elétrica, em 1800? | Alessandro Volta | Luigi Galvani | Guglielmo Marconi | Enrico Fermi
+es: ¿Qué físico italiano construyó la primera pila eléctrica, en 1800? | Alessandro Volta | Luigi Galvani | Guglielmo Marconi | Enrico Fermi
+
+en: Which inventor demonstrated a long-lasting light bulb at Menlo Park in 1879? | Thomas Edison | Nikola Tesla | George Westinghouse | Alexander Graham Bell
+pt: Que inventor mostrou em Menlo Park, em 1879, uma lâmpada de longa duração? | Thomas Edison | Nikola Tesla | George Westinghouse | Alexander Graham Bell
+es: ¿Qué inventor mostró en Menlo Park, en 1879, una bombilla de larga duración? | Thomas Edison | Nikola Tesla | George Westinghouse | Alexander Graham Bell
+
+en: Which inventor, born in today's Croatia, championed alternating current? | Nikola Tesla | Thomas Edison | Michael Faraday | Guglielmo Marconi
+pt: Que inventor, nascido na atual Croácia, defendeu a corrente alternada? | Nikola Tesla | Thomas Edison | Michael Faraday | Guglielmo Marconi
+es: ¿Qué inventor, nacido en la actual Croacia, defendió la corriente alterna? | Nikola Tesla | Thomas Edison | Michael Faraday | Guglielmo Marconi
+
+en: Which small, cheap British computer was launched in 2012 to teach programming? | Raspberry Pi | Arduino | BBC Micro | ZX Spectrum
+pt: Que computador britânico, pequeno e barato, foi lançado em 2012 para ensinar programação? | Raspberry Pi | Arduino | BBC Micro | ZX Spectrum
+es: ¿Qué ordenador británico, pequeño y barato, se lanzó en 2012 para enseñar programación? | Raspberry Pi | Arduino | BBC Micro | ZX Spectrum
+
+en: The Arduino board, created in 2005, comes from which country? | Italy | Germany | United Kingdom | Netherlands
+pt: A placa Arduino, criada em 2005, vem de que país? | Itália | Alemanha | Reino Unido | Países Baixos
+es: La placa Arduino, creada en 2005, ¿de qué país viene? | Italia | Alemania | Reino Unido | Países Bajos
+
+en: Traditionally, electronics solder is mostly made of tin and which other metal? | Lead | Zinc | Iron | Nickel
+pt: Tradicionalmente, a solda de eletrónica é feita sobretudo de estanho e de que outro metal? | Chumbo | Zinco | Ferro | Níquel
+es: Tradicionalmente, la soldadura de electrónica se hace sobre todo de estaño y ¿qué otro metal? | Plomo | Cinc | Hierro | Níquel
+
+en: Shockley, Bardeen and Brattain shared a 1956 Nobel Prize for which invention? | Transistor | Integrated circuit | Laser | Microprocessor
+pt: Shockley, Bardeen e Brattain partilharam um Nobel em 1956 por que invenção? | Transístor | Circuito integrado | Laser | Microprocessador
+es: Shockley, Bardeen y Brattain compartieron un Nobel en 1956 ¿por qué invento? | Transistor | Circuito integrado | Láser | Microprocesador
+
+en: According to Ohm's law, voltage equals current multiplied by what? | Resistance | Power | Frequency | Capacitance
+pt: Segundo a lei de Ohm, a tensão é igual à corrente multiplicada por quê? | Resistência | Potência | Frequência | Capacidade
+es: Según la ley de Ohm, la tensión es igual a la corriente multiplicada por ¿qué? | Resistencia | Potencia | Frecuencia | Capacidad
+
+en: A 12 V battery drives 2 A through a resistor. What is its resistance? | 6 Ω | 24 Ω | 10 Ω | 14 Ω
+pt: Uma bateria de 12 V faz passar 2 A numa resistência. Quanto vale essa resistência? | 6 Ω | 24 Ω | 10 Ω | 14 Ω
+es: Una batería de 12 V hace pasar 2 A por una resistencia. ¿Cuánto vale esa resistencia? | 6 Ω | 24 Ω | 10 Ω | 14 Ω
+
+en: In the resistor colour code, which colour stands for the digit 0? | Black | White | Brown | Grey
+pt: No código de cores das resistências, que cor representa o algarismo 0? | Preto | Branco | Castanho | Cinzento
+es: En el código de colores de las resistencias, ¿qué color representa la cifra 0? | Negro | Blanco | Marrón | Gris
+
+en: In which unit is the capacitance of a capacitor measured? | Farad | Henry | Weber | Coulomb
+pt: Em que unidade se mede a capacidade de um condensador? | Farad | Henry | Weber | Coulomb
+es: ¿En qué unidad se mide la capacidad de un condensador? | Faradio | Henrio | Weber | Culombio
+
+en: André-Marie Ampère, who gave his name to the ampere, was from which country? | France | Italy | Germany | Belgium
+pt: André-Marie Ampère, que deu nome ao ampere, era de que país? | França | Itália | Alemanha | Bélgica
+es: André-Marie Ampère, que dio nombre al amperio, ¿de qué país era? | Francia | Italia | Alemania | Bélgica
+
+en: Which component is a switch worked by an electromagnet? | Relay | Fuse | Diode | Potentiometer
+pt: Que componente é um interruptor acionado por um eletroíman? | Relé | Fusível | Díodo | Potenciómetro
+es: ¿Qué componente es un interruptor accionado por un electroimán? | Relé | Fusible | Diodo | Potenciómetro
+
+en: What makes the resistance of a thermistor change? | Temperature | Light | Pressure | Humidity
+pt: O que faz variar a resistência de um termístor? | Temperatura | Luz | Pressão | Humidade
+es: ¿Qué hace variar la resistencia de un termistor? | Temperatura | Luz | Presión | Humedad
+
+en: Which logic gate outputs 1 only when all of its inputs are 1? | AND | OR | NOT | XOR
+pt: Que porta lógica só dá 1 à saída quando todas as entradas são 1? | AND | OR | NOT | XOR
+es: ¿Qué puerta lógica solo da 1 a la salida cuando todas las entradas son 1? | AND | OR | NOT | XOR
+
+en: Which instrument shows on a screen how a voltage changes over time? | Oscilloscope | Multimeter | Voltmeter | Galvanometer
+pt: Que instrumento mostra num ecrã como uma tensão varia ao longo do tempo? | Osciloscópio | Multímetro | Voltímetro | Galvanómetro
+es: ¿Qué instrumento muestra en una pantalla cómo varía una tensión con el tiempo? | Osciloscopio | Multímetro | Voltímetro | Galvanómetro
+
+en: In European home wiring, what colour is the earth wire? | Green and yellow | Blue | Brown | Black
+pt: Nas instalações elétricas europeias, de que cor é o fio de terra? | Verde e amarelo | Azul | Castanho | Preto
+es: En las instalaciones eléctricas europeas, ¿de qué color es el cable de tierra? | Verde y amarillo | Azul | Marrón | Negro
+
+en: Jack Kilby won the 2000 Nobel Prize in Physics for his part in inventing what? | Integrated circuit | Optical fibre | Laser | Hard disk
+pt: Jack Kilby ganhou o Nobel da Física de 2000 pelo seu papel na invenção de quê? | Circuito integrado | Fibra ótica | Laser | Disco rígido
+es: Jack Kilby ganó el Nobel de Física de 2000 por su papel en la invención de ¿qué? | Circuito integrado | Fibra óptica | Láser | Disco duro
+
+en: A gold band on a resistor means a tolerance of... | ±5% | ±1% | ±10% | ±20%
+pt: Uma risca dourada numa resistência indica uma tolerância de... | ±5% | ±1% | ±10% | ±20%
+es: Una franja dorada en una resistencia indica una tolerancia de... | ±5% | ±1% | ±10% | ±20%
+
+en: Which logic gate outputs 1 only when its two inputs are different? | XOR | OR | AND | NOR
+pt: Que porta lógica só dá 1 quando as suas duas entradas são diferentes? | XOR | OR | AND | NOR
+es: ¿Qué puerta lógica solo da 1 cuando sus dos entradas son distintas? | XOR | OR | AND | NOR
+
+en: Adding tiny amounts of impurities to a semiconductor is called what? | Doping | Etching | Annealing | Plating
+pt: Como se chama juntar pequenas quantidades de impurezas a um semicondutor? | Dopagem | Gravação | Recozimento | Galvanização
+es: ¿Cómo se llama añadir pequeñas cantidades de impurezas a un semiconductor? | Dopaje | Grabado | Recocido | Galvanizado
+
+en: The 2014 Nobel Prize in Physics rewarded efficient LEDs of which colour? | Blue | Red | Green | Yellow
+pt: O Nobel da Física de 2014 premiou os LED eficientes de que cor? | Azul | Vermelho | Verde | Amarelo
+es: El Nobel de Física de 2014 premió los LED eficientes de ¿qué color? | Azul | Rojo | Verde | Amarillo
+
+en: Who discovered electromagnetic induction in 1831? | Michael Faraday | James Clerk Maxwell | André-Marie Ampère | Georg Ohm
+pt: Quem descobriu a indução eletromagnética em 1831? | Michael Faraday | James Clerk Maxwell | André-Marie Ampère | Georg Ohm
+es: ¿Quién descubrió la inducción electromagnética en 1831? | Michael Faraday | James Clerk Maxwell | André-Marie Ampère | Georg Ohm
+
+en: Which Spanish engineer presented the Telekino, a radio remote control, in 1903? | Leonardo Torres Quevedo | Isaac Peral | Juan de la Cierva | Narciso Monturiol
+pt: Que engenheiro espanhol apresentou o Telekino, um telecomando por rádio, em 1903? | Leonardo Torres Quevedo | Isaac Peral | Juan de la Cierva | Narciso Monturiol
+es: ¿Qué ingeniero español presentó el Telekino, un mando a distancia por radio, en 1903? | Leonardo Torres Quevedo | Isaac Peral | Juan de la Cierva | Narciso Monturiol

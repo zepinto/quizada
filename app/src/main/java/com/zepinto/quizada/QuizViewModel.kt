@@ -155,6 +155,8 @@ class QuizViewModel(app: Application) : AndroidViewModel(app) {
         sfx.play(Cue.SELECT)
         _state.update { it.copy(lang = lang) }
         prefs.edit().putString(KEY_LANG, lang.code).apply()
+        // the TV page follows the host's language
+        if (tv != null) quiz?.let(::publish)
     }
 
     fun setTeamName(name: String) {
@@ -251,8 +253,8 @@ class QuizViewModel(app: Application) : AndroidViewModel(app) {
         show(public, left)
         val message = Protocol.view(public, left)
         hostSend(message)
-        // a TV sees what every team phone sees: no answer while a question is open
-        tv?.publish(message)
+        // a TV sees what every team phone sees (no answer while a question is open), in this phone's language
+        tv?.publish(Protocol.view(public, left, _state.value.lang))
     }
 
     // ---------- the quiz on a TV
@@ -335,10 +337,14 @@ class QuizViewModel(app: Application) : AndroidViewModel(app) {
 
     private fun loadSource(): QuestionSource {
         fun read(path: String) = runCatching { appContext.assets.open(path).bufferedReader().use { it.readText() } }.getOrDefault("")
-        val written = Topic.entries.filter { it.file != null }.associateWith { Bank.parseQuestions(it, read("questions/${it.file}.txt")) }
+        val written = Topic.entries.filter { it.file != null && !it.local }.associateWith { Bank.parseQuestions(it, read("questions/${it.file}.txt")) }
+        // traditions and the like: one file per language, about that language's country
+        val local = Lang.entries.associateWith { lang ->
+            Topic.entries.filter { it.local }.associateWith { Bank.parseQuestions(it, read("questions/${it.file}-${lang.code}.txt")) }
+        }
         val songs = Bank.parseSongs(read("songs.txt"))
         _state.update { it.copy(counts = written.mapValues { (_, v) -> v.size }, songCount = songs.size) }
-        return QuestionSource(written, songs, Bank.parseCountries(read("countries.txt")), Bank.parseFilms(read("films.txt")))
+        return QuestionSource(written, songs, Bank.parseCountries(read("countries.txt")), Bank.parseFilms(read("films.txt")), local = local)
     }
 
     private fun savedSettings(): Settings {
@@ -473,6 +479,7 @@ class QuizViewModel(app: Application) : AndroidViewModel(app) {
         val src = source ?: return
         val topic = q.settings.topics.getOrNull(round) ?: return
         _state.update { it.copy(preparing = true) }
+        src.lang = _state.value.lang
         asking = viewModelScope.launch {
             var question = src.draw(topic) ?: src.draw(Topic.MATHS)
             var audio: String? = null

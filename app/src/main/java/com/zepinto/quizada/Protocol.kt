@@ -31,7 +31,9 @@ object Protocol {
     fun sync() = JSONObject().put("t", "sync").toString()
     fun join(id: String, team: String) = JSONObject().put("t", "join").put("id", id).put("team", team).toString()
     fun answer(seq: Int, index: Int) = JSONObject().put("t", "answer").put("q", seq).put("i", index).toString()
-    fun view(quiz: Quiz, left: Long): String = JSONObject().put("t", "view").put("left", left).put("quiz", quizJson(quiz)).toString()
+    /** What the phones and the TV are shown; the TV is also told the host's [lang], which its page follows. */
+    fun view(quiz: Quiz, left: Long, lang: Lang? = null): String = JSONObject().put("t", "view").put("left", left).put("quiz", quizJson(quiz))
+        .apply { if (lang != null) put("lang", lang.code) }.toString()
 
     fun parse(text: String): Message? = try {
         val o = JSONObject(text)

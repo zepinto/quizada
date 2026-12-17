@@ -1,0 +1,155 @@
+en: In a manual car, which pedal do you press with your left foot to change gear? | Clutch | Brake | Accelerator | Handbrake
+pt: Num carro de caixa manual, que pedal se carrega com o pé esquerdo para mudar de velocidade? | Embraiagem | Travão | Acelerador | Travão de mão
+es: En un coche manual, ¿qué pedal se pisa con el pie izquierdo para cambiar de marcha? | Embrague | Freno | Acelerador | Freno de mano
+
+en: In which unit is force measured? | Newton | Joule | Watt | Pascal
+pt: Em que unidade se mede a força? | Newton | Joule | Watt | Pascal
+es: ¿En qué unidad se mide la fuerza? | Newton | Julio | Vatio | Pascal
+
+en: In which SI unit is power measured? | Watt | Newton | Joule | Volt
+pt: Em que unidade do SI se mede a potência? | Watt | Newton | Joule | Volt
+es: ¿En qué unidad del SI se mide la potencia? | Vatio | Newton | Julio | Voltio
+
+en: Which machine did the Scottish engineer James Watt famously improve? | Steam engine | Printing press | Telescope | Sewing machine
+pt: Que máquina ficou o engenheiro escocês James Watt famoso por aperfeiçoar? | Máquina a vapor | Prensa tipográfica | Telescópio | Máquina de costura
+es: ¿Qué máquina perfeccionó el célebre ingeniero escocés James Watt? | Máquina de vapor | Imprenta | Telescopio | Máquina de coser
+
+en: A ramp used to roll barrels onto a lorry is which simple machine? | Inclined plane | Lever | Wedge | Pulley
+pt: Uma rampa para subir barris para um camião é que máquina simples? | Plano inclinado | Alavanca | Cunha | Roldana
+es: Una rampa para subir barriles a un camión es ¿qué máquina simple? | Plano inclinado | Palanca | Cuña | Polea
+
+en: An axe splitting a log works as which simple machine? | Wedge | Lever | Screw | Pulley
+pt: Um machado a rachar um tronco funciona como que máquina simples? | Cunha | Alavanca | Parafuso | Roldana
+es: Un hacha que parte un tronco funciona como ¿qué máquina simple? | Cuña | Palanca | Tornillo | Polea
+
+en: In a petrol engine, which part ignites the mixture of air and fuel? | Spark plug | Piston | Radiator | Fuel injector
+pt: Num motor a gasolina, que peça inflama a mistura de ar e combustível? | Vela | Pistão | Radiador | Injetor
+es: En un motor de gasolina, ¿qué pieza enciende la mezcla de aire y combustible? | Bujía | Pistón | Radiador | Inyector
+
+en: Which dashboard instrument shows a car's speed? | Speedometer | Odometer | Rev counter | Fuel gauge
+pt: Que instrumento do painel de um carro mostra a velocidade? | Velocímetro | Conta-quilómetros | Conta-rotações | Indicador de combustível
+es: ¿Qué instrumento del salpicadero indica la velocidad del coche? | Velocímetro | Cuentakilómetros | Cuentarrevoluciones | Indicador de combustible
+
+en: Newton's third law: for every action there is an equal and opposite... | Reaction | Force | Inertia | Acceleration
+pt: Terceira lei de Newton: a toda a ação corresponde uma... igual e oposta | Reação | Força | Inércia | Aceleração
+es: Tercera ley de Newton: a toda acción le corresponde una... igual y opuesta | Reacción | Fuerza | Inercia | Aceleración
+
+en: What is a bicycle for two riders, one behind the other, called? | Tandem | Tricycle | Unicycle | BMX
+pt: Como se chama uma bicicleta para duas pessoas, uma atrás da outra? | Tandem | Triciclo | Monociclo | BMX
+es: ¿Cómo se llama una bicicleta para dos personas, una detrás de otra? | Tándem | Triciclo | Monociclo | BMX
+
+en: Which simple machine is used to raise a flag up a flagpole? | Pulley | Wedge | Screw | Inclined plane
+pt: Que máquina simples se usa para içar uma bandeira num mastro? | Roldana | Cunha | Parafuso | Plano inclinado
+es: ¿Qué máquina simple se usa para izar una bandera en un mástil? | Polea | Cuña | Tornillo | Plano inclinado
+
+en: "Give me a place to stand and I will move the Earth." Archimedes said it of which machine? | Lever | Pulley | Screw | Wheel
+pt: "Dai-me um ponto de apoio e moverei o mundo." Arquimedes disse-o de que máquina? | Alavanca | Roldana | Parafuso | Roda
+es: "Dadme un punto de apoyo y moveré el mundo." ¿De qué máquina hablaba Arquímedes? | Palanca | Polea | Tornillo | Rueda
+
+en: On a car's dashboard, what does "rpm" stand for? | Revolutions per minute | Rotations per metre | Range per minute | Revolutions per mile
+pt: No painel de um carro, o que significa "rpm"? | Rotações por minuto | Rotações por metro | Rendimento por minuto | Rotações por milha
+es: En el salpicadero de un coche, ¿qué significa "rpm"? | Revoluciones por minuto | Revoluciones por metro | Rendimiento por minuto | Revoluciones por milla
+
+en: What do ball bearings mainly reduce? | Friction | Weight | Air resistance | Speed
+pt: O que reduzem principalmente os rolamentos de esferas? | Atrito | Peso | Resistência do ar | Velocidade
+es: ¿Qué reducen principalmente los rodamientos de bolas? | Rozamiento | Peso | Resistencia del aire | Velocidad
+
+en: Which fuel did most steam locomotives burn to boil their water? | Coal | Petrol | Diesel | Natural gas
+pt: Que combustível queimava a maioria das locomotivas a vapor para ferver a água? | Carvão | Gasolina | Gasóleo | Gás natural
+es: ¿Qué combustible quemaba la mayoría de las locomotoras de vapor para hervir el agua? | Carbón | Gasolina | Gasóleo | Gas natural
+
+en: What does a car's ABS system prevent? | Wheels locking when braking | Engine overheating | Flat tyres | Flat battery
+pt: O que evita o sistema ABS de um carro? | Bloqueio das rodas ao travar | Sobreaquecimento do motor | Pneus furados | Bateria descarregada
+es: ¿Qué evita el sistema ABS de un coche? | Bloqueo de ruedas al frenar | Sobrecalentamiento del motor | Pinchazos | Batería descargada
+
+en: Who built the first pendulum clock, in 1656? | Christiaan Huygens | Galileo Galilei | Robert Hooke | Isaac Newton
+pt: Quem construiu o primeiro relógio de pêndulo, em 1656? | Christiaan Huygens | Galileu Galilei | Robert Hooke | Isaac Newton
+es: ¿Quién construyó el primer reloj de péndulo, en 1656? | Christiaan Huygens | Galileo Galilei | Robert Hooke | Isaac Newton
+
+en: In a four-stroke engine, which stroke comes right after intake? | Compression | Power | Exhaust | Ignition
+pt: Num motor a quatro tempos, que tempo vem logo a seguir à admissão? | Compressão | Expansão | Escape | Ignição
+es: En un motor de cuatro tiempos, ¿qué tiempo viene justo después de la admisión? | Compresión | Explosión | Escape | Encendido
+
+en: Who patented the Motorwagen in 1886, often called the first modern car? | Karl Benz | Henry Ford | Gottlieb Daimler | Rudolf Diesel
+pt: Quem patenteou em 1886 o Motorwagen, muitas vezes considerado o primeiro automóvel moderno? | Karl Benz | Henry Ford | Gottlieb Daimler | Rudolf Diesel
+es: ¿Quién patentó en 1886 el Motorwagen, a menudo considerado el primer automóvil moderno? | Karl Benz | Henry Ford | Gottlieb Daimler | Rudolf Diesel
+
+en: Which German inventor gave his name to the cycle of the four-stroke petrol engine? | Nikolaus Otto | Rudolf Diesel | Karl Benz | Gottlieb Daimler
+pt: Que inventor alemão deu o nome ao ciclo do motor a gasolina de quatro tempos? | Nikolaus Otto | Rudolf Diesel | Karl Benz | Gottlieb Daimler
+es: ¿Qué inventor alemán dio nombre al ciclo del motor de gasolina de cuatro tiempos? | Nikolaus Otto | Rudolf Diesel | Karl Benz | Gottlieb Daimler
+
+en: Which engine ignites its fuel just by compressing the air, with no spark? | Diesel engine | Petrol engine | Steam engine | Gas turbine
+pt: Que motor inflama o combustível só por compressão do ar, sem faísca? | Motor diesel | Motor a gasolina | Máquina a vapor | Turbina a gás
+es: ¿Qué motor enciende el combustible solo comprimiendo el aire, sin chispa? | Motor diésel | Motor de gasolina | Máquina de vapor | Turbina de gas
+
+en: Which part turns the pistons' up-and-down motion into rotation? | Crankshaft | Camshaft | Gearbox | Flywheel
+pt: Que peça transforma o sobe e desce dos pistões em rotação? | Cambota | Árvore de cames | Caixa de velocidades | Volante do motor
+es: ¿Qué pieza convierte el sube y baja de los pistones en giro? | Cigüeñal | Árbol de levas | Caja de cambios | Volante de inercia
+
+en: What spins the turbine of a car's turbocharger? | Exhaust gases | Fan belt | Fuel pump | Battery
+pt: O que faz girar a turbina do turbo de um carro? | Gases de escape | Correia da ventoinha | Bomba de combustível | Bateria
+es: ¿Qué hace girar la turbina del turbo de un coche? | Gases de escape | Correa del ventilador | Bomba de combustible | Batería
+
+en: In a bend, what does a car's differential let the driven wheels do? | Turn at different speeds | Lock together | Point opposite ways | Brake one at a time
+pt: Numa curva, o que deixa o diferencial de um carro fazer às rodas motrizes? | Rodar a velocidades diferentes | Ficar bloqueadas juntas | Apontar para lados opostos | Travar uma de cada vez
+es: En una curva, ¿qué permite el diferencial de un coche a las ruedas motrices? | Girar a distinta velocidad | Bloquearse juntas | Apuntar a lados opuestos | Frenar de una en una
+
+en: In which SI unit is an engine's torque measured? | Newton-metre | Watt | Pascal | Newton per second
+pt: Em que unidade do SI se mede o binário de um motor? | Newton-metro | Watt | Pascal | Newton por segundo
+es: ¿En qué unidad del SI se mide el par de un motor? | Newton-metro | Vatio | Pascal | Newton por segundo
+
+en: Pascal's principle, on pressure in liquids, is the basis of which car system? | Hydraulic brakes | Airbags | Headlights | Exhaust
+pt: O princípio de Pascal, sobre a pressão nos líquidos, é a base de que sistema do carro? | Travões hidráulicos | Airbags | Faróis | Escape
+es: El principio de Pascal, sobre la presión en los líquidos, es la base de ¿qué sistema del coche? | Frenos hidráulicos | Airbags | Faros | Escape
+
+en: In 1817, Karl Drais built a forerunner of the bicycle. What did it lack? | Pedals | Wheels | Handlebars | A saddle
+pt: Em 1817, Karl Drais construiu um antepassado da bicicleta. O que lhe faltava? | Pedais | Rodas | Guiador | Selim
+es: En 1817, Karl Drais construyó un antepasado de la bicicleta. ¿Qué le faltaba? | Pedales | Ruedas | Manillar | Sillín
+
+en: Roughly how many watts is one horsepower? | About 750 | About 75 | About 250 | About 7500
+pt: Aproximadamente, quantos watts tem um cavalo-vapor? | Cerca de 750 | Cerca de 75 | Cerca de 250 | Cerca de 7500
+es: ¿Aproximadamente cuántos vatios tiene un caballo de vapor? | Unos 750 | Unos 75 | Unos 250 | Unos 7500
+
+en: Which law says a spring stretches in proportion to the force pulling it? | Hooke's law | Boyle's law | Ohm's law | Snell's law
+pt: Que lei diz que uma mola estica em proporção à força que a puxa? | Lei de Hooke | Lei de Boyle | Lei de Ohm | Lei de Snell
+es: ¿Qué ley dice que un muelle se estira en proporción a la fuerza que tira de él? | Ley de Hooke | Ley de Boyle | Ley de Ohm | Ley de Snell
+
+en: For small swings, what sets how long each swing of a pendulum takes? | Its length | Its mass | Its material | How hard you push it
+pt: Em oscilações pequenas, o que determina quanto demora cada oscilação de um pêndulo? | O seu comprimento | A sua massa | O seu material | A força do empurrão
+es: En oscilaciones pequeñas, ¿qué determina cuánto tarda cada oscilación de un péndulo? | Su longitud | Su masa | Su material | La fuerza del empujón
+
+en: Which engine, used by Mazda in the RX-7, has a triangular rotor instead of pistons? | Wankel engine | Stirling engine | Boxer engine | V8 engine
+pt: Que motor, usado pela Mazda no RX-7, tem um rotor triangular em vez de pistões? | Motor Wankel | Motor Stirling | Motor boxer | Motor V8
+es: ¿Qué motor, usado por Mazda en el RX-7, tiene un rotor triangular en lugar de pistones? | Motor Wankel | Motor Stirling | Motor bóxer | Motor V8
+
+en: On a bike, which front and rear cogs make climbing a steep hill easiest? | Small front, big rear | Big front, small rear | Big front, big rear | Small front, small rear
+pt: Numa bicicleta, que mudanças tornam mais fácil subir uma rampa íngreme? | Prato pequeno, carreto grande | Prato grande, carreto pequeno | Prato grande, carreto grande | Prato pequeno, carreto pequeno
+es: En una bici, ¿qué combinación hace más fácil subir una cuesta empinada? | Plato pequeño, piñón grande | Plato grande, piñón pequeño | Plato grande, piñón grande | Plato pequeño, piñón pequeño
+
+en: A 10-tooth gear drives a 30-tooth gear. How does the big gear turn? | 3 times slower | 3 times faster | At the same speed | 10 times slower
+pt: Uma roda dentada de 10 dentes faz girar outra de 30. Como gira a grande? | 3 vezes mais devagar | 3 vezes mais depressa | À mesma velocidade | 10 vezes mais devagar
+es: Un engranaje de 10 dientes mueve otro de 30. ¿Cómo gira el grande? | 3 veces más despacio | 3 veces más rápido | A la misma velocidad | 10 veces más despacio
+
+en: At the 1900 Paris World's Fair, a Diesel engine was shown running on which fuel? | Peanut oil | Olive oil | Whale oil | Sunflower oil
+pt: Na Exposição Universal de Paris de 1900, um motor diesel funcionou com que combustível? | Óleo de amendoim | Azeite | Óleo de baleia | Óleo de girassol
+es: En la Exposición Universal de París de 1900, ¿con qué combustible funcionó un motor diésel? | Aceite de cacahuete | Aceite de oliva | Aceite de ballena | Aceite de girasol
+
+en: Which Scottish-born vet patented a pneumatic tyre in 1888, first made for his son's tricycle? | John Boyd Dunlop | Charles Goodyear | André Michelin | Robert Bosch
+pt: Que veterinário nascido na Escócia patenteou em 1888 um pneu com ar, feito para o triciclo do filho? | John Boyd Dunlop | Charles Goodyear | André Michelin | Robert Bosch
+es: ¿Qué veterinario nacido en Escocia patentó en 1888 un neumático con aire, hecho para el triciclo de su hijo? | John Boyd Dunlop | Charles Goodyear | André Michelin | Robert Bosch
+
+en: In a mechanical clock, which mechanism lets the gears advance in steps, making the "tick"? | Escapement | Mainspring | Crown | Hands
+pt: Num relógio mecânico, que mecanismo deixa as engrenagens avançar aos saltos, fazendo o "tique"? | Escape | Mola real | Coroa | Ponteiros
+es: En un reloj mecánico, ¿qué mecanismo deja avanzar los engranajes a saltos, haciendo el "tic"? | Escape | Muelle real | Corona | Agujas
+
+en: When Lisbon's Santa Justa Lift opened in 1902, what powered it? | Steam | Electricity | Water counterweights | Horses
+pt: Quando o Elevador de Santa Justa, em Lisboa, abriu em 1902, o que o movia? | Vapor | Eletricidade | Contrapesos de água | Cavalos
+es: Cuando el Elevador de Santa Justa, en Lisboa, abrió en 1902, ¿qué lo movía? | Vapor | Electricidad | Contrapesos de agua | Caballos
+
+en: Which surname is linked to "Rocket", the famous steam locomotive of 1829? | Stephenson | Trevithick | Brunel | Fulton
+pt: Que apelido está ligado à "Rocket", a famosa locomotiva a vapor de 1829? | Stephenson | Trevithick | Brunel | Fulton
+es: ¿Qué apellido está ligado a la "Rocket", la famosa locomotora de vapor de 1829? | Stephenson | Trevithick | Brunel | Fulton
+
+en: Which device used two spinning balls to keep early steam engines at a steady speed? | Centrifugal governor | Flywheel | Safety valve | Condenser
+pt: Que dispositivo usava duas bolas a girar para manter constante a velocidade das máquinas a vapor? | Regulador centrífugo | Volante | Válvula de segurança | Condensador
+es: ¿Qué dispositivo usaba dos bolas giratorias para mantener constante la velocidad de las máquinas de vapor? | Regulador centrífugo | Volante de inercia | Válvula de seguridad | Condensador

@@ -1,0 +1,159 @@
+en: By tradition, what must whoever gets the fava in the bolo-rei do? | Pay for the next bolo-rei | Wash the dishes | Make a wish | Kiss everyone at the table
+pt: Segundo a tradição, o que tem de fazer quem encontra a fava no bolo-rei? | Pagar o próximo bolo-rei | Lavar a loiça | Pedir um desejo | Beijar todos à mesa
+es: Según la tradición, ¿qué debe hacer quien encuentra el haba en el bolo-rei? | Pagar el próximo bolo-rei | Fregar los platos | Pedir un deseo | Besar a todos en la mesa
+
+en: What do the Portuguese roast at the magusto of São Martinho? | Chestnuts | Acorns | Pine nuts | Walnuts
+pt: O que se assa no magusto de São Martinho? | Castanhas | Bolotas | Pinhões | Nozes
+es: ¿Qué se asa en el magusto de San Martín, en Portugal? | Castañas | Bellotas | Piñones | Nueces
+
+en: What do the Portuguese traditionally eat at each of the twelve strokes of midnight on New Year's Eve? | Raisins | Almonds | Figs | Olives
+pt: O que se come tradicionalmente em Portugal a cada uma das doze badaladas da meia-noite de Ano Novo? | Passas | Amêndoas | Figos | Azeitonas
+es: ¿Qué se come tradicionalmente en Portugal con cada una de las doce campanadas de Nochevieja? | Pasas | Almendras | Higos | Aceitunas
+
+en: For luck, which foot should you step into the new year with, as the Portuguese say? | The right foot | The left foot | Both feet together | Barefoot
+pt: Para dar sorte, com que pé se deve entrar no Ano Novo? | Com o pé direito | Com o pé esquerdo | Com os dois pés juntos | Descalço
+es: Para dar suerte, ¿con qué pie se debe entrar en el Año Nuevo, según los portugueses? | Con el pie derecho | Con el pie izquierdo | Con los dos pies juntos | Descalzo
+
+en: What Easter bread, sometimes with whole eggs baked in, do godparents give their godchildren? | Folar | Bolo-rei | Broa de milho | Bolo de arroz
+pt: Que pão da Páscoa, às vezes com ovos inteiros cozidos lá dentro, dão os padrinhos aos afilhados? | Folar | Bolo-rei | Broa de milho | Bolo de arroz
+es: ¿Qué pan de Pascua, a veces con huevos enteros cocidos dentro, regalan los padrinos a sus ahijados en Portugal? | Folar | Bolo-rei | Broa de milho | Bolo de arroz
+
+en: On which day of May do the great pilgrimages to Fátima take place? | 13 May | 1 May | 15 May | 31 May
+pt: Em que dia de maio se realiza a grande peregrinação a Fátima? | 13 de maio | 1 de maio | 15 de maio | 31 de maio
+es: ¿Qué día de mayo se celebra la gran peregrinación a Fátima? | 13 de mayo | 1 de mayo | 15 de mayo | 31 de mayo
+
+en: What long black garment is part of the Portuguese student's academic dress? | A cape | A toga | A raincoat | A poncho
+pt: Que peça preta e comprida faz parte do traje académico português? | A capa | A toga | A gabardina | O poncho
+es: ¿Qué prenda negra y larga forma parte del traje académico portugués? | La capa | La toga | La gabardina | El poncho
+
+en: What is the Christmas Eve midnight mass called in Portugal? | Missa do Galo | Missa das Velas | Missa do Pastor | Missa da Estrela
+pt: Como se chama a missa da meia-noite de 24 de dezembro? | Missa do Galo | Missa das Velas | Missa do Pastor | Missa da Estrela
+es: ¿Cómo se llama en Portugal la misa de medianoche del 24 de diciembre? | Missa do Galo | Missa das Velas | Missa do Pastor | Missa da Estrela
+
+en: Which fried Christmas dough balls are named after what you have while sleeping (in Portuguese)? | Sonhos | Filhoses | Coscorões | Azevias
+pt: Que bolinhos fritos de Natal têm o nome do que temos enquanto dormimos? | Sonhos | Filhoses | Coscorões | Azevias
+es: ¿Qué buñuelos fritos de Navidad se llaman como lo que tenemos al dormir (en portugués)? | Sonhos | Filhoses | Coscorões | Azevias
+
+en: Which Christmas sweet is bread soaked in milk and egg, fried, then coated in sugar and cinnamon? | Rabanadas | Filhoses | Coscorões | Azevias
+pt: Que doce de Natal é pão embebido em leite e ovo, frito e passado por açúcar e canela? | Rabanadas | Filhoses | Coscorões | Azevias
+es: ¿Qué dulce navideño portugués es pan empapado en leche y huevo, frito y rebozado en azúcar y canela? | Rabanadas | Filhoses | Coscorões | Azevias
+
+en: On which day do Portuguese children go door to door asking for "Pão-por-Deus"? | 1 November | 31 October | 2 November | 11 November
+pt: Em que dia as crianças portuguesas vão de porta em porta pedir o "Pão-por-Deus"? | 1 de novembro | 31 de outubro | 2 de novembro | 11 de novembro
+es: ¿Qué día van los niños portugueses de puerta en puerta pidiendo el "Pão-por-Deus"? | 1 de noviembre | 31 de octubre | 2 de noviembre | 11 de noviembre
+
+en: In Lisbon's June festivities, what potted herb is given with a paper flower and a love verse? | Basil (manjerico) | Rosemary | Parsley | Mint
+pt: Nos Santos Populares de Lisboa, que planta em vaso se oferece com um cravo de papel e uma quadra? | Manjerico | Alecrim | Salsa | Hortelã
+es: En las fiestas de junio de Lisboa, ¿qué planta en maceta se regala con una flor de papel y un verso de amor? | Albahaca (manjerico) | Romero | Perejil | Hierbabuena
+
+en: By tradition, how many skirts do the women of Nazaré wear? | Seven | Three | Five | Nine
+pt: Segundo a tradição, quantas saias usam as mulheres da Nazaré? | Sete | Três | Cinco | Nove
+es: Según la tradición, ¿cuántas faldas llevan las mujeres de Nazaré? | Siete | Tres | Cinco | Nueve
+
+en: Complete the Portuguese saying: "Em abril, ..." | águas mil | flores mil | ventos mil | sóis mil
+pt: Complete o ditado: "Em abril, ..." | águas mil | flores mil | ventos mil | sóis mil
+es: Completa el refrán portugués: "Em abril, ..." | águas mil | flores mil | ventos mil | sóis mil
+
+en: The pauliteiros of Miranda do Douro dance while striking what together? | Wooden sticks | Swords | Tambourines | Castanets
+pt: Os pauliteiros de Miranda do Douro dançam enquanto batem o quê uns nos outros? | Paus de madeira | Espadas | Pandeiretas | Castanholas
+es: Los pauliteiros de Miranda do Douro bailan mientras entrechocan ¿qué? | Palos de madera | Espadas | Panderetas | Castañuelas
+
+en: What is the version of the bolo-rei with nuts but no candied fruit called? | Bolo-rainha | Bolo-príncipe | Bolo-real | Bolo-infanta
+pt: Como se chama a versão do bolo-rei com frutos secos mas sem fruta cristalizada? | Bolo-rainha | Bolo-príncipe | Bolo-real | Bolo-infanta
+es: ¿Cómo se llama la versión del bolo-rei con frutos secos pero sin fruta confitada? | Bolo-rainha | Bolo-príncipe | Bolo-real | Bolo-infanta
+
+en: On Easter Sunday in the north, what does the "compasso" bring into homes for the family to kiss? | A crucifix | A candle | An image of Our Lady | An olive branch
+pt: No domingo de Páscoa, no Norte, o que traz o compasso às casas para a família beijar? | Um crucifixo | Uma vela | Uma imagem de Nossa Senhora | Um ramo de oliveira
+es: El domingo de Pascua, en el norte de Portugal, ¿qué lleva el "compasso" a las casas para que la familia lo bese? | Un crucifijo | Una vela | Una imagen de la Virgen | Una rama de olivo
+
+en: What do groups in Portugal sing door to door in early January, wishing a happy new year? | The Janeiras | The Marchas | The Desgarradas | The Modinhas
+pt: O que se canta de porta em porta no início de janeiro, a desejar um bom ano? | As Janeiras | As Marchas | As Desgarradas | As Modinhas
+es: ¿Qué se canta en Portugal de puerta en puerta a principios de enero, deseando un buen año? | Las Janeiras | Las Marchas | Las Desgarradas | Las Modinhas
+
+en: In the Queima das Fitas parade, finalists wear a top hat and carry what? | A cane | An umbrella | A fan | A sword
+pt: No cortejo da Queima das Fitas, os finalistas usam cartola e levam o quê? | Uma bengala | Um guarda-chuva | Um leque | Uma espada
+es: En el desfile de la Queima das Fitas, los estudiantes de último curso llevan chistera y ¿qué más? | Un bastón | Un paraguas | Un abanico | Una espada
+
+en: In Tomar's Festa dos Tabuleiros, girls carry on their heads tall stacks of what? | Bread | Fruit | Candles | Pottery
+pt: Na Festa dos Tabuleiros, em Tomar, as raparigas levam à cabeça altas pilhas de quê? | Pão | Fruta | Velas | Loiça
+es: En la Festa dos Tabuleiros de Tomar, las chicas llevan sobre la cabeza altas pilas de ¿qué? | Pan | Fruta | Velas | Loza
+
+en: The Romaria da Senhora da Agonia, with its gold-laden traditional dress, is held in which city? | Viana do Castelo | Braga | Ponte de Lima | Guimarães
+pt: A Romaria da Senhora da Agonia, com os trajes cobertos de ouro, é em que cidade? | Viana do Castelo | Braga | Ponte de Lima | Guimarães
+es: La Romaria da Senhora da Agonia, con sus trajes cubiertos de oro, se celebra en ¿qué ciudad? | Viana do Castelo | Braga | Ponte de Lima | Guimarães
+
+en: What silver object is the main symbol of the Holy Spirit festivals in the Azores? | A crown | A chalice | A sword | A bell
+pt: Que objeto de prata é o grande símbolo das Festas do Espírito Santo nos Açores? | A coroa | O cálice | A espada | O sino
+es: ¿Qué objeto de plata es el gran símbolo de las fiestas del Espíritu Santo en las Azores? | La corona | El cáliz | La espada | La campana
+
+en: Which Azorean island is famous for the "tourada à corda", a bull run on a rope through the streets? | Terceira | São Miguel | Faial | Flores
+pt: Que ilha açoriana é famosa pela tourada à corda? | Terceira | São Miguel | Faial | Flores
+es: ¿Qué isla de las Azores es famosa por la "tourada à corda", con el toro atado a una cuerda por las calles? | Terceira | São Miguel | Faial | Flores
+
+en: Where is the Festa da Flor held every spring, with a big flower parade? | Funchal | Ponta Delgada | Angra do Heroísmo | Faro
+pt: Onde se realiza todas as primaveras a Festa da Flor, com um grande cortejo de flores? | Funchal | Ponta Delgada | Angra do Heroísmo | Faro
+es: ¿Dónde se celebra cada primavera la Festa da Flor, con un gran desfile de flores? | Funchal | Ponta Delgada | Angra do Heroísmo | Faro
+
+en: In the north, what is the dish of Christmas Eve leftovers fried up on Christmas Day called? | Roupa-velha | Migas | Açorda | Caldo verde
+pt: No Norte, como se chama o prato das sobras da Consoada salteadas no dia de Natal? | Roupa-velha | Migas | Açorda | Caldo verde
+es: En el norte de Portugal, ¿cómo se llama el plato de las sobras de Nochebuena salteadas el día de Navidad? | Roupa-velha | Migas | Açorda | Caldo verde
+
+en: In a Portuguese nativity scene, which figure is traditionally only added at midnight on Christmas Eve? | Baby Jesus | Saint Joseph | The donkey | The angel
+pt: No presépio, que figura só se coloca tradicionalmente à meia-noite de 24 de dezembro? | O Menino Jesus | São José | O burro | O anjo
+es: En el belén portugués, ¿qué figura se coloca tradicionalmente solo a medianoche del 24 de diciembre? | El Niño Jesús | San José | El burro | El ángel
+
+en: In Beira villages, what is the "madeiro" that burns in front of the church at Christmas? | A huge log bonfire | A giant candle | A straw doll | A paper lantern
+pt: Nas aldeias da Beira, o que é o "madeiro" que arde no adro da igreja pelo Natal? | Uma enorme fogueira de troncos | Uma vela gigante | Um boneco de palha | Um balão de papel
+es: En los pueblos de la Beira, ¿qué es el "madeiro" que arde ante la iglesia en Navidad? | Una enorme hoguera de troncos | Una vela gigante | Un muñeco de paja | Un farolillo de papel
+
+en: On 1 May, what yellow flowers are hung on doors and windows in many Portuguese villages? | Broom | Sunflowers | Marigolds | Mimosa
+pt: No 1.º de maio, que flores amarelas se põem nas portas e janelas em muitas aldeias? | Giestas | Girassóis | Malmequeres | Mimosas
+es: El 1 de mayo, ¿qué flores amarillas se cuelgan en puertas y ventanas en muchos pueblos portugueses? | Retama | Girasoles | Caléndulas | Mimosas
+
+en: Which town claims "the most Portuguese carnival in Portugal", with men dressed as "matrafonas"? | Torres Vedras | Ovar | Loulé | Sesimbra
+pt: Que cidade tem "o Carnaval mais português de Portugal", com homens vestidos de matrafonas? | Torres Vedras | Ovar | Loulé | Sesimbra
+es: ¿Qué ciudad presume del "carnaval más portugués de Portugal", con hombres vestidos de "matrafonas"? | Torres Vedras | Ovar | Loulé | Sesimbra
+
+en: The carnival of Lazarim, near Lamego, is famous for masks carved from what? | Wood | Cork | Clay | Tin
+pt: O Carnaval de Lazarim, perto de Lamego, é famoso pelas máscaras talhadas em quê? | Madeira | Cortiça | Barro | Lata
+es: El carnaval de Lazarim, cerca de Lamego, es famoso por sus máscaras talladas en ¿qué? | Madera | Corcho | Barro | Hojalata
+
+en: How is cante alentejano, UNESCO heritage since 2014, traditionally sung? | By a choir, no instruments | Solo, with a guitar | With bagpipes | With accordion and drum
+pt: Como se canta tradicionalmente o cante alentejano, património da UNESCO desde 2014? | Em coro, sem instrumentos | A solo, com guitarra | Com gaita de foles | Com acordeão e bombo
+es: ¿Cómo se canta tradicionalmente el cante alentejano, patrimonio de la UNESCO desde 2014? | En coro, sin instrumentos | Solo, con guitarra | Con gaita | Con acordeón y bombo
+
+en: Which lively dance, played on the accordion, is typical of the Algarve? | Corridinho | Vira | Fandango | Chula
+pt: Que dança animada, tocada ao acordeão, é típica do Algarve? | Corridinho | Vira | Fandango | Chula
+es: ¿Qué baile animado, tocado con acordeón, es típico del Algarve? | Corridinho | Vira | Fandango | Chula
+
+en: In Minho, what did a young woman embroider with love verses to give her sweetheart? | A handkerchief | An apron | A shirt | A pillowcase
+pt: No Minho, o que bordava uma rapariga com versos de amor para oferecer ao namorado? | Um lenço | Um avental | Uma camisa | Uma fronha
+es: En el Miño portugués, ¿qué bordaba una joven con versos de amor para regalar a su novio? | Un pañuelo | Un delantal | Una camisa | Una funda de almohada
+
+en: Which Portuguese carnival, with its fringed and masked caretos, became UNESCO heritage in 2019? | Podence | Torres Vedras | Ovar | Lazarim
+pt: Que Carnaval português, com os seus caretos de franjas e máscara, foi declarado património da UNESCO em 2019? | Podence | Torres Vedras | Ovar | Lazarim
+es: ¿Qué carnaval portugués, con sus caretos de flecos y máscara, fue declarado patrimonio de la UNESCO en 2019? | Podence | Torres Vedras | Ovar | Lazarim
+
+en: In Madeira, what are the nine dawn masses before Christmas called? | Missas do Parto | Missas do Galo | Missas das Almas | Missas da Aurora
+pt: Na Madeira, como se chamam as nove missas de madrugada antes do Natal? | Missas do Parto | Missas do Galo | Missas das Almas | Missas da Aurora
+es: En Madeira, ¿cómo se llaman las nueve misas de madrugada antes de Navidad? | Missas do Parto | Missas do Galo | Missas das Almas | Missas da Aurora
+
+en: The Festa das Cruzes, held in early May, is a big festival in which Minho town? | Barcelos | Braga | Ponte de Lima | Guimarães
+pt: A Festa das Cruzes, no início de maio, é uma grande festa de que cidade minhota? | Barcelos | Braga | Ponte de Lima | Guimarães
+es: La Festa das Cruzes, a principios de mayo, es una gran fiesta de ¿qué ciudad del Miño portugués? | Barcelos | Braga | Ponte de Lima | Guimarães
+
+en: The "Dia da Espiga", when people pick wheat ears and wild flowers for luck, falls on which feast? | Ascension Thursday | Palm Sunday | Corpus Christi | Good Friday
+pt: O Dia da Espiga, em que se apanham espigas e flores do campo para dar sorte, é em que dia? | Quinta-feira da Ascensão | Domingo de Ramos | Corpo de Deus | Sexta-feira Santa
+es: El "Dia da Espiga", cuando se recogen espigas y flores silvestres para la suerte, cae en ¿qué fiesta? | Jueves de la Ascensión | Domingo de Ramos | Corpus Christi | Viernes Santo
+
+en: The colourful clay figurines listed by UNESCO in 2017 come from which Alentejo town? | Estremoz | Évora | Beja | Elvas
+pt: Os bonecos de barro coloridos, património da UNESCO desde 2017, são de que cidade alentejana? | Estremoz | Évora | Beja | Elvas
+es: Las coloridas figuritas de barro, patrimonio de la UNESCO desde 2017, son de ¿qué ciudad del Alentejo? | Estremoz | Évora | Beja | Elvas
+
+en: The great festival of Senhor Santo Cristo dos Milagres is held in which Azorean city? | Ponta Delgada | Angra do Heroísmo | Horta | Praia da Vitória
+pt: A grande festa do Senhor Santo Cristo dos Milagres realiza-se em que cidade açoriana? | Ponta Delgada | Angra do Heroísmo | Horta | Praia da Vitória
+es: La gran fiesta del Senhor Santo Cristo dos Milagres se celebra en ¿qué ciudad de las Azores? | Ponta Delgada | Angra do Heroísmo | Horta | Praia da Vitória
+
+en: When is the "Serração da Velha", the mock sawing of an old woman, traditionally held? | Mid-Lent | Christmas Eve | São João's night | After the grape harvest
+pt: Quando se faz tradicionalmente a Serração da Velha? | A meio da Quaresma | Na véspera de Natal | Na noite de São João | Depois das vindimas
+es: ¿Cuándo se celebra tradicionalmente la "Serração da Velha", en la que se sierra a una vieja de mentira? | A mitad de Cuaresma | En Nochebuena | En la noche de San Juan | Tras la vendimia

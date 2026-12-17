@@ -1,0 +1,155 @@
+en: What is the "lead" in a pencil actually made of? | Graphite | Lead | Tin | Talc
+pt: De que é feita, na verdade, a "mina" de um lápis? | Grafite | Chumbo | Estanho | Talco
+es: ¿De qué está hecha realmente la "mina" de un lápiz? | Grafito | Plomo | Estaño | Talco
+
+en: What are the rock formations that hang down from a cave's ceiling called? | Stalactites | Stalagmites | Geodes | Dunes
+pt: Como se chamam as formações que pendem do teto de uma gruta? | Estalactites | Estalagmites | Geodes | Dunas
+es: ¿Cómo se llaman las formaciones que cuelgan del techo de una cueva? | Estalactitas | Estalagmitas | Geodas | Dunas
+
+en: Which is the thinnest layer of the Earth? | Crust | Mantle | Outer core | Inner core
+pt: Qual é a camada mais fina da Terra? | Crosta | Manto | Núcleo externo | Núcleo interno
+es: ¿Cuál es la capa más delgada de la Tierra? | Corteza | Manto | Núcleo externo | Núcleo interno
+
+en: In 2021, a long volcanic eruption struck which Canary Island? | La Palma | Tenerife | Lanzarote | Gran Canaria
+pt: Em 2021, uma longa erupção vulcânica atingiu que ilha das Canárias? | La Palma | Tenerife | Lanzarote | Grã-Canária
+es: En 2021, ¿qué isla canaria sufrió una larga erupción volcánica? | La Palma | Tenerife | Lanzarote | Gran Canaria
+
+en: What is fossilised tree resin, sometimes with insects trapped inside, called? | Amber | Jet | Coral | Obsidian
+pt: Como se chama a resina de árvore fossilizada, por vezes com insetos lá dentro? | Âmbar | Azeviche | Coral | Obsidiana
+es: ¿Cómo se llama la resina de árbol fosilizada, a veces con insectos atrapados dentro? | Ámbar | Azabache | Coral | Obsidiana
+
+en: Which dark rock, split into thin sheets, was used for school blackboards and roof tiles? | Slate | Granite | Marble | Pumice
+pt: Que rocha escura, que se divide em placas finas, servia para quadros de escola e telhados? | Ardósia | Granito | Mármore | Pedra-pomes
+es: ¿Qué roca oscura, que se separa en láminas finas, se usaba para encerados y tejados? | Pizarra | Granito | Mármol | Piedra pómez
+
+en: Which volcanic rock is so full of air bubbles that it can float on water? | Pumice | Obsidian | Granite | Basalt
+pt: Que rocha vulcânica tem tantas bolhas de ar que consegue flutuar na água? | Pedra-pomes | Obsidiana | Granito | Basalto
+es: ¿Qué roca volcánica tiene tantas burbujas de aire que puede flotar en el agua? | Piedra pómez | Obsidiana | Granito | Basalto
+
+en: Many of Porto's old buildings, its cathedral included, are built of which rock? | Granite | Marble | Limestone | Basalt
+pt: Muitos edifícios antigos do Porto, incluindo a Sé, são feitos de que rocha? | Granito | Mármore | Calcário | Basalto
+es: ¿De qué roca están hechos muchos edificios antiguos de Oporto, incluida su catedral? | Granito | Mármol | Caliza | Basalto
+
+en: What is the belt of volcanoes and earthquakes around the Pacific Ocean called? | Ring of Fire | Ring of Ash | Circle of Lava | Belt of Smoke
+pt: Como se chama a cintura de vulcões e sismos à volta do oceano Pacífico? | Anel de Fogo | Anel de Cinza | Círculo de Lava | Faixa de Fumo
+es: ¿Cómo se llama el cinturón de volcanes y terremotos que rodea el océano Pacífico? | Anillo de Fuego | Anillo de Ceniza | Círculo de Lava | Franja de Humo
+
+en: Which active volcano towers over the east coast of Sicily? | Etna | Vesuvius | Stromboli | Hekla
+pt: Que vulcão ativo domina a costa leste da Sicília? | Etna | Vesúvio | Stromboli | Hekla
+es: ¿Qué volcán activo domina la costa este de Sicilia? | Etna | Vesubio | Estrómboli | Hekla
+
+en: The collision of India with Asia pushed up which mountain range? | Himalayas | Andes | Alps | Urals
+pt: A colisão da Índia com a Ásia ergueu que cordilheira? | Himalaias | Andes | Alpes | Urais
+es: ¿Qué cordillera levantó el choque de la India con Asia? | Himalaya | Andes | Alpes | Urales
+
+en: Roughly how old is the Earth? | 4.5 billion years | 450 million years | 45 million years | 13.8 billion years
+pt: Que idade tem, aproximadamente, a Terra? | 4,5 mil milhões de anos | 450 milhões de anos | 45 milhões de anos | 13,8 mil milhões de anos
+es: ¿Qué edad tiene, aproximadamente, la Tierra? | 4.500 millones de años | 450 millones de años | 45 millones de años | 13.800 millones de años
+
+en: Mauna Loa, one of the largest volcanoes on Earth, is in which US state? | Hawaii | Alaska | Washington | California
+pt: Em que estado dos EUA fica o Mauna Loa, um dos maiores vulcões da Terra? | Havai | Alasca | Washington | Califórnia
+es: ¿En qué estado de EE. UU. está el Mauna Loa, uno de los mayores volcanes de la Tierra? | Hawái | Alaska | Washington | California
+
+en: On which Azores island is the Furnas "cozido" stew cooked underground by volcanic heat? | São Miguel | Terceira | Pico | Faial
+pt: Em que ilha açoriana se faz o cozido das Furnas, cozinhado no calor vulcânico do solo? | São Miguel | Terceira | Pico | Faial
+es: ¿En qué isla de las Azores se cuece el "cozido" de Furnas bajo tierra con calor volcánico? | San Miguel | Terceira | Pico | Faial
+
+en: Which mineral is the softest on the Mohs scale? | Talc | Gypsum | Calcite | Mica
+pt: Qual é o mineral mais macio da escala de Mohs? | Talco | Gesso | Calcite | Mica
+es: ¿Cuál es el mineral más blando de la escala de Mohs? | Talco | Yeso | Calcita | Mica
+
+en: What is the scientific study and exploration of caves called? | Speleology | Petrology | Palaeontology | Hydrology
+pt: Como se chama o estudo e a exploração científica das grutas? | Espeleologia | Petrologia | Paleontologia | Hidrologia
+es: ¿Cómo se llama el estudio y la exploración científica de las cuevas? | Espeleología | Petrología | Paleontología | Hidrología
+
+en: Marble is a metamorphic rock formed from which rock? | Limestone | Granite | Basalt | Sandstone
+pt: O mármore é uma rocha metamórfica que se forma a partir de que rocha? | Calcário | Granito | Basalto | Arenito
+es: ¿A partir de qué roca se forma el mármol, una roca metamórfica? | Caliza | Granito | Basalto | Arenisca
+
+en: In which country can you snorkel in a crack between the North American and Eurasian plates? | Iceland | Norway | Ireland | Scotland
+pt: Em que país se pode mergulhar numa fenda entre as placas norte-americana e euroasiática? | Islândia | Noruega | Irlanda | Escócia
+es: ¿En qué país se puede bucear en una grieta entre las placas norteamericana y euroasiática? | Islandia | Noruega | Irlanda | Escocia
+
+en: In which country did the strongest earthquake ever recorded strike, in 1960? | Chile | Japan | Indonesia | USA
+pt: Em que país ocorreu, em 1960, o sismo mais forte alguma vez registado? | Chile | Japão | Indonésia | EUA
+es: ¿En qué país se produjo, en 1960, el terremoto más fuerte jamás registrado? | Chile | Japón | Indonesia | EE. UU.
+
+en: Sete Cidades, in the Azores, lies in a huge collapsed volcanic crater called a what? | Caldera | Fjord | Moraine | Delta
+pt: Como se chama a enorme cratera vulcânica abatida onde ficam as Sete Cidades, nos Açores? | Caldeira | Fiorde | Moreia | Delta
+es: ¿Cómo se llama el enorme cráter volcánico hundido donde está Sete Cidades, en las Azores? | Caldera | Fiordo | Morrena | Delta
+
+en: Which US volcano blew out its north side in a famous 1980 eruption? | Mount St. Helens | Mount Rainier | Mount Hood | Mount Shasta
+pt: Que vulcão dos EUA rebentou o seu flanco norte numa famosa erupção em 1980? | Monte Santa Helena | Monte Rainier | Monte Hood | Monte Shasta
+es: ¿Qué volcán de EE. UU. reventó su ladera norte en una famosa erupción en 1980? | Monte Santa Helena | Monte Rainier | Monte Hood | Monte Shasta
+
+en: Which Icelandic volcano's 2010 eruption grounded flights across Europe? | Eyjafjallajökull | Hekla | Katla | Askja
+pt: A erupção de que vulcão islandês deixou em terra os voos de toda a Europa em 2010? | Eyjafjallajökull | Hekla | Katla | Askja
+es: ¿Qué volcán islandés dejó en tierra los vuelos de toda Europa con su erupción de 2010? | Eyjafjallajökull | Hekla | Katla | Askja
+
+en: What is the point on the surface directly above an earthquake's origin called? | Epicentre | Hypocentre | Fault | Aftershock
+pt: Como se chama o ponto da superfície mesmo por cima da origem de um sismo? | Epicentro | Hipocentro | Falha | Réplica
+es: ¿Cómo se llama el punto de la superficie justo encima del origen de un terremoto? | Epicentro | Hipocentro | Falla | Réplica
+
+en: Which geological era is known as the "Age of Dinosaurs"? | Mesozoic | Palaeozoic | Cenozoic | Precambrian
+pt: Que era geológica é conhecida como a "Idade dos Dinossauros"? | Mesozoico | Paleozoico | Cenozoico | Pré-Câmbrico
+es: ¿Qué era geológica se conoce como la "Era de los Dinosaurios"? | Mesozoico | Paleozoico | Cenozoico | Precámbrico
+
+en: In which country is the Chicxulub crater, left by the asteroid linked to the dinosaurs' end? | Mexico | USA | Brazil | Cuba
+pt: Em que país fica a cratera de Chicxulub, deixada pelo asteroide ligado ao fim dos dinossauros? | México | EUA | Brasil | Cuba
+es: ¿En qué país está el cráter de Chicxulub, del asteroide ligado al fin de los dinosaurios? | México | EE. UU. | Brasil | Cuba
+
+en: Which Portuguese town, north of Lisbon, is famous for its dinosaur fossils and Dino Parque? | Lourinhã | Óbidos | Nazaré | Peniche
+pt: Que localidade, a norte de Lisboa, é famosa pelos fósseis de dinossauros e pelo Dino Parque? | Lourinhã | Óbidos | Nazaré | Peniche
+es: ¿Qué localidad portuguesa, al norte de Lisboa, es famosa por sus fósiles de dinosaurios y su Dino Parque? | Lourinhã | Óbidos | Nazaré | Peniche
+
+en: Which mineral is nicknamed "fool's gold"? | Pyrite | Mica | Galena | Quartz
+pt: Que mineral tem a alcunha de "ouro dos tolos"? | Pirite | Mica | Galena | Quartzo
+es: ¿Qué mineral es conocido como "el oro de los tontos"? | Pirita | Mica | Galena | Cuarzo
+
+en: Roughly how fast do tectonic plates move? | A few cm per year | A few metres per year | A few km per year | A few mm per century
+pt: A que velocidade se movem, aproximadamente, as placas tectónicas? | Alguns cm por ano | Alguns metros por ano | Alguns km por ano | Alguns mm por século
+es: ¿A qué velocidad se mueven, aproximadamente, las placas tectónicas? | Unos cm al año | Unos metros al año | Unos km al año | Unos mm por siglo
+
+en: Which layer of the Earth, made of liquid metal, generates its magnetic field? | Outer core | Inner core | Mantle | Crust
+pt: Que camada da Terra, feita de metal líquido, gera o seu campo magnético? | Núcleo externo | Núcleo interno | Manto | Crosta
+es: ¿Qué capa de la Tierra, de metal líquido, genera su campo magnético? | Núcleo externo | Núcleo interno | Manto | Corteza
+
+en: The Douro wine region's terraced vineyards grow mostly on which rock? | Schist | Granite | Limestone | Basalt
+pt: As vinhas em socalcos da região do Douro crescem sobretudo em que rocha? | Xisto | Granito | Calcário | Basalto
+es: ¿Sobre qué roca crecen sobre todo los viñedos en terrazas del Douro portugués? | Esquisto | Granito | Caliza | Basalto
+
+en: On which Spanish island are the Caves of Drach, with a large underground lake? | Majorca | Tenerife | Ibiza | Minorca
+pt: Em que ilha espanhola ficam as Grutas do Drach, com um grande lago subterrâneo? | Maiorca | Tenerife | Ibiza | Menorca
+es: ¿En qué isla están las Cuevas del Drach, con un gran lago subterráneo? | Mallorca | Tenerife | Ibiza | Menorca
+
+en: Which extinct sea creatures are found as giant fossils in Arouca, in northern Portugal? | Trilobites | Ammonites | Plesiosaurs | Megalodons
+pt: Que animais marinhos extintos aparecem como fósseis gigantes em Arouca, no norte de Portugal? | Trilobites | Amonites | Plesiossauros | Megalodontes
+es: ¿Qué animales marinos extintos aparecen como fósiles gigantes en Arouca, en el norte de Portugal? | Trilobites | Amonites | Plesiosaurios | Megalodones
+
+en: Ruby and sapphire are both varieties of which mineral? | Corundum | Beryl | Topaz | Quartz
+pt: O rubi e a safira são variedades de que mineral? | Corindo | Berilo | Topázio | Quartzo
+es: ¿De qué mineral son variedades el rubí y el zafiro? | Corindón | Berilo | Topacio | Cuarzo
+
+en: Near the Azores, how many major tectonic plates meet? | 3 | 2 | 5 | 7
+pt: Quantas grandes placas tectónicas se encontram perto dos Açores? | 3 | 2 | 5 | 7
+es: ¿Cuántas grandes placas tectónicas se encuentran cerca de las Azores? | 3 | 2 | 5 | 7
+
+en: On which Azores island did the Capelinhos volcano erupt in 1957–58? | Faial | Pico | São Miguel | Terceira
+pt: Em que ilha dos Açores entrou em erupção o vulcão dos Capelinhos, em 1957–58? | Faial | Pico | São Miguel | Terceira
+es: ¿En qué isla de las Azores entró en erupción el volcán de Capelinhos en 1957–58? | Faial | Pico | San Miguel | Terceira
+
+en: On the earthquake magnitude scale, one step up releases roughly how many times more energy? | About 32 times | About 10 times | About 2 times | About 100 times
+pt: Na escala de magnitude dos sismos, quantas vezes mais energia liberta, mais ou menos, um grau acima? | Cerca de 32 vezes | Cerca de 10 vezes | Cerca de 2 vezes | Cerca de 100 vezes
+es: En la escala de magnitud de los terremotos, ¿cuántas veces más energía libera, más o menos, un grado más? | Unas 32 veces | Unas 10 veces | Unas 2 veces | Unas 100 veces
+
+en: What hardness does quartz have on the Mohs scale? | 7 | 3 | 5 | 9
+pt: Que dureza tem o quartzo na escala de Mohs? | 7 | 3 | 5 | 9
+es: ¿Qué dureza tiene el cuarzo en la escala de Mohs? | 7 | 3 | 5 | 9
+
+en: Which geologist wrote "Principles of Geology", a book that deeply influenced Darwin? | Charles Lyell | James Hutton | Thomas Huxley | Alfred Wegener
+pt: Que geólogo escreveu "Princípios de Geologia", um livro que influenciou muito Darwin? | Charles Lyell | James Hutton | Thomas Huxley | Alfred Wegener
+es: ¿Qué geólogo escribió "Principios de geología", un libro que influyó mucho en Darwin? | Charles Lyell | James Hutton | Thomas Huxley | Alfred Wegener
+
+en: The Almadén mines, in Spain, were for centuries the world's main source of which metal? | Mercury | Silver | Tin | Gold
+pt: As minas de Almadén, em Espanha, foram durante séculos a principal fonte mundial de que metal? | Mercúrio | Prata | Estanho | Ouro
+es: ¿De qué metal fueron durante siglos las minas de Almadén la principal fuente mundial? | Mercurio | Plata | Estaño | Oro

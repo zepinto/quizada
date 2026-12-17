@@ -2,8 +2,12 @@ package com.zepinto.quizada
 
 import kotlin.random.Random
 
-/** The rounds a quiz can have. Those with a [file] are written questions; the others are made up by the game. */
-enum class Topic(val key: String, val emoji: String, val file: String? = null) {
+/**
+ * The rounds a quiz can have. Those with a [file] are written questions; the others are made up by the game. A [local]
+ * topic is about the country of the language played (traditions): it has one file per language, `<file>-<code>.txt`,
+ * and the host's language chooses which one is asked.
+ */
+enum class Topic(val key: String, val emoji: String, val file: String? = null, val local: Boolean = false) {
     MUSIC("music", "🎵"),
     FILM("film", "🎬", "film"),
     HISTORY("history", "🏛️", "history"),
@@ -17,6 +21,15 @@ enum class Topic(val key: String, val emoji: String, val file: String? = null) {
     ART("art", "🎨", "art"),
     TECH("tech", "💻", "tech"),
     PORTUGAL("portugal", "🇵🇹", "portugal"),
+    BRAZIL("brazil", "🇧🇷", "brazil"),
+    ASTRONOMY("astronomy", "🔭", "astronomy"),
+    OCEAN("ocean", "🌊", "ocean"),
+    WEATHER("weather", "⛅", "weather"),
+    GEOLOGY("geology", "🌋", "geology"),
+    COMPUTING("computing", "🖥️", "computing"),
+    MECHANICS("mechanics", "⚙️", "mechanics"),
+    ELECTRONICS("electronics", "🔌", "electronics"),
+    TRADITIONS("traditions", "🎉", "traditions", local = true),
     GENERAL("general", "🧠", "general"),
     MATHS("maths", "🧮");
 
@@ -248,8 +261,13 @@ class QuestionSource(
     private val countries: List<Country>,
     private val films: List<Film> = emptyList(),
     private val rng: Random = Random.Default,
+    /** The questions of the [Topic.local] topics, for each language. */
+    private val local: Map<Lang, Map<Topic, List<Question>>> = emptyMap(),
 ) {
     private val used = HashSet<String>()
+
+    /** The host's language: it chooses the country of the [Topic.local] topics. */
+    var lang: Lang = Lang.EN
 
     fun count(topic: Topic): Int = written[topic]?.size ?: 0
 
@@ -263,7 +281,7 @@ class QuestionSource(
     }
 
     private fun written(topic: Topic): Question? {
-        val all = written[topic].orEmpty()
+        val all = if (topic.local) local[lang]?.get(topic).orEmpty().ifEmpty { local[Lang.EN]?.get(topic).orEmpty() } else written[topic].orEmpty()
         var left = all.filter { it.key !in used }
         if (left.isEmpty()) {
             used.removeAll(all.map { it.key }.toSet())
